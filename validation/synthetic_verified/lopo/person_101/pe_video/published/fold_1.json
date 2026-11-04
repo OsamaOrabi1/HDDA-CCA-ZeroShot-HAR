@@ -1,0 +1,111 @@
+{
+  "group": "published",
+  "fold": 1,
+  "source": "pe_video",
+  "held_out_person": 101,
+  "chance": 0.25,
+  "supported_classes": [
+    3,
+    17,
+    1,
+    11
+  ],
+  "training_classes": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "unavailable_training_classes": [],
+  "cca": {
+    "accuracy": 1.0,
+    "unseen": [
+      3,
+      17,
+      1,
+      11
+    ],
+    "n_test": 8,
+    "class_support": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "params": {
+      "x_components": 8,
+      "y_components": null,
+      "alpha_x": 0.1,
+      "alpha_y": 0.1,
+      "rho_weighted": false
+    },
+    "inner_score": 1.0,
+    "confusion": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "test_indices": [
+      18,
+      19,
+      54,
+      55,
+      198,
+      199,
+      306,
+      307
+    ],
+    "predictions": [
+      1,
+      1,
+      3,
+      3,
+      11,
+      11,
+      17,
+      17
+    ],
+    "regularized_singular_values": [
+      0.9500398309313671,
+      0.9443211298985349,
+      0.9380449974649511,
+      0.9171466096165799,
+      0.8851978604119358,
+      0.8468856962604111,
+      0.7492264394345678,
+      0.6948134368773415
+    ]
+  },
+  "seconds": 0.005868400039616972
+}

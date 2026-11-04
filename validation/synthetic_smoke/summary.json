@@ -1,0 +1,425 @@
+{
+  "status": "primary_complete",
+  "H1": [
+    {
+      "source": "pe_text",
+      "rank": 2,
+      "statistic": 1.9999999999999984,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_text",
+      "rank": 3,
+      "statistic": 2.9999999999999982,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_text",
+      "rank": 5,
+      "statistic": 4.999999999999998,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "mpnet_text",
+      "rank": 2,
+      "statistic": 1.999999999999999,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "mpnet_text",
+      "rank": 3,
+      "statistic": 2.9999999999999973,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "mpnet_text",
+      "rank": 5,
+      "statistic": 4.999999999999999,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_video",
+      "rank": 2,
+      "statistic": 1.9999999999999998,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_video",
+      "rank": 3,
+      "statistic": 3.0,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_video",
+      "rank": 5,
+      "statistic": 4.999999999999994,
+      "n_permutations": 3,
+      "p": 1.0,
+      "p_holm": 1.0
+    }
+  ],
+  "H2": [
+    {
+      "source": "pe_text",
+      "accuracy": 0.9666666666666667,
+      "chance": 0.2833333333333333,
+      "group_accuracies": [
+        0.9333333333333333,
+        1.0
+      ],
+      "group_chance": [
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "n_permutations": 3,
+      "p_pairing": 0.25,
+      "p_pairing_by_group": [
+        0.25,
+        0.25
+      ],
+      "p_chance": 0.25,
+      "p_pairing_holm": 0.75,
+      "p_chance_holm": 0.75
+    },
+    {
+      "source": "mpnet_text",
+      "accuracy": 0.9416666666666667,
+      "chance": 0.2833333333333333,
+      "group_accuracies": [
+        0.9333333333333333,
+        0.95
+      ],
+      "group_chance": [
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "n_permutations": 3,
+      "p_pairing": 0.25,
+      "p_pairing_by_group": [
+        0.25,
+        0.25
+      ],
+      "p_chance": 0.25,
+      "p_pairing_holm": 0.75,
+      "p_chance_holm": 0.75
+    },
+    {
+      "source": "pe_video",
+      "accuracy": 0.9666666666666667,
+      "chance": 0.2833333333333333,
+      "group_accuracies": [
+        0.9333333333333333,
+        1.0
+      ],
+      "group_chance": [
+        0.2833333333333333,
+        0.2833333333333333
+      ],
+      "n_permutations": 3,
+      "p_pairing": 0.25,
+      "p_pairing_by_group": [
+        0.25,
+        0.25
+      ],
+      "p_chance": 0.25,
+      "p_pairing_holm": 0.75,
+      "p_chance_holm": 0.75
+    }
+  ],
+  "H3": [
+    {
+      "source": "pe_text",
+      "group_differences": [
+        0.02314814814814825,
+        0.005555555555555536
+      ],
+      "mean_difference": 0.014351851851851893,
+      "p": 0.5,
+      "p_holm": 1.0
+    },
+    {
+      "source": "mpnet_text",
+      "group_differences": [
+        -0.026851851851851793,
+        0.019444444444444375
+      ],
+      "mean_difference": -0.003703703703703709,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "source": "pe_video",
+      "group_differences": [
+        0.0064814814814814214,
+        0.01666666666666683
+      ],
+      "mean_difference": 0.011574074074074125,
+      "p": 0.5,
+      "p_holm": 1.0
+    }
+  ],
+  "transfer": [
+    {
+      "source": "pe_text",
+      "group": "published",
+      "cca": 1.0,
+      "minimal": 0.9666666666666666,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "pe_text",
+      "group": "random_00",
+      "cca": 0.9333333333333333,
+      "minimal": 0.9101851851851851,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "pe_text",
+      "group": "random_01",
+      "cca": 1.0,
+      "minimal": 0.9944444444444445,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "mpnet_text",
+      "group": "published",
+      "cca": 0.95,
+      "minimal": 0.9462962962962964,
+      "ridge": 0.9111111111111111,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "mpnet_text",
+      "group": "random_00",
+      "cca": 0.9333333333333333,
+      "minimal": 0.9601851851851851,
+      "ridge": 0.95,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "mpnet_text",
+      "group": "random_01",
+      "cca": 0.95,
+      "minimal": 0.9305555555555556,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "pe_video",
+      "group": "published",
+      "cca": 0.95,
+      "minimal": 0.9787037037037036,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "pe_video",
+      "group": "random_00",
+      "cca": 0.9333333333333333,
+      "minimal": 0.9268518518518519,
+      "ridge": 0.95,
+      "chance": 0.2833333333333333
+    },
+    {
+      "source": "pe_video",
+      "group": "random_01",
+      "cca": 1.0,
+      "minimal": 0.9833333333333332,
+      "ridge": 1.0,
+      "chance": 0.2833333333333333
+    }
+  ],
+  "LOPO": [
+    {
+      "source": "pe_text",
+      "person": "person_101",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_102",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_103",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_104",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_105",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_106",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_107",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_108",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_text",
+      "person": "person_109",
+      "accuracy": 1.0,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_101",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_102",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_103",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_104",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_105",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_106",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_107",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_108",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "mpnet_text",
+      "person": "person_109",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_101",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_102",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_103",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_104",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_105",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_106",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_107",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_108",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    },
+    {
+      "source": "pe_video",
+      "person": "person_109",
+      "accuracy": 0.95,
+      "folds_with_windows": 5
+    }
+  ],
+  "supervised_reference_complete": true,
+  "lopo_complete": true,
+  "sources": [
+    "pe_text",
+    "mpnet_text",
+    "pe_video"
+  ],
+  "all_planned_sources": true,
+  "full_study_complete": true,
+  "inference_note": "Regroupings reuse activities and windows. Wilcoxon tests are descriptive sensitivity tests, not independent population replications."
+}

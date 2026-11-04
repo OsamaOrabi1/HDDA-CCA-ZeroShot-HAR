@@ -1,0 +1,2 @@
+# Preserve exact bytes: run and input manifests depend on SHA256 identities.
+* -text

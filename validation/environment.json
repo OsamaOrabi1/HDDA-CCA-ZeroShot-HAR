@@ -1,0 +1,19 @@
+{
+  "python": "3.12.0",
+  "executable": "E:\\Courses\\HDDA\\project\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.7.1",
+    "matplotlib": "3.10.5",
+    "threadpoolctl": "3.6.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.53.3",
+    "torch": "2.8.0+cu129",
+    "huggingface-hub": "0.34.4"
+  },
+  "environment": "Project venv reuses existing system packages"
+}

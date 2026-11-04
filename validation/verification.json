@@ -1,0 +1,24 @@
+{
+  "prepared_on": "2026-11-04",
+  "scientific_unit_tests": "passed (11 tests)",
+  "real_input_preflight": "passed",
+  "feature_shape": [
+    5146,
+    378
+  ],
+  "description_sources": [
+    "pe_text",
+    "mpnet_text",
+    "pe_video"
+  ],
+  "synthetic_end_to_end": "validation\\synthetic_current",
+  "synthetic_all_stages": "passed",
+  "notebook": {
+    "code_cells": 7,
+    "executed": true,
+    "errors": 0,
+    "long_experiments_enabled": false
+  },
+  "real_outer_test_experiments_started": false,
+  "evidence_scope": "Implementation readiness only; synthetic scores are not PAMAP2 findings"
+}

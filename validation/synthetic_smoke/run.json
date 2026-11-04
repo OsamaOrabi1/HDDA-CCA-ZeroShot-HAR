@@ -1,0 +1,210 @@
+{
+  "run_id": "4a0254d24b4619d713ccb5fce28b78608454009687768222bcf8fb42adffa93a",
+  "config": {
+    "schema": 1,
+    "description": "Frozen before outer test evaluation; relative covariance ridge penalties",
+    "seed": 20261029,
+    "permutation_seed": 82371,
+    "regroupings": 2,
+    "permutations": 3,
+    "sources": [
+      "pe_text",
+      "mpnet_text",
+      "pe_video"
+    ],
+    "features": {
+      "sampling_hz": 100,
+      "window_samples": 521,
+      "stride_samples": 511,
+      "legacy_drop_last": true,
+      "segmentation": "contiguous",
+      "bands_hz": [
+        [
+          0,
+          0.5
+        ],
+        [
+          0.5,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          10,
+          50.0000001
+        ]
+      ]
+    },
+    "h1_ranks": [
+      2,
+      3,
+      5
+    ],
+    "h1_x_components": null,
+    "h1_alpha_x": 0.0,
+    "h1_alpha_y": 0.0,
+    "grid": {
+      "x_components": [
+        8
+      ],
+      "y_components": [
+        3,
+        null
+      ],
+      "alpha_pairs": [
+        [
+          0.1,
+          0.1
+        ]
+      ],
+      "rho_weighted": [
+        false
+      ]
+    },
+    "minimal": {
+      "x_components": null,
+      "y_components": null,
+      "alpha_x": 1e-10,
+      "alpha_y": 1e-10,
+      "rho_weighted": false
+    },
+    "ridge_alphas": [
+      0.1
+    ],
+    "inner_folds": 3,
+    "holm_families": "H1 all 9 source/rank tests; H2 pairing 3 sources; H2 chance 3 sources; H3 3 sources",
+    "permutation_tuning": "repeat inner selection for every permutation; global class permutation also used for candidate prototypes",
+    "lopo": "published five folds for each participant; main regularized CCA, grouped by participant"
+  },
+  "mode": "SYNTHETIC_TEST_ONLY",
+  "sources": [
+    "pe_text",
+    "mpnet_text",
+    "pe_video"
+  ],
+  "inputs": {
+    "tmp\\synthetic_9x0raw3n\\features.npz": "0afc6a445a0245bc895a02697c38d7dafc555be7ba01c961bf3f6c3bf1d3a5f3",
+    "tmp\\synthetic_9x0raw3n\\pe_text.npz": "99204e79c5907ae2d9bdb193b55b112a6d8693389ee44779adfa1d855fb0b98e",
+    "tmp\\synthetic_9x0raw3n\\mpnet_text.npz": "8d43d30049634c962f3ee06b0905fd29be3fe049d44910de88753de2ab365b5b",
+    "tmp\\synthetic_9x0raw3n\\pe_video.npz": "f020f36a77103b52c3c34becd14b37fafd11c5956f005bf79a756400ac592933"
+  },
+  "code": {
+    "__init__.py": "b7b1735677c69216f32f237b77e6cd90949bd9794bdb8b00bee9d3c2c8686713",
+    "experiment.py": "d1b37e504562b44ff028c185fc8208713d847c8d9a7073f2feeef2f82b072345",
+    "features.py": "0af173c8f47341eb79337cbf7d5a90278ba081ac17bc1a4afd5c181222bafd4c",
+    "io.py": "3870ea6a43a1458b0448aeee6d43f0e0ccee45ed0cb0ec0a1c090ee8a2d16abd",
+    "linear.py": "80b7e01773442d9d7a984045f1e27925e96d3de3f61ae74732ad8dfa001843d0",
+    "plots.py": "f9aa06dcb0cb325a32d97cdeaf4da9d0afdd9ca497fcc25676cf8d4cf66374de",
+    "protocol.py": "f5ab777e0d0de9dc29c0d3c4b96c1c8cd22719e35957536775dc5ef53e764103",
+    "statistics.py": "b1f6fd4f0868baaf8d3fa62e46bdb4dc658b502d7bf998566c20e2d936bd629c"
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.7.1"
+  },
+  "python": "3.12.0",
+  "plan": [
+    {
+      "name": "published",
+      "folds": [
+        [
+          7,
+          15,
+          2,
+          10
+        ],
+        [
+          3,
+          17,
+          1,
+          11
+        ],
+        [
+          16,
+          0,
+          12,
+          8
+        ],
+        [
+          5,
+          4,
+          6
+        ],
+        [
+          13,
+          9,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "random_00",
+      "folds": [
+        [
+          8,
+          17,
+          3,
+          6
+        ],
+        [
+          11,
+          13,
+          2,
+          14
+        ],
+        [
+          15,
+          10,
+          9,
+          1
+        ],
+        [
+          12,
+          7,
+          16
+        ],
+        [
+          0,
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "random_01",
+      "folds": [
+        [
+          8,
+          9,
+          2,
+          3
+        ],
+        [
+          1,
+          15,
+          12,
+          17
+        ],
+        [
+          4,
+          16,
+          11,
+          10
+        ],
+        [
+          14,
+          7,
+          0
+        ],
+        [
+          6,
+          13,
+          5
+        ]
+      ]
+    }
+  ]
+}

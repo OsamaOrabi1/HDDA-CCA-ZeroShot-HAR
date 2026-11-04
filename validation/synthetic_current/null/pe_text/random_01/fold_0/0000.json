@@ -1,0 +1,33 @@
+{
+  "index": 0,
+  "permutation": [
+    10,
+    11,
+    0,
+    1,
+    15,
+    9,
+    7,
+    6,
+    4,
+    8,
+    2,
+    16,
+    14,
+    3,
+    17,
+    12,
+    13,
+    5
+  ],
+  "accuracy": 0.0,
+  "params": {
+    "x_components": 8,
+    "y_components": 3,
+    "alpha_x": 0.1,
+    "alpha_y": 0.1,
+    "rho_weighted": false
+  },
+  "inner_score": 0.3,
+  "seconds": 0.0031157999765127897
+}

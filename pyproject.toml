@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hdda-har"
+version = "0.1.0"
+description = "Regularized CCA for zero-shot PAMAP2 recognition"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.3,<2", "matplotlib>=3.8,<4", "threadpoolctl>=3.2,<4"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab>=4,<5", "nbformat>=5.10", "nbclient>=0.10", "ipykernel>=6"]
+mpnet = ["sentence-transformers>=3,<6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

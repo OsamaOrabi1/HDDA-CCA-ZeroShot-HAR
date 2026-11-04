@@ -1,0 +1,111 @@
+{
+  "group": "published",
+  "fold": 0,
+  "source": "mpnet_text",
+  "held_out_person": 108,
+  "chance": 0.25,
+  "supported_classes": [
+    7,
+    15,
+    2,
+    10
+  ],
+  "training_classes": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17
+  ],
+  "unavailable_training_classes": [],
+  "cca": {
+    "accuracy": 1.0,
+    "unseen": [
+      7,
+      15,
+      2,
+      10
+    ],
+    "n_test": 8,
+    "class_support": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "params": {
+      "x_components": 8,
+      "y_components": null,
+      "alpha_x": 0.1,
+      "alpha_y": 0.1,
+      "rho_weighted": false
+    },
+    "inner_score": 0.875,
+    "confusion": [
+      [
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "test_indices": [
+      50,
+      51,
+      140,
+      141,
+      194,
+      195,
+      284,
+      285
+    ],
+    "predictions": [
+      2,
+      2,
+      7,
+      7,
+      10,
+      10,
+      15,
+      15
+    ],
+    "regularized_singular_values": [
+      0.9470780395542948,
+      0.9381835053716783,
+      0.932684236460534,
+      0.9110586805961556,
+      0.8902688984623268,
+      0.843949827308068,
+      0.7882181010995748,
+      0.632381849152369
+    ]
+  },
+  "seconds": 0.011580999998841435
+}

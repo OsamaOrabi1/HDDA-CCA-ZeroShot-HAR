@@ -1,0 +1,24 @@
+{
+  "prepared_on": "2026-11-04",
+  "sha256": {
+    "src\\hdda_har\\__init__.py": "b7b1735677c69216f32f237b77e6cd90949bd9794bdb8b00bee9d3c2c8686713",
+    "src\\hdda_har\\experiment.py": "30beab80dd713c4b6b29dabb7a291e9f32daf1412da3b3b431395b972c279e23",
+    "src\\hdda_har\\features.py": "0af173c8f47341eb79337cbf7d5a90278ba081ac17bc1a4afd5c181222bafd4c",
+    "src\\hdda_har\\io.py": "3870ea6a43a1458b0448aeee6d43f0e0ccee45ed0cb0ec0a1c090ee8a2d16abd",
+    "src\\hdda_har\\linear.py": "2520bc67742b1642f2f45f29721dbb28a6db0199384c9b7c702f996ed1bc2ecd",
+    "src\\hdda_har\\plots.py": "f9aa06dcb0cb325a32d97cdeaf4da9d0afdd9ca497fcc25676cf8d4cf66374de",
+    "src\\hdda_har\\protocol.py": "f5ab777e0d0de9dc29c0d3c4b96c1c8cd22719e35957536775dc5ef53e764103",
+    "src\\hdda_har\\statistics.py": "b1f6fd4f0868baaf8d3fa62e46bdb4dc658b502d7bf998566c20e2d936bd629c",
+    "scripts\\build_notebook.py": "beebcadfab4ab9ddb5ccd15b48ee98914add72b97bc6ef3b97fb47fcd8fc2c9e",
+    "scripts\\prepare.py": "0db7edcbbcf3345d59ee8dc961276851e17e18ad89c3d308a669f84b028c48dd",
+    "scripts\\run_study.py": "e1c651c10585d86c2bc0ca11ead185713a3c7754d9cdba9f0a85e567caeae78f",
+    "scripts\\smoke_test.py": "e68620b5fd64a53ffdca1e03cb44e58669ff805626415d75b18274495e98638e",
+    "scripts\\verify_preparation.py": "886db3188b76c74fd9d5e344edc8cc95f6f771eae922f69836702352fc1901d9",
+    "configs\\study.json": "b56f1a84811733288f27e805fef8f34a95f10f54c7798c86bf985da1ca2bb7fd",
+    "configs\\folds.json": "8bed534f0d331d09c9b8a13a1e0be2f48fcba0bcf3fa41ea8395950667056e2d",
+    "data\\features\\pamap2_features.npz": "c31d442f2f1553e77337d7249aa27b94b6f8f5b09d167e26b467679a3c77f0de",
+    "data\\vectors\\mpnet_text.npz": "e1c5bcf04269be4b7b71f6bd49f1d393326fb66e330618746c3a597cc91a73e0",
+    "data\\vectors\\pe_text.npz": "ce5f3e44df88b5cae4769dcf31b7473253d0b083fdd767bf329a53145fe5bc76",
+    "data\\vectors\\pe_video.npz": "11849f9f441c7f2d7e9a01118e1e432d13d39b7ff184e3c089738c92d76c6e3a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "description": "Frozen before outer test evaluation; relative covariance ridge penalties",
+  "seed": 20261029,
+  "permutation_seed": 82371,
+  "regroupings": 10,
+  "permutations": 1000,
+  "sources": ["pe_text", "mpnet_text", "pe_video"],
+  "features": {"sampling_hz": 100, "window_samples": 521, "stride_samples": 511, "legacy_drop_last": true, "segmentation": "contiguous", "bands_hz": [[0, 0.5], [0.5, 3], [3, 10], [10, 50.0000001]]},
+  "h1_ranks": [2, 3, 5],
+  "h1_x_components": null,
+  "h1_alpha_x": 0.0,
+  "h1_alpha_y": 0.0,
+  "grid": {"x_components": [32, 128, null], "y_components": [3, 5, null], "alpha_pairs": [[0.01, 0.01], [1.0, 1.0]], "rho_weighted": [false, true]},
+  "minimal": {"x_components": null, "y_components": null, "alpha_x": 1e-10, "alpha_y": 1e-10, "rho_weighted": false},
+  "ridge_alphas": [0.001, 0.1, 10.0],
+  "inner_folds": 3,
+  "holm_families": "H1 all 9 source/rank tests; H2 pairing 3 sources; H2 chance 3 sources; H3 3 sources",
+  "permutation_tuning": "repeat inner selection for every permutation; global class permutation also used for candidate prototypes",
+  "lopo": "published five folds for each participant; main regularized CCA, grouped by participant"
+}

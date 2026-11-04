@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "all_stages": "passed",
+  "prediction_recomputation": "passed",
+  "idempotent_resume": "passed",
+  "config_mismatch_guard": "passed"
+}

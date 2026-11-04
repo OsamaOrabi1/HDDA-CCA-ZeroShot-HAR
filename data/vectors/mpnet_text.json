@@ -1,0 +1,27 @@
+{
+  "model": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "prompts": [
+    "a person lying",
+    "a person sitting",
+    "a person standing",
+    "a person walking",
+    "a person running",
+    "a person cycling",
+    "a person nordic walking",
+    "a person watching tv",
+    "a person computer work",
+    "a person car driving",
+    "a person ascending stairs",
+    "a person descending stairs",
+    "a person vacuum cleaning",
+    "a person ironing",
+    "a person folding laundry",
+    "a person house cleaning",
+    "a person playing soccer",
+    "a person rope jumping"
+  ],
+  "sha256": "e1c5bcf04269be4b7b71f6bd49f1d393326fb66e330618746c3a597cc91a73e0",
+  "sentence_transformers_version": "5.7.0",
+  "note": "Frozen encoder inference only; no fitting or neural training"
+}
