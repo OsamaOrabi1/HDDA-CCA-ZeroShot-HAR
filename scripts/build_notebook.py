@@ -107,14 +107,16 @@ else:
     md("""## Read results and figures
 
 Missing or partial outputs are reported as such. The notebook never substitutes synthetic scores for PAMAP2 findings.
-`REPORT.md` provides the readable table; `summary.json` gives effect directions, per-regrouping values, corrected
+`FINAL_REPORT.md` provides the audited narrative when available; `REPORT.md` is the generated fallback.
+`summary.json` gives effect directions, per-regrouping values, corrected
 p-values and exact completion flags. LDA is a supervised LOPO reference with a different task from record ZSL."""),
     code("""summary_path = OUTPUT / 'summary.json'
 if summary_path.exists():
     summary = read_json(summary_path)
     print('Primary status:', summary['status'])
     print('All planned work complete:', summary['full_study_complete'])
-    display(Markdown((OUTPUT / 'REPORT.md').read_text(encoding='utf-8')))
+    readable = ROOT / 'FINAL_REPORT.md' if (ROOT / 'FINAL_REPORT.md').exists() else OUTPUT / 'REPORT.md'
+    display(Markdown(readable.read_text(encoding='utf-8')))
     for figure in sorted((OUTPUT / 'figures').glob('*.png')):
         display(Markdown(f'### {figure.stem}'))
         display(Image(filename=str(figure)))
@@ -130,7 +132,13 @@ The synthetic end-to-end test covers all stages, saved metric recomputation, res
     code("""preflight = read_json(ROOT / 'validation/preflight.json')
 display(preflight)
 if (ROOT / 'validation/verification.json').exists():
+    print('Historical preparation verification, recorded before the real study:')
     display(read_json(ROOT / 'validation/verification.json'))
+if (OUTPUT / 'AUDIT.json').exists():
+    final_audit = read_json(OUTPUT / 'AUDIT.json')
+    print('Completed real-study audit:')
+    display({key: final_audit[key] for key in ['date', 'audit_status', 'run_id', 'counts']})
+    print('Deterministic replay checks:', final_audit['replay'].get('total', 0))
 print('Details: README.md, docs/METHODS.md, docs/PROPOSAL_REVIEW.md')
 """),
 ]

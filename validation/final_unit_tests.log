@@ -1,0 +1,38 @@
+.\.venv\Scripts\python.exe : test_incorrect_accuracy_is_rejected
+(test_results_audit.ResultsAuditTests.test_incorrect_accuracy_is_rejected) ... ok
+At line:2 char:90
++ ... _report.py; .\.venv\Scripts\python.exe -m unittest discover -s tests  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_incorrect_...ejected) ... ok:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+test_macro_not_window_weighted_accuracy (test_results_audit.ResultsAuditTests.test_macro_not_window_weighted_accuracy)
+... ok
+test_outside_candidate_prediction_is_rejected
+(test_results_audit.ResultsAuditTests.test_outside_candidate_prediction_is_rejected) ... ok
+test_plus_one_ties_and_multiplicity (test_results_audit.ResultsAuditTests.test_plus_one_ties_and_multiplicity) ... ok
+test_wrong_confusion_is_rejected (test_results_audit.ResultsAuditTests.test_wrong_confusion_is_rejected) ... ok
+test_wrong_window_indices_are_rejected (test_results_audit.ResultsAuditTests.test_wrong_window_indices_are_rejected)
+... ok
+test_378_features_and_parseval (test_science.ScienceTests.test_378_features_and_parseval) ... ok
+test_cca_matches_direct_covariance_solution (test_science.ScienceTests.test_cca_matches_direct_covariance_solution)
+... ok
+test_correct_raw_sensor_columns (test_science.ScienceTests.test_correct_raw_sensor_columns) ... ok
+test_folds_and_chance (test_science.ScienceTests.test_folds_and_chance) ... ok
+test_full_rank_invariance_to_onehot_and_permutation
+(test_science.ScienceTests.test_full_rank_invariance_to_onehot_and_permutation) ... ok
+test_macro_metric_and_statistics (test_science.ScienceTests.test_macro_metric_and_statistics) ... ok
+test_no_outer_feature_or_description_leakage (test_science.ScienceTests.test_no_outer_feature_or_description_leakage)
+... ok
+test_rank_restriction_uses_semantic_geometry (test_science.ScienceTests.test_rank_restriction_uses_semantic_geometry)
+... ok
+test_ridge_matches_closed_form (test_science.ScienceTests.test_ridge_matches_closed_form) ... ok
+test_ridge_prediction_preserves_unseen_orthogonal_components
+(test_science.ScienceTests.test_ridge_prediction_preserves_unseen_orthogonal_components) ... ok
+test_segment_boundaries_and_window_compatibility
+(test_science.ScienceTests.test_segment_boundaries_and_window_compatibility) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.066s
+
+OK

@@ -1,5 +1,26 @@
 # Repository contents and result snapshot
 
+## Completed study: 5 November 2026
+
+`FINAL_REPORT.md` is the audited narrative report. `reports/final/` contains the
+compact final tables, summary, audit, run manifest, supervised reference, confusion
+matrices and figures for direct inspection on GitHub.
+
+`artifacts/final_results_2026-11-05.zip` preserves the complete `results/full/`
+tree, including all 150,000 H2 null records, 3,000 H1 permutations, observed and
+participant-held-out predictions/weights, generated figures and final audit.
+Its adjacent manifest gives every archived file's SHA256 and the archive checksum.
+Extract into the project root to restore `results/full/`. This final snapshot
+supersedes the partial snapshot below for reporting; the earlier file is history.
+`scripts/audit_results.py --replay` can audit compatible local outputs without
+recomputing the full null.
+
+The original numerical code and inputs were not altered to produce the final
+report. New audit/report utilities are outside the completed run's numerical
+identity. Optional next-stage fits have not been executed.
+
+## Original partial snapshot
+
 The repository includes the project proposal, all implementation code, tests,
 documentation and execution plan, the executed preparation notebook, frozen
 description vectors, the prepared 378-feature table, window metadata, provenance

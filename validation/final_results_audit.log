@@ -1,0 +1,47 @@
+Audit source pe_text
+  checked pe_text random_00: 5000 null records
+  checked pe_text random_01: 5000 null records
+  checked pe_text random_02: 5000 null records
+  checked pe_text random_03: 5000 null records
+  checked pe_text random_04: 5000 null records
+  checked pe_text random_05: 5000 null records
+  checked pe_text random_06: 5000 null records
+  checked pe_text random_07: 5000 null records
+  checked pe_text random_08: 5000 null records
+  checked pe_text random_09: 5000 null records
+Audit source mpnet_text
+  checked mpnet_text random_00: 5000 null records
+  checked mpnet_text random_01: 5000 null records
+  checked mpnet_text random_02: 5000 null records
+  checked mpnet_text random_03: 5000 null records
+  checked mpnet_text random_04: 5000 null records
+  checked mpnet_text random_05: 5000 null records
+  checked mpnet_text random_06: 5000 null records
+  checked mpnet_text random_07: 5000 null records
+  checked mpnet_text random_08: 5000 null records
+  checked mpnet_text random_09: 5000 null records
+Audit source pe_video
+  checked pe_video random_00: 5000 null records
+  checked pe_video random_01: 5000 null records
+  checked pe_video random_02: 5000 null records
+  checked pe_video random_03: 5000 null records
+  checked pe_video random_04: 5000 null records
+  checked pe_video random_05: 5000 null records
+  checked pe_video random_06: 5000 null records
+  checked pe_video random_07: 5000 null records
+  checked pe_video random_08: 5000 null records
+  checked pe_video random_09: 5000 null records
+{
+  "audit": "passed",
+  "counts": {
+    "h1_observed": 3,
+    "h1_permutations": 3000,
+    "observed_method_predictions": 495,
+    "observed_folds": 165,
+    "h2_null_records": 150000,
+    "lopo_records": 135,
+    "lopo_skips": 6,
+    "supervised_people": 9
+  },
+  "replay_checks": 30
+}

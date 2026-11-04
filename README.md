@@ -2,9 +2,11 @@
 
 This folder implements the supplied proposal using PAMAP2 statistics, PCA, regularized CCA, ridge regression, permutation tests and shrinkage LDA. No neural network is trained. Everything needed for the numerical study is local to this project; the original HAR repository is only a source of raw data and frozen PE vectors.
 
-**Repository snapshot:** real experiments were started after the initial preparation described below. The repository includes their incomplete saved-record snapshot in `artifacts/results_snapshot.zip`, the prepared feature table, and all three description sources. See [repository contents](docs/REPOSITORY_CONTENTS.md) for coverage, extraction and resumption limits. This snapshot is not a completed study or final result report.
+**Completed and audited on 5 November 2026:** MPNet text CCA reached **55.46%** mean unseen-activity accuracy versus **28.33%** mean fold chance. All three sources beat the corrected shuffled-pairing null; the regularized/PCA family's advantage over minimal CCA was **not confirmed after correction**. See the [final report](FINAL_REPORT.md), [audit](reports/final/AUDIT.md), [saved evidence](reports/final/) and [optional next-stage plan](docs/NEXT_STAGE_PLAN.md).
 
-**Prepared on 2026-11-04:** 5,146 real windows, 378 features, all 18 activities, 9 participants; PE text (1,024), PE video (1,024), and frozen MPNet text (768) vectors. The full hypothesis experiments have **not** been launched. Synthetic verification outputs are under `validation/`, never `results/full/`.
+**Repository snapshots:** `artifacts/final_results_2026-11-05.zip` contains the completed, audited output tree. The earlier `artifacts/results_snapshot.zip` is an incomplete historical snapshot. Prepared features and all three description sources are tracked separately. See [repository contents](docs/REPOSITORY_CONTENTS.md) for extraction and resumption limits.
+
+**Initial preparation on 2026-11-04:** 5,146 real windows, 378 features, all 18 activities, 9 participants; PE text (1,024), PE video (1,024), and frozen MPNet text (768) vectors. Synthetic verification outputs are under `validation/`; completed real outputs are under `results/full/` and archived as described above.
 
 ## Run on this machine
 

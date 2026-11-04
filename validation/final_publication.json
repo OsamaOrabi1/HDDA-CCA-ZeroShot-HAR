@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-05",
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "study_complete": true,
+  "independent_audit": "passed",
+  "counts": {
+    "h1_observed": 3,
+    "h1_permutations": 3000,
+    "observed_method_predictions": 495,
+    "observed_folds": 165,
+    "h2_null_records": 150000,
+    "lopo_records": 135,
+    "lopo_skips": 6,
+    "supervised_people": 9
+  },
+  "deterministic_replay_checks": 30,
+  "unit_tests": {
+    "passed": 17,
+    "log": "validation/final_unit_tests.log"
+  },
+  "notebook": {
+    "code_cells": 7,
+    "errors": 0,
+    "new_experiments_enabled": false
+  },
+  "original_numerical_code_sha256": "all matched",
+  "final_archive": {
+    "file": "final_results_2026-11-05.zip",
+    "bytes": 74648754,
+    "members": 153621,
+    "sha256": "c9a8a7e52d3a43ac41d60c45396770d675e481f7abc91f727d8047b7b8396296",
+    "crc_check": "passed by snapshot_results.py"
+  },
+  "new_followup_experiments_started": false
+}

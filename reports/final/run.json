@@ -1,0 +1,486 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "config": {
+    "schema": 1,
+    "description": "Frozen before outer test evaluation; relative covariance ridge penalties",
+    "seed": 20261029,
+    "permutation_seed": 82371,
+    "regroupings": 10,
+    "permutations": 1000,
+    "sources": [
+      "pe_text",
+      "mpnet_text",
+      "pe_video"
+    ],
+    "features": {
+      "sampling_hz": 100,
+      "window_samples": 521,
+      "stride_samples": 511,
+      "legacy_drop_last": true,
+      "segmentation": "contiguous",
+      "bands_hz": [
+        [
+          0,
+          0.5
+        ],
+        [
+          0.5,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          10,
+          50.0000001
+        ]
+      ]
+    },
+    "h1_ranks": [
+      2,
+      3,
+      5
+    ],
+    "h1_x_components": null,
+    "h1_alpha_x": 0.0,
+    "h1_alpha_y": 0.0,
+    "grid": {
+      "x_components": [
+        32,
+        128,
+        null
+      ],
+      "y_components": [
+        3,
+        5,
+        null
+      ],
+      "alpha_pairs": [
+        [
+          0.01,
+          0.01
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "rho_weighted": [
+        false,
+        true
+      ]
+    },
+    "minimal": {
+      "x_components": null,
+      "y_components": null,
+      "alpha_x": 1e-10,
+      "alpha_y": 1e-10,
+      "rho_weighted": false
+    },
+    "ridge_alphas": [
+      0.001,
+      0.1,
+      10.0
+    ],
+    "inner_folds": 3,
+    "holm_families": "H1 all 9 source/rank tests; H2 pairing 3 sources; H2 chance 3 sources; H3 3 sources",
+    "permutation_tuning": "repeat inner selection for every permutation; global class permutation also used for candidate prototypes",
+    "lopo": "published five folds for each participant; main regularized CCA, grouped by participant"
+  },
+  "mode": "study",
+  "sources": [
+    "pe_text",
+    "mpnet_text",
+    "pe_video"
+  ],
+  "inputs": {
+    "data\\features\\pamap2_features.npz": "c31d442f2f1553e77337d7249aa27b94b6f8f5b09d167e26b467679a3c77f0de",
+    "data\\vectors\\pe_text.npz": "ce5f3e44df88b5cae4769dcf31b7473253d0b083fdd767bf329a53145fe5bc76",
+    "data\\vectors\\mpnet_text.npz": "e1c5bcf04269be4b7b71f6bd49f1d393326fb66e330618746c3a597cc91a73e0",
+    "data\\vectors\\pe_video.npz": "11849f9f441c7f2d7e9a01118e1e432d13d39b7ff184e3c089738c92d76c6e3a"
+  },
+  "code": {
+    "src\\hdda_har\\__init__.py": "b7b1735677c69216f32f237b77e6cd90949bd9794bdb8b00bee9d3c2c8686713",
+    "src\\hdda_har\\experiment.py": "30beab80dd713c4b6b29dabb7a291e9f32daf1412da3b3b431395b972c279e23",
+    "src\\hdda_har\\features.py": "0af173c8f47341eb79337cbf7d5a90278ba081ac17bc1a4afd5c181222bafd4c",
+    "src\\hdda_har\\io.py": "3870ea6a43a1458b0448aeee6d43f0e0ccee45ed0cb0ec0a1c090ee8a2d16abd",
+    "src\\hdda_har\\linear.py": "2520bc67742b1642f2f45f29721dbb28a6db0199384c9b7c702f996ed1bc2ecd",
+    "src\\hdda_har\\plots.py": "f9aa06dcb0cb325a32d97cdeaf4da9d0afdd9ca497fcc25676cf8d4cf66374de",
+    "src\\hdda_har\\protocol.py": "f5ab777e0d0de9dc29c0d3c4b96c1c8cd22719e35957536775dc5ef53e764103",
+    "src\\hdda_har\\statistics.py": "b1f6fd4f0868baaf8d3fa62e46bdb4dc658b502d7bf998566c20e2d936bd629c",
+    "scripts\\run_study.py": "e1c651c10585d86c2bc0ca11ead185713a3c7754d9cdba9f0a85e567caeae78f",
+    "scripts\\prepare.py": "0db7edcbbcf3345d59ee8dc961276851e17e18ad89c3d308a669f84b028c48dd"
+  },
+  "versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.7.1"
+  },
+  "python": "3.12.0",
+  "plan": [
+    {
+      "name": "published",
+      "folds": [
+        [
+          7,
+          15,
+          2,
+          10
+        ],
+        [
+          3,
+          17,
+          1,
+          11
+        ],
+        [
+          16,
+          0,
+          12,
+          8
+        ],
+        [
+          5,
+          4,
+          6
+        ],
+        [
+          13,
+          9,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "random_00",
+      "folds": [
+        [
+          8,
+          17,
+          3,
+          6
+        ],
+        [
+          11,
+          13,
+          2,
+          14
+        ],
+        [
+          15,
+          10,
+          9,
+          1
+        ],
+        [
+          12,
+          7,
+          16
+        ],
+        [
+          0,
+          5,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "random_01",
+      "folds": [
+        [
+          8,
+          9,
+          2,
+          3
+        ],
+        [
+          1,
+          15,
+          12,
+          17
+        ],
+        [
+          4,
+          16,
+          11,
+          10
+        ],
+        [
+          14,
+          7,
+          0
+        ],
+        [
+          6,
+          13,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "random_02",
+      "folds": [
+        [
+          11,
+          16,
+          15,
+          13
+        ],
+        [
+          4,
+          2,
+          5,
+          8
+        ],
+        [
+          10,
+          6,
+          12,
+          1
+        ],
+        [
+          17,
+          3,
+          7
+        ],
+        [
+          0,
+          14,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "random_03",
+      "folds": [
+        [
+          17,
+          13,
+          14,
+          6
+        ],
+        [
+          2,
+          10,
+          7,
+          12
+        ],
+        [
+          4,
+          16,
+          0,
+          11
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          9,
+          8,
+          15
+        ]
+      ]
+    },
+    {
+      "name": "random_04",
+      "folds": [
+        [
+          16,
+          17,
+          2,
+          5
+        ],
+        [
+          11,
+          4,
+          10,
+          15
+        ],
+        [
+          12,
+          6,
+          1,
+          3
+        ],
+        [
+          9,
+          7,
+          8
+        ],
+        [
+          0,
+          13,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "random_05",
+      "folds": [
+        [
+          8,
+          16,
+          14,
+          17
+        ],
+        [
+          0,
+          12,
+          1,
+          11
+        ],
+        [
+          3,
+          4,
+          9,
+          6
+        ],
+        [
+          5,
+          15,
+          10
+        ],
+        [
+          13,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "name": "random_06",
+      "folds": [
+        [
+          7,
+          4,
+          14,
+          16
+        ],
+        [
+          10,
+          17,
+          2,
+          1
+        ],
+        [
+          6,
+          5,
+          0,
+          13
+        ],
+        [
+          12,
+          11,
+          15
+        ],
+        [
+          3,
+          9,
+          8
+        ]
+      ]
+    },
+    {
+      "name": "random_07",
+      "folds": [
+        [
+          8,
+          17,
+          9,
+          0
+        ],
+        [
+          10,
+          1,
+          6,
+          4
+        ],
+        [
+          5,
+          2,
+          12,
+          13
+        ],
+        [
+          3,
+          16,
+          15
+        ],
+        [
+          7,
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "name": "random_08",
+      "folds": [
+        [
+          1,
+          9,
+          14,
+          12
+        ],
+        [
+          16,
+          4,
+          3,
+          8
+        ],
+        [
+          6,
+          10,
+          7,
+          11
+        ],
+        [
+          15,
+          17,
+          0
+        ],
+        [
+          13,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "random_09",
+      "folds": [
+        [
+          8,
+          6,
+          1,
+          14
+        ],
+        [
+          12,
+          10,
+          4,
+          2
+        ],
+        [
+          5,
+          11,
+          7,
+          13
+        ],
+        [
+          9,
+          16,
+          0
+        ],
+        [
+          15,
+          17,
+          3
+        ]
+      ]
+    }
+  ]
+}
