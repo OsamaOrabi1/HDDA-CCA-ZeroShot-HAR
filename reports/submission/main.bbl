@@ -1,0 +1,99 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Matsuki et~al.(2019)Matsuki, Lago, and Inoue]{matsuki2019}
+Moe Matsuki, Paula Lago, and Sozo Inoue.
+\newblock Characterizing word embeddings for zero-shot sensor-based human
+  activity recognition.
+\newblock \emph{Sensors}, 19\penalty0 (22):\penalty0 5043, 2019.
+\newblock \doi{10.3390/s19225043}.
+
+\bibitem[Tong et~al.(2021)Tong, Ge, and Lane]{tong2021}
+Catherine Tong, Jinchen Ge, and Nicholas~D. Lane.
+\newblock Zero-shot learning for {IMU}-based activity recognition using video
+  embeddings.
+\newblock \emph{Proceedings of the ACM on Interactive, Mobile, Wearable and
+  Ubiquitous Technologies}, 5\penalty0 (4):\penalty0 180:1--180:23, 2021.
+\newblock \doi{10.1145/3494995}.
+
+\bibitem[Deelaka et~al.(2023)Deelaka, De~Silva, Wickramanayake, Meedeniya, and
+  Rasnayaka]{deelaka2023}
+Pathirage~N. Deelaka, Devin~Y. De~Silva, Sandareka Wickramanayake, Dulani
+  Meedeniya, and Sanka Rasnayaka.
+\newblock {TEZARNet}: {TE}mporal zero-shot activity recognition network.
+\newblock In \emph{Neural Information Processing (ICONIP 2023)}, volume 1969 of
+  \emph{Communications in Computer and Information Science}, pages 444--455.
+  Springer, 2023.
+\newblock \doi{10.1007/978-981-99-8184-7_34}.
+
+\bibitem[Hardoon et~al.(2004)Hardoon, Szedmak, and Shawe-Taylor]{hardoon2004}
+David~R. Hardoon, Sandor Szedmak, and John Shawe-Taylor.
+\newblock Canonical correlation analysis: An overview with application to
+  learning methods.
+\newblock \emph{Neural Computation}, 16\penalty0 (12):\penalty0 2639--2664,
+  2004.
+\newblock \doi{10.1162/0899766042321814}.
+
+\bibitem[Hastie et~al.(2009)Hastie, Tibshirani, and Friedman]{hastie2009}
+Trevor Hastie, Robert Tibshirani, and Jerome Friedman.
+\newblock \emph{The Elements of Statistical Learning}.
+\newblock Springer, 2 edition, 2009.
+\newblock URL \url{https://hastie.su.domains/ElemStatLearn/}.
+
+\bibitem[Romera-Paredes and Torr(2015)]{romera2015}
+Bernardino Romera-Paredes and Philip Torr.
+\newblock An embarrassingly simple approach to zero-shot learning.
+\newblock In \emph{Proceedings of the 32nd International Conference on Machine
+  Learning}, volume~37 of \emph{Proceedings of Machine Learning Research},
+  pages 2152--2161, 2015.
+\newblock URL \url{https://proceedings.mlr.press/v37/romera-paredes15.html}.
+
+\bibitem[Bolya et~al.(2025)]{bolya2025}
+Daniel Bolya et~al.
+\newblock Perception encoder: The best visual embeddings are not at the output
+  of the network.
+\newblock arXiv:2504.13181, 2025.
+\newblock URL \url{https://arxiv.org/abs/2504.13181}.
+
+\bibitem[Reimers and Gurevych(2019)]{reimers2019}
+Nils Reimers and Iryna Gurevych.
+\newblock Sentence-{BERT}: Sentence embeddings using siamese {BERT}-networks.
+\newblock In \emph{Proceedings of EMNLP-IJCNLP}, pages 3982--3992. Association
+  for Computational Linguistics, 2019.
+\newblock \doi{10.18653/v1/D19-1410}.
+\newblock URL \url{https://aclanthology.org/D19-1410/}.
+
+\bibitem[{Sentence Transformers}(2026)]{mpnetcard}
+{Sentence Transformers}.
+\newblock {all-mpnet-base-v2}: Model card, 2026.
+\newblock URL
+  \url{https://huggingface.co/sentence-transformers/all-mpnet-base-v2}.
+\newblock Accessed 5 November 2026; extraction revision recorded in the
+  released metadata.
+
+\bibitem[Reiss and Stricker(2012)]{pamap2}
+Attila Reiss and Didier Stricker.
+\newblock {PAMAP2} physical activity monitoring, 2012.
+\newblock URL
+  \url{https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring}.
+
+\bibitem[Ledoit and Wolf(2004)]{ledoit2004}
+Olivier Ledoit and Michael Wolf.
+\newblock A well-conditioned estimator for large-dimensional covariance
+  matrices.
+\newblock \emph{Journal of Multivariate Analysis}, 88\penalty0 (2):\penalty0
+  365--411, 2004.
+\newblock \doi{10.1016/S0047-259X(03)00096-4}.
+
+\bibitem[Holm(1979)]{holm1979}
+Sture Holm.
+\newblock A simple sequentially rejective multiple test procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6\penalty0 (2):\penalty0
+  65--70, 1979.
+\newblock URL \url{https://www.jstor.org/stable/4615733}.
+
+\end{thebibliography}

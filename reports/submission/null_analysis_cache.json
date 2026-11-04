@@ -1,0 +1,9 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "audit_sha256": "5f761610488acbb9d0036ed5e7f5cc32781972eacb7880fdef1802b03dd67d2a",
+  "cache_sha256": "74d00bf988f3289449e57cc9939a6a58464e026392d1e8d8bfffd56abe57770c",
+  "axes": {
+    "h1": "source, description_rank[2,3,5], permutation",
+    "h2": "source, regrouping, fold, permutation"
+  }
+}

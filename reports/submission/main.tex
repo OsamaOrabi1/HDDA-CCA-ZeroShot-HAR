@@ -1,0 +1,333 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=21mm,top=20mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,array,tabularx,xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={Do Wearable Sensors and Activity Descriptions Share a Transferable Linear Subspace?},
+pdfauthor={Yazan Alnakri; Osama Orabi; Hamza Aldaghstany},
+pdfsubject={HDDA research project: regularized CCA and zero-shot activity recognition},
+pdfkeywords={CCA, zero-shot HAR, PAMAP2, regularization, permutation inference}}
+\graphicspath{{figures/}}
+\input{results_macros}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\setlength{\textfloatsep}{11pt plus 3pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.93}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.72}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\col}{\operatorname{col}}
+\newcommand{\argmax}{\operatorname*{arg\,max}}
+\newcommand{\figfull}[3]{\begin{figure}[!htbp]\centering\includegraphics[width=\linewidth]{#1}\caption{#2}\label{#3}\end{figure}}
+\title{\vspace{-1.2em}Do Wearable Sensors and Activity Descriptions Share\ a Transferable Linear Subspace?\\[0.35em]
+\large A Regularized CCA Study on PAMAP2}
+\author{Yazan Alnakri \qquad Osama Orabi \qquad Hamza Aldaghstany\\[0.25em]
+\normalsize Innopolis University, Innopolis, Russia\\
+\small \texttt{\{y.alnakri,o.orabi,h.aldaghstany\}@innopolis.university}}
+\date{5 November 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Zero-shot activity recognition assumes that sensor measurements and activity descriptions share a relation that transfers to activities excluded from training. We examine this assumption using only fixed statistics and linear multivariate methods. On PAMAP2, we extract 378 features from 5,146 windows and compare frozen PE text, MPNet text and PE video descriptions. We first establish why the canonical correlations of unrestricted, unregularized CCA with full-rank class descriptions are invariant to their assignment: they recover the class-indicator subspace. Rank-restricted permutation tests instead support low-dimensional text alignment, most consistently for MPNet. Across ten fixed random regroupings of 18 activities, tuned CCA with MPNet achieves $\MPNetAccuracy\pm\MPNetSD\%$ mean per-class accuracy, versus $28.33\%$ mean fold chance. All three sources outperform a fully retuned shuffled-description null after Holm correction ($p=\TransferP$). However, the MPNet regularized/PCA family's mean gain of $\MPNetGain$ percentage points over minimal CCA is not significant after the planned correction ($p=\MPNetHThreeP$). Participant-held-out results reveal the importance of unequal activity coverage. These findings support useful linear transfer in this evaluation while leaving the necessity of regularization unresolved.
+\end{abstract}
+\noindent\textbf{Keywords:} canonical correlation analysis; zero-shot activity recognition; covariance regularization; permutation inference; PAMAP2.
+
+\section{Introduction}
+Wearable activity recognition usually requires labelled measurements for each activity of interest. Zero-shot recognition instead uses descriptions to relate training activities to activities with no labelled training windows. Those descriptions may be class names, language embeddings or video-derived representations. Research on sensor-based zero-shot recognition has studied both word embeddings and motion-related video information \citep{matsuki2019,tong2021,deelaka2023}. A central question remains useful even when the descriptions come from powerful frozen encoders: how much transferable structure is already accessible to linear methods?
+
+We study the following question: \emph{Do fixed wearable-sensor features and frozen activity descriptions share a low-dimensional linear subspace, is its alignment stronger than arbitrary class-description pairings, and does the learned relation transfer to unseen activities?} PCA, covariance analysis, canonical correlation analysis (CCA), ridge regression and shrinkage discriminant analysis give interpretable tools for this question \citep{hardoon2004,hastie2009}. The contribution is a controlled empirical analysis of semantic alignment, transfer and regularization, including the negative and split-sensitive outcomes.
+
+A direct CCA analysis is insufficient when every window receives its class's high-dimensional vector. If those class vectors have full row rank, their span is the class-indicator span. Unrestricted CCA correlations can then be high without distinguishing meaningful descriptions from arbitrary class codes. We make this invariance explicit, test alignment after restricting description rank, and separately test unseen-class predictions with a complete-pipeline permutation null. Figure~\ref{fig:pipeline} summarizes the study.
+
+Our main observations are that low-rank text alignment is detectable, all three description sources support above-null transfer, and MPNet text gives the highest observed CCA mean. Nevertheless, a positive average difference between tuned regularized/PCA CCA and minimally regularized CCA does not survive the planned multiplicity correction. Descriptive source rankings should also not be mistaken for new confirmatory tests. These distinctions make the result more informative than selecting a single favourable fold or accuracy.
+
+\figfull{01_pipeline.pdf}{Study workflow. Sensor scaling, PCA, mapping and hyperparameter selection use the appropriate seen training activities only. At test time the classifier chooses among three or four unseen descriptions. The frozen description encoders are not trained in this study.}{fig:pipeline}
+
+\section{Related work and scope}
+Semantic transfer for sensor recognition has been studied using word embeddings \citep{matsuki2019} and video representations \citep{tong2021}. TEZARNet uses temporal sensor modelling with video-derived auxiliary information \citep{deelaka2023}. Simple linear zero-shot approaches provide a useful methodological precedent \citep{romera2015}; our ridge baseline is ordinary multivariate ridge regression, rather than a claimed reproduction of that paper's complete objective. CCA is a classical two-view method whose regularized variants address covariance estimation and numerical conditioning \citep{hardoon2004}. We use frozen PE representations \citep{bolya2025} and a public MPNet sentence encoder within the Sentence Transformers framework \citep{reimers2019,mpnetcard}.
+
+The experiment is deliberately confined to these classical methods. It does not compare numerical results with a neural benchmark that used different channels, windowing or candidate sets. The earlier local HAR pipeline provides raw data, frozen vectors and the published class grouping, but its GADF and ten-second benchmark tensors are not used. All classifier fitting in this report is closed-form linear algebra.
+
+\section{Data and fixed representations}\label{sec:data}
+\subsection{Sensor windows and activity coverage}
+PAMAP2 contains 18 activities recorded from nine participants using three inertial measurement units \citep{pamap2}. We retain the $\pm16g$ accelerometer and gyroscope axes at the hand, chest and ankle: 18 axes in total, sampled at 100~Hz. Protocol and Optional files are combined while restoring the original participant identities of Optional recordings. Treating those files as additional people would invalidate participant-held-out evaluation.
+
+We split recordings at activity changes, activity~0, non-increasing timestamps or gaps exceeding $0.015$~s. Missing values are interpolated within a continuous labelled segment, extending the nearest finite value at its edges. An entirely missing channel causes that segment to be excluded and audited. Windows contain 521 samples, with stride 511. For compatibility with the earlier reader's start schedule, candidate starts are
+\[
+\texttt{arange}(0,L-521,511)\texttt{[:-1]},
+\]
+where $L$ is segment length. This deliberately omits the final candidate window. There is no resampling or per-window min--max normalization. Continuous segmentation and float64 precision differ from the old reader's zero-label skipping and float16 conversion; the study is therefore not a byte-identical reader reproduction.
+
+The prepared matrix has 5,146 windows. Coverage is strongly uneven (Figure~\ref{fig:coverage}): computer work has 600 windows, while playing soccer has 87. Watching TV and car driving occur only for participant~101. Participant~109 contributes only five represented activities after preparation. These are properties of the analysed windows, not assumptions of complete participation.
+
+\figfull{02_data_coverage.pdf}{Prepared-data coverage. Nonzero cells give the number of windows for each activity and participant; blank cells have no windows. The right panel gives total class support and the number of represented participants. Optional-file identities have already been restored. Unequal coverage matters especially for leave-one-participant-out evaluation.}{fig:coverage}
+
+\subsection{The 378 sensor features}
+The 18 axes and six triad magnitudes form 24 signals. Each signal contributes 15 fixed statistics: mean, population standard deviation, minimum, maximum, median, interquartile range, skewness, excess kurtosis, mean-square energy, mean-crossing rate, dominant non-DC frequency, and four spectral-band energies. The bands are $[0,0.5)$, $[0.5,3)$, $[3,10)$ and $[10,50]$~Hz. Spectral energy is calculated from the one-sided FFT periodogram of the demeaned signal and normalized so the band sum equals population variance. Three axis correlations per accelerometer/gyroscope triad add 18 features:
+\[
+p=24\times15+6\times3=378.
+\]
+The feature list was fixed before the real test-fold results. Constant-signal skewness, kurtosis and zero-variance correlations are defined as zero. Appendix~\ref{app:implementation} gives further implementation details.
+
+\subsection{Frozen activity descriptions}
+We compare three separately normalized representations:
+\begin{itemize}
+\item \textbf{PE text:} a 1,024-dimensional vector for \texttt{a video of a person \{activity\}.}, using lower-case activity names.
+\item \textbf{MPNet text:} a 768-dimensional vector for \texttt{a person \{activity\}}, from \texttt{all-mpnet-base-v2} \citep{mpnetcard}.
+\item \textbf{PE video:} a 1,024-dimensional activity mean of normalized clip vectors, followed by normalization of the class mean.
+\end{itemize}
+The video inputs contain 177 supplied clip vectors: 8--10 per activity. Text and video are not mixed. The supplied PE extraction code identifies PE-Core L/14, but the original checkpoint revision is not recorded; we preserve the exact supplied vector hashes and disclose that provenance limit. The MPNet revision and all 18 prompts are recorded exactly. No hand-written attribute annotations or new encoder training are introduced.
+
+\subsection{Dimensionality and conditioning}
+There are more windows than sensor features, so this is not a literal $p>n$ sensor-sample problem. The high-dimensional constraint is the small number of distinct activity descriptions: the centered description rank is at most $C-1=17$, and each outer training set contains only 14 or 15 seen activities. Sensor features are also highly collinear. The standardized covariance has numerical rank~372 at relative tolerance $10^{-12}$, and condition number $4.93\times10^7$ on its numerical support.
+
+Figure~\ref{fig:geometry} shows that 32 sensor PCs explain $78.90\%$ of all-class variance and 128 explain $96.10\%$; 77, 116 and 196 PCs are needed for $90\%$, $95\%$ and $99\%$, respectively. Description variance is more distributed: the first five PCs explain $58.22\%$ for PE text, $52.50\%$ for MPNet and $57.74\%$ for PE video. These are descriptive all-class summaries. Each predictive fit estimates its own training-only transformations.
+
+\figfull{03_geometry.pdf}{Geometry of the prepared spaces. (a) The standardized sensor covariance is nearly singular; the dashed line is the relative rank threshold. (b) Sensor variance concentrates in far fewer than 378 PCs. (c) Description variance is spread across the activity-limited subspace. These plots describe all classes and are not the PCA fits used to score outer unseen folds.}{fig:geometry}
+
+\section{Methods}\label{sec:methods}
+\subsection{Why unrestricted CCA cannot identify semantic pairing}
+Let $Z\in\{0,1\}^{n\times C}$ be the one-hot activity matrix and $V\in\R^{C\times q}$ the class-description matrix. The window-level description targets are $Y=ZV$. Let $H=I-\frac{1}{n}\mathbf{1}\mathbf{1}^{\mathsf T}$ center rows.
+
+\noindent\textbf{Proposition (description--label invariance).}
+\emph{If $V$ has full row rank, the canonical-correlation spectrum of unrestricted, unregularized CCA between $X$ and $ZV$ equals that between $X$ and $Z$. It is invariant to permutations of the description rows.}
+
+\noindent\emph{Proof.} Full row rank gives a right inverse $R$ with $VR=I_C$. Since $HZV=(HZ)V$, one inclusion is $\col(HZV)\subseteq\col(HZ)$. Conversely, $HZ=(HZV)R$, giving the opposite inclusion. Unregularized CCA depends on the two centered column spaces, so their canonical angles and correlations agree. A row permutation preserves full row rank. $\square$
+
+CCA with class indicators is related to Fisher discriminant analysis \citep{hastie2009}. This observation concerns the canonical spectrum and associated sensor subspace, not invariance of every nearest-prototype classifier. Description geometry can matter when rank is restricted or the description-side covariance is regularized. Our H1 test uses the former route; the predictive family can use both. A numerical check against permuted descriptions and one-hot indicators is included in every source's H1 record.
+
+\subsection{Training-only preprocessing and regularized CCA}
+Standardize sensor columns using only training-window means and population standard deviations. A zero standard deviation is replaced by one. Sensor PCA retains $k$ unwhitened components. Description PCA is fitted to the unweighted set of seen class vectors and retains $r$ components. The subsequent covariance estimates weight repeated descriptions by the number of training windows belonging to each class. Means for covariance estimation are therefore window-weighted.
+
+For centered retained matrices $X_k$ and $Y_r$, estimate $S_{xx}$, $S_{yy}$ and $S_{xy}$ with divisor $n_{\rm train}-1$. Ridge penalties are relative to mean retained covariance variance:
+\begin{equation}
+\lambda_x=\alpha_x\frac{\tr(S_{xx})}{k},\qquad
+\lambda_y=\alpha_y\frac{\tr(S_{yy})}{r}.
+\label{eq:penalty}
+\end{equation}
+CCA is computed from the SVD
+\begin{equation}
+M=(S_{xx}+\lambda_x I)^{-1/2}S_{xy}(S_{yy}+\lambda_y I)^{-1/2}
+ =U\operatorname{diag}(\rho)Q^{\mathsf T},
+\label{eq:cca}
+\end{equation}
+using symmetric pseudoinverse square roots. The retained-space projection weights are $A=(S_{xx}+\lambda_x I)^{-1/2}U$ and $B=(S_{yy}+\lambda_y I)^{-1/2}Q$. A relative $10^{-12}$ eigenvalue tolerance defines numerical support; canonical singular values below $10^{-10}$ of the largest are discarded. In regularized fits, the saved $\rho$ values are singular values of this objective, not held-out Pearson correlations.
+
+\subsection{Unseen prediction and baselines}
+For unseen candidate set $\mathcal U$, predict
+\begin{equation}
+\widehat c=\argmax_{c\in\mathcal U}\cos\!\left(W A^{\mathsf T}\widetilde x,
+                W B^{\mathsf T}\widetilde v_c\right),
+\quad W\in\{I,\operatorname{diag}(\sqrt\rho)\}.
+\label{eq:predict}
+\end{equation}
+Here tildes denote the correctly centered, training-transformed retained coordinates. Applying $\sqrt\rho$ on both sides produces rho-weighted inner products and norms. There are three or four candidates per outer fold; this is restricted-unseen zero-shot recognition, not generalized zero-shot or 18-way deployment recognition.
+
+The \textbf{minimal CCA} reference retains full sensor and seen-description rank, uses $\alpha_x=\alpha_y=10^{-10}$, and does not weight dimensions by $\rho$. \textbf{Ridge regression} maps standardized sensors to original description vectors with an intercept. Its compact computation preserves the full norm of unseen descriptions, including components orthogonal to the seen-description span. Predictions use cosine similarity in that original description space. Ridge has its own inner alpha selection.
+
+The \textbf{shuffled-description baseline} reassigns all 18 activity vectors, reruns inner model selection, and uses the same assignment for training, validation and unseen candidate prototypes. It is a complete-pipeline null. The \textbf{supervised reference} is shrinkage LDA \citep{ledoit2004}, fitted on the other participants' labelled activities and predicting among all 18 labels. It uses a different task and is not a matched numerical upper bound for Equation~\eqref{eq:predict}.
+
+\subsection{Fixed hyperparameter selection}
+The CCA grid has $k\in\{32,128,\text{full}\}$, $r\in\{3,5,\text{full seen rank}\}$, $(\alpha_x,\alpha_y)\in\{(0.01,0.01),(1,1)\}$ and rho weighting on/off: $3\times3\times2\times2=36$ candidates. Penalties are paired, not independently swept. Ridge alphas are $\{0.001,0.1,10\}$. ``Full'' description rank is still bounded by the seen activities, not the embedding dimension.
+
+For each outer fit, split available seen activities into three fixed pseudo-unseen groups. Each inner fit re-estimates standardization, both PCAs and the map using the remaining inner activities; validation candidates are only that held-out group. Select the setting with the largest equal mean of its three inner macro scores, resolving ties by fixed grid order. Outer unseen windows and labels never enter these fits or selections. Repeat this selection for every H2 permutation.
+
+\section{Evaluation and hypotheses}\label{sec:evaluation}
+\subsection{Class folds and aggregation}
+The five published activity groups inherited from the earlier Tong/TEZARNet setup \citep{tong2021,deelaka2023} have sizes $(4,4,4,3,3)$. Each activity is unseen once per grouping. Ten additional fixed random regroupings have the same sizes. There are therefore 55 observed folds per description source: five published and 50 random. The published grouping is a separate sensitivity view; the statistical comparison uses ten random-group means.
+
+For unseen fold $f$, define macro recall over its represented activities:
+\begin{equation}
+a_f=\frac{1}{|\mathcal U_f|}\sum_{c\in\mathcal U_f}
+\frac{\#\{i:y_i=c,\widehat y_i=c\}}{\#\{i:y_i=c\}}.
+\end{equation}
+All primary folds contain their candidate classes. Average the five $a_f$ values equally to obtain a grouping score; average the ten random-group scores for the main result. Mean fold chance is
+\[
+a_{\rm chance}=\frac{3(1/4)+2(1/3)}{5}=\frac{17}{60}=28.3333\%.
+\]
+Reported SD measures variation across dependent regroupings, not uncertainty from independent datasets or stochastic training seeds.
+
+\subsection{H1: shared rank-restricted structure}
+Fit all 18 activities with full standardized sensor features, unregularized covariance support and description ranks $r\in\{2,3,5\}$. For each source/rank use $T=\sum_{j\le r}\rho_j^2$. Compare the true pairing with 1,000 uniform random activity--description assignments. Whole class vectors, not individual windows, are permuted. The one-sided Monte Carlo p-value is
+\begin{equation}
+p=\frac{1+\sum_{b=1}^{1000}\mathbf1\{T_b\ge T_{\rm true}\}}{1001}.
+\label{eq:permp}
+\end{equation}
+The numerical comparison allows a $10^{-12}$ tolerance for ties. H1 does not measure out-of-class prediction; H2 addresses that separately.
+
+\subsection{H2: transfer above the pairing null and chance}
+For each permutation index, use the same seeded all-class assignment across all 50 random folds and all description sources. Fit and tune the complete pipeline for that reassignment. Average its five folds within each grouping and then its ten group means. Compare the true grand mean to 1,000 such null means using Equation~\eqref{eq:permp}. Per-group pairing p-values are retained as descriptive diagnostics. A one-sided signed-rank test compares the ten true grouping scores with their mean fold chance.
+
+\subsection{H3: regularized/PCA versus minimal CCA}
+Compare the ten paired group means of tuned CCA and minimal CCA using a two-sided Wilcoxon signed-rank test. A positive average alone, or a small two-sided p-value without its direction, does not establish improvement. This is a comparison of method families: truncation, penalties and possibly weighting can all differ.
+
+Apply Holm correction \citep{holm1979} to all nine H1 source/rank tests, three H2 pairing tests, three H2 chance tests and three H3 tests as separate families. Correcting all nine H1 combinations is more conservative than correcting sources separately at each rank. Regroupings reuse the same windows and activities; Wilcoxon results are sensitivity evidence, not independent population replication. Pairing tests condition on the dataset and exchangeability of the activity--description assignments.
+
+\subsection{Participant-held-out robustness}
+Leave one participant out (LOPO), and repeat tuned CCA on the five published class folds. Both fitting and inner selection exclude that participant. Keep all outer candidate descriptions, report actually supported test classes, and exclude unavailable seen classes from fitting with an explicit record. Empty held-out test folds are skipped rather than assigned zero accuracy. The planned summary averages valid folds within a person, then the nine person scores. We additionally report a clearly labelled exploratory pooling: each window is predicted once and the 18 class recalls are averaged equally. This changes aggregation, not the model or candidate sets.
+
+\section{Results}\label{sec:results}
+\subsection{Low-rank text alignment is detectable}
+Figure~\ref{fig:h1} and Table~\ref{tab:h1} show the full H1 results. MPNet text passes the corrected threshold at all three ranks ($p_{\rm Holm}=0.008991$). PE text passes at ranks two and three, but rank five does not survive correction. PE video does not pass any of these predefined H1 comparisons. The result supports low-rank text alignment; it does not show that all description spaces have detectable structure at every tested rank.
+
+\begin{table}[!htbp]\centering\small
+\caption{H1 rank-restricted alignment. Null means use 1,000 pairing permutations; Holm correction is over all nine source/rank tests.}\label{tab:h1}
+\input{tables/h1}
+\end{table}
+\figfull{04_h1_nulls.pdf}{H1 null distributions for every source and rank. Colored histograms are the 1,000 shuffled-pairing statistics; black vertical lines are the true statistics. Annotations show the corrected p-values. The statistic is the sum of squared canonical correlations, not recognition accuracy.}{fig:h1}
+
+The unrestricted unregularized spectrum coincides with one-hot CCA to within $2.44\times10^{-15}$ across sources, consistent with the proposition. Appendix Figure~\ref{fig:invariance} shows the equality. High unrestricted correlations alone would therefore not have answered the semantic question.
+
+\subsection{All sources transfer above the full pairing null}
+Tuned MPNet CCA reaches $\MPNetAccuracy\pm\MPNetSD\%$ across the ten random regroupings (Table~\ref{tab:primary}). PE text reaches $50.47\%$ and PE video $52.90\%$. Their null means are close to chance, approximately $28\%$. Every H2 pairing comparison survives the correction over sources ($p_{\rm Holm}=\TransferP$). The chance comparisons also pass ($p_{\rm Holm}=0.002930$), subject to the dependence caveat above.
+
+\begin{table}[!htbp]\centering\small
+\caption{Primary transfer results in percent. Values before the null column are mean $\pm$ sample SD over ten random regroupings; SD is descriptive. Shuffled CCA is the mean of the 1,000 full-pipeline null means. All folds use three or four unseen candidates.}\label{tab:primary}
+\input{tables/primary}
+\end{table}
+\figfull{05_h2_nulls.pdf}{H2: the true mean transfer score (solid black) versus the distribution of 1,000 fully retuned null means. Dashed gray lines show $28.33\%$ mean fold chance. Each null mean averages the same 50 random folds. Zero exceedances are reported with the plus-one p-value, never as $p=0$.}{fig:h2}
+\figfull{06_transfer_comparison.pdf}{Scores across the ten random regroupings. Light lines pair the same grouping across tuned CCA, minimal CCA and ridge; colored dots are group scores and black diamonds are means. These are dependent sensitivity cases, not ten independent validation datasets.}{fig:transfer}
+
+MPNet's CCA mean is 4.99 percentage points above PE text and 2.56 above PE video. Its mean also exceeds its ridge mean by 2.85 points. Those source and baseline rankings are descriptive: the study did not prespecify a separate confirmatory source-superiority test. The result is useful transfer in this fixed setup, rather than a universal claim that text is better than video or that CCA always beats ridge.
+
+\subsection{Regularization's average gain is not confirmed after correction}
+All mean H3 differences are positive, but no source passes the planned correction (Table~\ref{tab:h3}). MPNet has the largest mean gain, $+\MPNetGain$ percentage points. Its raw p-value is $0.027344$, while the corrected value is $\MPNetHThreeP$. PE text and PE video have corrected p-values $0.464844$. Thus H3 is not confirmed at $0.05$.
+
+\begin{table}[!htbp]\centering\small
+\caption{H3 paired comparisons over ten random-group means. Gains are percentage points, not relative percentage changes. Positive groups count the groupings where tuned CCA exceeds minimal CCA.}\label{tab:h3}
+\input{tables/h3}
+\end{table}
+\figfull{07_h3_paired_differences.pdf}{Every H3 paired difference. Gray points indicate negative cases, the solid vertical reference is zero, and dashed colored references are mean differences. MPNet improves in seven groups but worsens in three; the corrected evidence does not establish a reliable improvement.}{fig:h3}
+
+Failure to reject is not proof of equivalence or zero benefit. It means this fixed method-family comparison has not demonstrated the claimed advantage after correction. A controlled ablation would be required to isolate X-side ridge, Y-side ridge, PCA or weighting effects.
+
+\subsection{Published-fold results expose split sensitivity}
+The published grouping gives a different pattern (Table~\ref{tab:published}; Figure~\ref{fig:splits}). MPNet tuned CCA remains near its random-regrouping mean at $54.91\%$. For PE video, however, minimal CCA scores $58.02\%$ and tuned CCA $45.37\%$. Correct seen-only tuning does not guarantee an improvement for every unseen grouping. Reporting only the published split or the best method within it would hide this instability.
+
+\begin{table}[!htbp]\centering\small
+\caption{Published grouping, reported separately. Values are equal means over its five fold macro accuracies, in percent. Mean fold chance remains $28.33\%$.}\label{tab:published}
+\input{tables/published}
+\end{table}
+\figfull{08_split_sensitivity.pdf}{Split sensitivity. Stars mark the published grouping; circles show the ten random grouping means. The comparison makes visible the particularly favourable published result for minimal PE-video CCA and the weaker result of its tuned family on that same grouping.}{fig:splits}
+
+Selection frequencies also limit a simplistic low-rank interpretation. MPNet selects 32 sensor PCs in 31 of 55 observed fits, but full seen-description rank in 30 of 55. H1's low-rank alignment is therefore not evidence that a two-, three- or five-dimensional representation is always the best classifier. Appendix Figure~\ref{fig:selection} gives the joint frequencies. Selection is based only on inner seen classes, so those frequencies are descriptive outcomes, not a new tuning rule.
+
+\subsection{Participant robustness depends on activity coverage}
+Planned LOPO means are $43.96\%$ for PE text, $58.02\%$ for MPNet and $48.05\%$ for PE video (Table~\ref{tab:lopo}). Figure~\ref{fig:lopo} displays each person together with their recorded activity count. Participant~109's high MPNet score occurs with only five represented activities. The rare classes and unequal valid-fold counts prevent treating every person's score as an equally difficult, identically distributed task.
+
+\begin{table}[!htbp]\centering\small
+\caption{LOPO CCA. The first score is the planned mean over person/fold averages; its SD is across nine people with unequal coverage. The second is an exploratory class-macro pooling of the same saved predictions. Both are percentages and retain the original fold candidates.}\label{tab:lopo}
+\input{tables/lopo}
+\end{table}
+\figfull{09_lopo_coverage.pdf}{Participant-held-out results and coverage. Curves show the planned per-person aggregation, with three or four possible candidates per valid fold. Bars give the number of activities actually represented in that person's windows. A high point with sparse coverage is not automatically evidence of better participant generalization.}{fig:lopo}
+
+Pooled class-macro LOPO recalls are $41.29\%$, $58.40\%$ and $43.28\%$, respectively. Every prepared window is included once in this aggregation. For the supervised all-class LDA reference, the mean participant macro score is $\LDAMean\%$, whereas its pooled class-macro score is $\LDAPooled\%$. This large aggregation difference reinforces the need to report class coverage. LDA has training labels and 18 candidates, so neither value is a matched zero-shot ceiling. Watching TV and car driving cannot be learned from other participants when participant~101 is held out.
+
+\subsection{Strong average transfer coexists with severe class failures}
+Figure~\ref{fig:recalls} compares all activities and sources under published and pooled LOPO evaluation. On the published folds, MPNet recognizes running at $97.28\%$ recall and Nordic walking at $98.04\%$, but standing and car driving at $0\%$, cycling at $3.51\%$ and computer work at $14.50\%$. The average score masks these differences.
+
+\figfull{10_activity_recalls.pdf}{Per-class recalls in percent. The left three columns use published class folds; the right three pool the saved LOPO predictions by class. They preserve each activity's original fold candidates. LOPO pooling is exploratory. Zero cells and large protocol changes make class failures and coverage limitations visible.}{fig:recalls}
+\figfull{11_mpnet_confusion.pdf}{MPNet CCA on the published grouping. Rows sum to $100\%$ over the eligible candidates. Gray cells were never candidate pairs because the two activities belong to different unseen folds; they are not observed correct rejections in an 18-way task.}{fig:confusion}
+
+The confusion structure (Figure~\ref{fig:confusion}) suggests specific descriptive follow-ups: which candidate prototypes absorb standing and cycling windows, and whether their canonical-space geometry or class support explains the attraction. Such inspection is post hoc failure analysis. Changing prompts, features or penalties in response would create a new exploratory study rather than improve the credibility of the current test result.
+
+\section{Discussion and limitations}
+\paragraph{Alignment, prediction and regularization are distinct claims.}
+H1 supports rank-restricted text structure; H2 supports predictive transfer for all three sources; H3 does not establish that the chosen regularized/PCA family improves accuracy after correction. The video H1/H2 contrast is not contradictory: an all-class low-rank correlation statistic and a tuned predictive pipeline test different properties. The unrestricted invariance result explains why large training correlations alone are not semantic evidence.
+
+\paragraph{Few activities and dependence limit inference.}
+There are 18 semantic classes rather than thousands of independent descriptions. The 5,146 windows do not create 5,146 independent semantic units. Temporally nearby windows and the same participants recur across activity folds, and the ten regroupings repeatedly use the same classes. Pairing inference is conditional on this dataset and its assignment null; signed-rank results should not be generalized as ten independent replications. External validation would be stronger evidence than simply adding more regroupings.
+
+\paragraph{Coverage and task definitions matter.}
+The main protocol shares participants between seen and unseen activities. LOPO addresses that concern only partially because some activities are absent from most people. Restricted-unseen candidate sets make the task different from 18-way recognition. LDA has a separate supervised task and incomplete training support for rare held-out activities. These limitations preclude a deployment claim or a direct superiority claim against unmatched neural scores.
+
+\paragraph{Representation and search limits.}
+The feature list, short prompts and finite grid bound the study. The paired penalty grid does not independently explore every X/Y combination; H3 changes a family of choices at once. PE provenance identifies the model family and preserves bytes, but lacks the original checkpoint revision. Linear findings in these statistics do not determine whether nonlinear alignment would exist in another representation. Further model changes prompted by these results require a new configuration and an explicitly exploratory interpretation.
+
+\paragraph{Interpretability without causal overstatement.}
+All-class geometry and saved coefficient summaries in the appendix help describe the spaces. They are not additional validated predictive tests. Correlated features make coefficient magnitudes non-unique measures of relevance. We convert saved coefficients to training-standardized units and report within-model squared-norm shares, but do not interpret them as causal importance or compare them as calibrated effects across sources.
+
+\section{Conclusion and next steps}
+Fixed wearable-sensor statistics and frozen activity descriptions can support useful linear zero-shot transfer on PAMAP2. Rank-restricted alignment is clearest for MPNet text, and all three CCA description sources beat a fully retuned shuffled-pairing null. MPNet has the highest observed mean, $\MPNetAccuracy\%$, against $28.33\%$ mean fold chance. The planned corrected H3 test, however, does not confirm a regularization-family advantage.
+
+The completed study therefore provides both a positive finding about linear transfer and a qualified negative finding about its presumed regularization requirement. The next useful steps are failure analysis from saved predictions, matched minimal-CCA/ridge baselines under the same participant-held-out masks, and a prespecified ablation isolating regularization mechanisms. For claims beyond this dataset, a method frozen after PAMAP2 development should be evaluated on an external dataset. None of those optional follow-up fits is included in this report's results.
+
+\section*{Reproducibility and availability}
+The submission materials include code, prepared features/vectors, fixed folds and hyperparameters, original run metadata, prediction records, permutation assignments, figures and data-bound LaTeX tables. The project repository is \url{https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR}; it is private and access is required. Supplementary archives preserve complete raw result records. Plotting and report generation do not alter the recorded numerical implementation.
+
+An independent audit recalculated all observed/LOPO/LDA prediction metrics, group means and statistical corrections; it checked all 150,000 H2 assignments and 3,000 H1 permutations. Thirty selected deterministic replay checks passed. Null predictions are not stored, so the audit can replay only a fixed sample of those fits rather than reconstruct every null accuracy from saved predictions. Seventeen numerical/audit tests and notebook execution passed. Artifact consistency does not by itself establish modelling assumptions. Appendix~\ref{app:repro} gives the evidence counts and exact run identity.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\section{Implementation and exact class support}\label{app:implementation}
+\subsection{Signal statistics and missing values}
+Features are ordered signal-first: mean, SD, minimum, maximum, median, IQR, skewness, excess kurtosis, energy, mean-crossing rate, dominant frequency, then the four band energies. IQR uses NumPy's linearly interpolated quartiles. The mean-crossing rate is the fraction of adjacent samples with different truth values of signal greater than window mean. The FFT is applied after demeaning, with power divided by $N^2$ and doubled for non-DC positive frequencies except an even-length Nyquist bin. The six magnitudes are computed after per-axis interpolation. Population-moment conventions and zero-variance rules are fixed, not selected from test outcomes.
+
+\subsection{Description and split metadata}
+Every input vector is $L_2$-normalized. PE video averages normalized clip vectors and normalizes the class mean. MPNet uses revision \texttt{e8c3b32edf5434bc2275fc9bab85f82640a19130}. Its prompts and extraction package metadata are included with the input vectors. Optional files numbered 110--114 map to participants 101, 105, 106, 108 and 109, respectively. Random regroupings use seed 20261029 and pairing permutations use seed 82371.
+
+\begin{table}[!htbp]\centering\small
+\caption{Exact prepared support. Class IDs are zero-based implementation IDs, distinct from PAMAP2's raw labels. Published fold IDs correspond to the inherited five-group split.}\label{tab:support}
+\input{tables/class_support}
+\end{table}
+
+\subsection{Connection to course methods}
+PCA and SVD provide the low-rank transforms and CCA solver; multivariate covariance analysis diagnoses conditioning; ridge regression supplies a linear baseline and relative covariance penalties; CCA links the two views; and shrinkage LDA supplies a labelled participant-held-out reference. The same classical operations are used inside every nested fit. The frozen encoders supply inputs and are not trained by the project.
+
+\clearpage
+\section{Additional geometry and design visuals}
+\figfull{A1_feature_correlations.pdf}{Full standardized sensor correlation matrix. Blocks and redundant feature relations explain the near-singular covariance. The matrix is an all-class descriptive summary; the actual predictive scaling/PCA fits use seen training windows only.}{fig:correlations}
+\figfull{A2_cca_invariance.pdf}{Full-rank unregularized invariance. (a) The spectra for three description sources and one-hot class indicators overlap. (b) The maximum observed spectral discrepancies are of order $10^{-15}$. This numerical equality verifies the subspace argument rather than validating semantic alignment.}{fig:invariance}
+\figfull{A3_fold_assignments.pdf}{Every fixed activity assignment. Colors indicate the unseen fold ID within each grouping. The same 18 activities are reused across all rows; the picture makes the dependence among regroupings explicit.}{fig:folds}
+\figfull{A4_class_geometry.pdf}{All-class geometry, shown descriptively. Sensor vectors are class centroids after all-window standardization; description vectors are centered across the 18 classes and normalized. Each panel is a within-space cosine matrix. The axes are activities, not independently estimated CCA components, and the panels do not constitute another significance or transfer test.}{fig:classgeometry}
+
+\clearpage
+\section{Selection and standardized coefficients}
+\figfull{12_model_selection.pdf}{Joint frequencies of training-only selected sensor/description PCA dimensions over all 55 observed folds. Marginal annotations summarize rho weighting and the stronger paired penalty. These counts are outcomes of the fixed inner procedure, not a new prescription selected on the outer test scores.}{fig:selection}
+\figfull{A5_standardized_coefficients.pdf}{Descriptive coefficients for the saved published-fold-0 fit. Original-unit CCA weights are multiplied by the training sensor SD, and by $\sqrt\rho$ when the prediction rule uses rho weighting. Squared norms are summed by statistic family/body location and normalized within each model. These shares summarize coefficients of correlated features; they are not unique predictive contributions, causal effects or cross-model calibrated importance.}{fig:weights}
+
+\clearpage
+\section{Audit, evidence and reproduction}\label{app:repro}
+\begin{table}[!htbp]\centering\small
+\caption{Audited evidence coverage. Empty participant/class-fold combinations are explicit skips; all other LOPO records include predictions and weights.}\label{tab:audit}
+\input{tables/audit}
+\end{table}
+
+The immutable numerical run identifier is
+\begin{center}\footnotesize\texttt{e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361}.\end{center}
+Input/code SHA256 identities, Python and numerical-library versions, the fixed configuration and every fold are recorded in the run manifest. The initial tested numerical environment includes Python~3.12.0, NumPy~1.26.4, SciPy~1.17.1 and scikit-learn~1.7.1. Feature/vector preparation and numerical results remain separate from the added audit/figure/report utilities.
+
+The 150,000 null records comprise three sources, ten regroupings, five folds and 1,000 permutations. Each null repeats 36-candidate, three-fold inner scoring; it is not a null obtained by shuffling outputs from the observed fit. The same permutation index has the same activity-vector assignment across folds and sources. H1 stores all three rank statistics per permutation record.
+
+Selected replays check observed published/random folds, null indices zero and 999, and participants 101 and 109. Observed and LOPO predictions matched exactly; sampled null accuracies and inner CCA selections matched. Replays use the recorded implementation, whereas separate tests check covariance/SVD algebra and original-description-space ridge predictions against direct calculations. The audit does not independently refit all 150,000 null models or establish participant/activity sampling independence.
+
+To regenerate this report's plots and tables from compatible local inputs, run from the project root:
+\begin{verbatim}
+.venv\Scripts\python.exe scripts\build_submission_figures.py
+.venv\Scripts\python.exe scripts\build_submission_tables.py
+\end{verbatim}
+The plotting utility caches the complete null arrays after checking IDs and assignments, binds that cache to the audited run, and records figure hashes. All new all-class geometry and coefficient summaries are labelled descriptive. To compile the standalone report sources, run in this directory:
+\begin{verbatim}
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+bibtex main
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+\end{verbatim}
+The appendix is supplementary analysis of the completed fixed study. It does not replace the primary metric, add unplanned confirmatory tests or report results from any prospective next-stage experiment.
+
+\end{document}

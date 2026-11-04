@@ -1,5 +1,11 @@
 # HDDA: a linear shared subspace for zero-shot HAR
 
+**Submission-ready paper:** [compiled PDF](output/pdf/HDDA_Final_Report.pdf),
+[LaTeX source](reports/submission/main.tex), [portable source ZIP](reports/submission/HDDA_LaTeX_Source.zip),
+and [17-figure gallery](reports/submission/FIGURE_GALLERY.md). The 21-page paper
+includes seven data-bound tables and a visual appendix. Report reproduction and
+compilation instructions are in [reports/submission/README.md](reports/submission/README.md).
+
 This folder implements the supplied proposal using PAMAP2 statistics, PCA, regularized CCA, ridge regression, permutation tests and shrinkage LDA. No neural network is trained. Everything needed for the numerical study is local to this project; the original HAR repository is only a source of raw data and frozen PE vectors.
 
 **Completed and audited on 5 November 2026:** MPNet text CCA reached **55.46%** mean unseen-activity accuracy versus **28.33%** mean fold chance. All three sources beat the corrected shuffled-pairing null; the regularized/PCA family's advantage over minimal CCA was **not confirmed after correction**. See the [final report](FINAL_REPORT.md), [audit](reports/final/AUDIT.md), [saved evidence](reports/final/) and [optional next-stage plan](docs/NEXT_STAGE_PLAN.md).

@@ -1,5 +1,19 @@
 # Repository contents and result snapshot
 
+## Submission paper and visual analysis
+
+The final course paper is `output/pdf/HDDA_Final_Report.pdf` (21 pages, including
+references and appendices). Editable LaTeX, bibliography, seven generated tables
+and 17 PDF/PNG figure assets are in `reports/submission/`. Its
+`HDDA_LaTeX_Source.zip` compiles independently of the experiment data folders;
+the figure gallery and compilation instructions are included. Figure/table
+manifests bind the visual analysis to the audited numerical run. Validation is
+recorded in `validation/submission_verification.json`.
+
+This report adds descriptive geometry, coefficient and visualization analyses,
+not new classifier fits or confirmatory experiments. The completed raw-result
+archive and original numerical code remain unchanged.
+
 ## Completed study: 5 November 2026
 
 `FINAL_REPORT.md` is the audited narrative report. `reports/final/` contains the

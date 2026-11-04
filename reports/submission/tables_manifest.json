@@ -1,0 +1,22 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "audit_sha256": "5f761610488acbb9d0036ed5e7f5cc32781972eacb7880fdef1802b03dd67d2a",
+  "generated_tables": [
+    "audit.tex",
+    "class_support.tex",
+    "h1.tex",
+    "h3.tex",
+    "lopo.tex",
+    "primary.tex",
+    "published.tex"
+  ],
+  "macros": {
+    "MPNetAccuracy": "55.46",
+    "MPNetSD": "4.89",
+    "MPNetGain": "3.65",
+    "MPNetHThreeP": "0.082031",
+    "TransferP": "0.002997",
+    "LDAMean": "79.21",
+    "LDAPooled": "68.48"
+  }
+}

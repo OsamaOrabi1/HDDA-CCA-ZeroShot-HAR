@@ -1,0 +1,18 @@
+Figure: 01_pipeline
+Figure: 02_data_coverage
+Figure: 03_geometry
+Figure: A1_feature_correlations
+Figure: 04_h1_nulls
+Figure: 05_h2_nulls
+Figure: 06_transfer_comparison
+Figure: 07_h3_paired_differences
+Figure: 08_split_sensitivity
+Figure: 09_lopo_coverage
+Figure: 10_activity_recalls
+Figure: 11_mpnet_confusion
+Figure: 12_model_selection
+Figure: A2_cca_invariance
+Figure: A3_fold_assignments
+Figure: A4_class_geometry
+Figure: A5_standardized_coefficients
+Created 17 figure assets (PDF + PNG)

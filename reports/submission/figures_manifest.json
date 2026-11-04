@@ -1,0 +1,109 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "audit_sha256": "5f761610488acbb9d0036ed5e7f5cc32781972eacb7880fdef1802b03dd67d2a",
+  "generator_sha256": "748a15cda858d5d56365d99c61c4daf1b55a954f0ed6c925f67ebb6f1614d2e2",
+  "figures": [
+    {
+      "file": "01_pipeline",
+      "description": "Study pipeline and separation of seen-only fitting from unseen candidate prediction.",
+      "pdf_sha256": "265903d1580b87ad36e805f860e494509ab2fba271e082605368186084d5a4fd",
+      "png_sha256": "52f0374d9799b9e41109bfb0d2223189c181ff52f44d19ef40eaa698cd677b29"
+    },
+    {
+      "file": "02_data_coverage",
+      "description": "Counts, class imbalance and participant coverage in the actual prepared windows.",
+      "pdf_sha256": "db8141d7d948c3f1630d0781572c3ba7b0227d63ea7231298159c014c1f90835",
+      "png_sha256": "519f161ed8a89e6cd4fa9e1ef32ddf316befa1ee3c21a11e6e4cfbb20e6efe88"
+    },
+    {
+      "file": "03_geometry",
+      "description": "Eigenvalue conditioning and explained variance of sensor/description spaces; all-class descriptive analysis only.",
+      "pdf_sha256": "b3c56d98447b13b2f4d7871420ac0de311a432d8a53cd47e8a8ce258d68ef35e",
+      "png_sha256": "9d91f078bd2923a0bfe48e922b168bbeb39ba3e9b6e868b07a876b87b6af78d5"
+    },
+    {
+      "file": "A1_feature_correlations",
+      "description": "Full 378-feature correlation structure, before any model fit.",
+      "pdf_sha256": "fdf6e1e42527ec616f221cbc38a2cd8311ca5cf563f34de0bb45c44d93aff17d",
+      "png_sha256": "d2e07e8fa875775a7036e43e1d920646ab4e9f2aa5a5426c490043c93a8f31be"
+    },
+    {
+      "file": "04_h1_nulls",
+      "description": "All nine rank-restricted H1 null distributions; black lines are true pairing statistics.",
+      "pdf_sha256": "e0518a17495d44b0cec112b4c503fe68e9063efe533be22f4ca1960a89d96085",
+      "png_sha256": "321dec10938334dbebd803ec9e0d80723b3327c40ceaddb6cd1cc7fb0c32103e"
+    },
+    {
+      "file": "05_h2_nulls",
+      "description": "H2 complete-pipeline null means across 50 random folds, compared with true pairing and chance.",
+      "pdf_sha256": "a122b248804f8d3f8be016407c673bbeb8dcd467355bfe7f46781f7d70990ec2",
+      "png_sha256": "0e3760740b3e02022f3153b4c56b53a2124b08d0c503f0fb1f35e444f8558749"
+    },
+    {
+      "file": "06_transfer_comparison",
+      "description": "Paired scores of each random regrouping across methods; diamonds denote means, not confidence limits.",
+      "pdf_sha256": "75f75683b8a9ba3c160a21b747480efa6ddaaf2258c1ac10857d3876782c38a6",
+      "png_sha256": "6af20a53dbdfebc61e9eeb4ce8dd0a53e4fa1494b5ec4ff14804a9ca583307ab"
+    },
+    {
+      "file": "07_h3_paired_differences",
+      "description": "Every paired H3 difference, including negative cases; dashed lines show average differences.",
+      "pdf_sha256": "4cdaaea5af20aa8de659bdbef3b6c5556f3f74dbcc1126fae3a81c6b5dd618ad",
+      "png_sha256": "f72b0287f793aeccff064579e1d407755455b18557910c14b3c990f57cca877b"
+    },
+    {
+      "file": "08_split_sensitivity",
+      "description": "Published grouping (stars) versus all ten random grouping means (circles); no independent-replicate error bars.",
+      "pdf_sha256": "bda7c0c228d8015a5f0f771fa0ab5de3d32d62f01399bfef1135cbe03171b24b",
+      "png_sha256": "4e50a10fa888b98b528244cc73e7f7908334dcd78c2adfa6dcf77fba2e4658fd"
+    },
+    {
+      "file": "09_lopo_coverage",
+      "description": "Participant-held-out CCA scores together with actual activity coverage; LDA is not plotted as a matched zero-shot method.",
+      "pdf_sha256": "78eff0a9c5ff3a2935114abab8bb43bcf488e2b2691a05f317cbf652c1cf2055",
+      "png_sha256": "e36603f819ac5503c2c05293161c82ca3bd8ee4f4204f5db6cedf4d195f3bed9"
+    },
+    {
+      "file": "10_activity_recalls",
+      "description": "Per-activity results across all sources and protocols; LOPO pooling is exploratory, with unchanged fold candidates.",
+      "pdf_sha256": "70147442f5637b0312c3a9cf23dc9014963d44aee19089f5c8d459b215f4d3d8",
+      "png_sha256": "cd547df8ab8fe2342865a2611e2e92395e8db1df8853e59d054a2b1c4c9b838d"
+    },
+    {
+      "file": "11_mpnet_confusion",
+      "description": "Confusion matrix with unavailable cross-fold candidates explicitly masked, rather than shown as zero errors.",
+      "pdf_sha256": "089b1c33ad1faf75803ba89bbfe068b69050294b21b5883e3b1d37d7d068a40a",
+      "png_sha256": "59c0b6725cd34a5b73ce5eea3a0b2f86aa6d9775fca2ee901dceef5597ce378d"
+    },
+    {
+      "file": "12_model_selection",
+      "description": "Seen-only selected PCA dimensions over 55 observed fits; counts and weighting/penalty frequencies are descriptive.",
+      "pdf_sha256": "50f3cab40b2cf10b35d5d50a1d45619e057d1fbe8362ac674cf10e591860a99b",
+      "png_sha256": "b0e11cdfee4280e0e5c4884fe6fd53d958c961d4cb8040fd81674ed8397cf70c"
+    },
+    {
+      "file": "A2_cca_invariance",
+      "description": "Full-rank CCA/indicator invariance at machine precision; not evidence of semantic transfer.",
+      "pdf_sha256": "eb20d170e6a06e3db6ff6b77de1320cda029a0073b0116b4f1509f2903f49c1b",
+      "png_sha256": "8fd1dc68f8a4d948566952395d794e3e5392baff699a7ffe0fa66934f8354dfd"
+    },
+    {
+      "file": "A3_fold_assignments",
+      "description": "All fixed folds, visualizing activity reuse and dependence among regroupings.",
+      "pdf_sha256": "461f580f62934e0aa451aeb0eeb3672d05572f52b0f648478224447c31d3c985",
+      "png_sha256": "a0c9681bf43011dfe6b53372e63936e53178676bddf35f960870662f259e3186"
+    },
+    {
+      "file": "A4_class_geometry",
+      "description": "All-class centered class geometry, a descriptive visualization rather than an additional hypothesis test.",
+      "pdf_sha256": "8e9b3a3d3f1291047d0c4318d5b1eca0c5b3650db23c925faa27298251bcb052",
+      "png_sha256": "465544485551b4c3fbe3ad9171613d99c6a5e81418c49807a41de777aa00a852"
+    },
+    {
+      "file": "A5_standardized_coefficients",
+      "description": "Saved published-fold-0 CCA weights converted to training-standardized units and grouped; not causal or unique feature importance.",
+      "pdf_sha256": "65b65554b0f96e0afb97340aeeda25f40ab02806663f648dd58b1dcd971bc35e",
+      "png_sha256": "66aa9aed2cc3d489748f5c871191e74e5f23ce29f32420e20c27974f06d103c0"
+    }
+  ]
+}
