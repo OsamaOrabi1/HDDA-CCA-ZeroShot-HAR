@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
   "pdf": "output\\pdf\\HDDA_Final_Report.pdf",
-  "pdf_sha256": "16812ad83832f5ffdde052914e104940374d5648a42ab11b271d33871ba809c7",
+  "pdf_sha256": "5a364e07b2df8967454392fed21371e1d57f5b3c06e8e13f89caf39c5698d8ff",
   "exploratory_run": "defense_20261217_4d83e5b2",
   "exploratory_metrics_sha256": "9347715e7750f3bc821afd269577b269d88882e292f47e94d7d929fa5c1e46c3",
   "pages": 27,
@@ -132,7 +132,7 @@
     },
     {
       "page": 20,
-      "characters": 3500,
+      "characters": 3454,
       "image_objects": 0,
       "text_preview": "9\nConclusion and next steps\nLinear models transferred information from activity descriptions to unseen movemen"
     },
@@ -182,8 +182,8 @@
   "visual_review": "Every page rendered; contact sheets and selected full-size pages require inspection",
   "portable_source": {
     "zip": "reports\\submission\\HDDA_LaTeX_Source.zip",
-    "bytes": 6655148,
-    "sha256": "cc0d675871cdc6a8a78b05320f17fa85d503c1622e89405cfdccb0e1934f2e0d",
+    "bytes": 6655093,
+    "sha256": "98c450fa7ed29f9cc7608bb9477f426f2450f32faa90d928ba91a880b6bb8fb4",
     "members": 84,
     "all_member_hashes_verified": true,
     "standalone_compile": "passed without project data/results",

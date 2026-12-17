@@ -65,7 +65,7 @@ evidence/followup/. The large archive of 150,000 null records is omitted.
 Copies of generator code are included in generators/ for inspection. They expect
 the full project directory layout and prepared/audited inputs; use the original
 scripts/ paths in the project to regenerate analyses. The full repository is:
-https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR (private; access required).
+https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR
 
 The original tests average folds equally. The exploratory comparisons give
 each activity equal weight. The follow-up adds no new confirmatory tests.

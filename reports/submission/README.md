@@ -39,4 +39,4 @@ confirmatory experiments. The original numerical code and results were not chang
 The course brief did not specify a report page limit or mandatory paper template.
 The report uses a conventional single-column research-paper format and places
 additional visual evidence and implementation details in appendices. It retains
-the proposal's author order. Repository access is private and is described as such.
+the proposal's author order. The [project repository](https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR) contains the full study and presentation.
