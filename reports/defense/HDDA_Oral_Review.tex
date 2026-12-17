@@ -1,0 +1,66 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=18mm,top=16mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,xcolor,amsmath}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{navy}{HTML}{17314B}
+\definecolor{teal}{HTML}{096E73}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\topline}[2]{{\color{teal}\small\bfseries HDDA \quad / \quad ZERO-SHOT ACTIVITY RECOGNITION \hfill #1 / 2}\par
+\vspace{7pt}{\color{navy}\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{5pt}\textcolor{teal}{\rule{\linewidth}{1pt}}\par}
+\newcommand{\q}[1]{\par\vspace{9pt}{\color{teal}\large\bfseries #1\par}\vspace{2pt}}
+\newcommand{\studyfooter}[1]{\vfill{\color{teal}\small #1\par}}
+\begin{document}
+\color{navy}\raggedright
+\topline{1}{What did we use from HDDA?}
+\q{A 30-second answer}
+We used HDDA to connect two sets of measurements. Each sensor window had 378 features, and each activity description had 768 or 1,024 numbers. But we had only 18 different activities. We used PCA to reduce the dimensions, CCA to find patterns shared by sensors and descriptions, and regularization to stabilize the calculations. Then we tested whether those patterns helped us recognize activities we had left out of training.
+
+\q{Why is this high-dimensional with 5,146 windows?}
+Imagine recording walking 500 times. We get 500 sensor windows, but we repeat the same walking description 500 times. We still have only one distinct walking vector. With 18 activities, the centered description matrix has at most \textbf{17 independent directions}. In a training fold, 14 or 15 activities give at most 13 or 14. We cannot directly invert a full description covariance matrix of size $1{,}024\times1{,}024$.
+
+\q{How did we use the course methods?}
+\textbf{1. Summarize and standardize.} We used means, spread, frequency information and correlations between sensor axes. The 24 signals gave $24\times15+18=378$ features. We subtracted each feature's training mean and divided by its training standard deviation. This puts features with different units on comparable scales.\par\vspace{6pt}
+\textbf{2. Check covariance and rank.} Covariance measures how two features vary together. Many sensor features carried similar information. The standardized sensor covariance had numerical rank 372 out of 378. Its largest retained eigenvalue was about 49 million times the smallest. Inverting tiny values can amplify noise.\par\vspace{6pt}
+\textbf{3. Apply principal component analysis (PCA).} PCA combines features into uncorrelated directions, ordered by variance. Eigenvectors give directions and eigenvalues give their variance. Across all sensor windows, 32 components retained 78.9\% of variance and 128 retained 96.1\%. Each prediction model fitted its PCA using only training data.\par\vspace{6pt}
+\textbf{4. Apply canonical correlation analysis (CCA).} For each training window, we pair the sensor vector $x$ with its activity description $y$. CCA looks for weights $a$ and $b$ so that $a^\top x$ and $b^\top y$ vary together as closely as possible. PCA asks what varies within one dataset. CCA asks what connects the two.\par\vspace{6pt}
+\textbf{5. Stabilize and solve.} We added ridge penalties to the two covariance matrices. We used their inverse square roots to scale the two sides, then singular value decomposition (SVD) to find paired directions. Without penalties this scaling is called whitening. With penalties, it limits the influence of unstable directions.\par\vspace{6pt}
+\textbf{6. Predict by cosine similarity.} We project a new sensor window and each possible description into the shared space. We choose the description pointing in the closest direction. We also tested giving stronger CCA directions more weight.
+\q{If the lecturer asks for the CCA formula}
+$S_{xx}$ and $S_{yy}$ measure covariance within the sensor and description features. $S_{xy}$ measures how the two sets vary together. We computed
+\[
+ (S_{xx}+\lambda_x I)^{-1/2}\, S_{xy}\, (S_{yy}+\lambda_y I)^{-1/2}
+ = U\,\mathrm{diag}(\rho)\,V^\top .
+\]
+The two outside factors scale each side. SVD gives paired directions in $U$ and $V$. With zero penalties the singular values $\rho$ are the canonical correlations. With penalties they measure the regularized fit. We evaluated prediction separately on held-out activities.
+\q{How do I remember the course connection?}
+Lectures 1--2 cover rank, covariance and scaling. Lecture 3 covers PCA and SVD. Lecture 4 covers ridge regression. Lectures 5 and 6 cover CCA and discriminant analysis.
+\studyfooter{Review slides 3--7 and 27. The report explains the data and the linear model on pages 3--6.}
+\newpage
+\topline{2}{Questions the lecturer may ask}
+\q{What did you discover about unrestricted CCA?}
+With all description directions available and no penalty, CCA gave the same correlations with simple class indicators as with the real descriptions. We even shuffled the descriptions and the correlations stayed the same. The largest difference from the indicator result was only $2.44\times10^{-15}$. A high training correlation alone could therefore be misleading. We restricted the rank and tested prediction separately.
+
+\q{What does rank mean on slide 7?}
+Rank three means we kept the first three description PCs. For the alignment test we tried 2, 3 and 5. We summed the squared canonical correlations and compared this sum with 1,000 shuffled pairings. MPNet passed at all three ranks, PE text at 2 and 3, and real video at none. Video still helped prediction, which answers a different question.
+
+\q{Did PCA or regularization always improve recognition?}
+No. In a follow-up we changed one setting at a time from the same basic CCA model. Keeping five description components changed recall by \textbf{+9.28 points for PE text, +2.58 for MPNet and $-3.15$ for real video}. High variance does not guarantee useful information for classification. Stronger penalties also had mixed effects.
+
+\q{How are ridge regression, regularized CCA and LDA different?}
+\textbf{Ridge regression} predicts the description from the sensor features and penalizes large coefficients. \textbf{Regularized CCA} learns a projection for each side. With MPNet, ridge reached 52.61\% and tuned CCA reached 55.46\% on the original fold average. \textbf{Linear discriminant analysis (LDA)} uses labelled class means and a shared covariance estimate. We used shrinkage to stabilize it. LDA had access to the other participants' activity labels, so it was a separate supervised reference.
+
+\q{How did you avoid learning from the test set?}
+We held out three or four entire activities in each outer fold. We chose among 36 CCA settings using three inner folds of training activities. We also tested new people by excluding one person at a time from training and tuning. The all-activity plots and alignment check were separate from prediction.
+
+\q{Is chance the same thing as shuffling?}
+Chance is a calculation. Three folds had four choices and two had three, so the average was $(3/4+2/3)/5=28.33\%$. Giving each activity equal weight instead gives $5/18=27.78\%$. Shuffling is an experiment. We reassigned descriptions, retuned the model and measured recall. All three original sources beat their shuffled scores.
+
+\q{Why are you cautious about the gain from tuning?}
+A paired Wilcoxon signed-rank test compared tuned and minimal CCA on the same ten groupings. MPNet gained 3.65 points, but the Holm correction across three sources raised its $p$-value from 0.027 to 0.082, above 0.05. The groupings also reused the same data. The overall benefit of tuning remains uncertain.
+
+\q{What limitation matters most for real use?}
+With held-out people, skeleton descriptions gave 66.19\% recall on new activities with only three or four choices. On the same windows, recall fell to 15.61\% with all 18 choices. The model chose a familiar label for 78.06\% of those windows.
+\studyfooter{Review slides 8--12, 20--22 and 24--27. See report pages 7--12, 15--19 and 24.}
+\end{document}

@@ -1,10 +1,29 @@
 # HDDA: a linear shared subspace for zero-shot HAR
 
-**Submission-ready paper:** [compiled PDF](output/pdf/HDDA_Final_Report.pdf),
-[LaTeX source](reports/submission/main.tex), [portable source ZIP](reports/submission/HDDA_LaTeX_Source.zip),
-and [17-figure gallery](reports/submission/FIGURE_GALLERY.md). The 21-page paper
-includes seven data-bound tables and a visual appendix. Report reproduction and
-compilation instructions are in [reports/submission/README.md](reports/submission/README.md).
+## Final submission · 18 December 2026
+
+| Material | Files |
+|---|---|
+| Report · 27 pages, 20 figures, 11 tables | [PDF](output/pdf/HDDA_Final_Report.pdf) · [LaTeX](reports/submission/main.tex) · [standalone source ZIP](reports/submission/HDDA_LaTeX_Source.zip) · [build instructions](reports/submission/README.md) |
+| Presentation · 23 main slides and 8 for questions | [PowerPoint with speaker notes](output/presentation/HDDA_Final_Presentation.pptx) · [PDF preview](output/presentation/HDDA_Final_Presentation.pdf) · [speaking script](reports/progress_slides/presentation_script.md) · [oral review](output/pdf/HDDA_Oral_Review.pdf) |
+| December experiments | [Findings and plots](reports/defense/RESULTS_AND_RECOMMENDATIONS.md) · [CSV tables](reports/defense/tables/) · [verified metrics](reports/defense/verified_metrics.json) · [experiment plan](docs/DEFENSE_EXPERIMENTS.md) |
+
+Across ten regroupings, skeleton descriptions raised average recall from **52.16% to 59.71%** compared with real video. In a separate test on held-out people, unseen recall fell from **66.19% to 15.61%** when all 18 activities became possible answers. The December comparisons are exploratory and weight each activity equally. The original November tests weight each fold equally.
+
+### Verify the saved results after cloning
+
+From the project root using Python 3.11 or 3.12 in a virtual environment, run
+
+```sh
+python -m pip install -r requirements.txt
+python scripts/restore_results.py
+python scripts/check_defense_results.py
+python -m unittest discover -s tests -v
+```
+
+The restore script verifies three archive hashes and unpacks the files needed to check the predictions. It leaves existing files intact and stops on a conflict. Use `python scripts/restore_results.py --full` for the full November permutation records. See [December run instructions](docs/DEFENSE_SERVER_RUN.md) to rerun all six stages from the archived inputs without the separate HAR checkout.
+
+## Original study
 
 This folder implements the supplied proposal using PAMAP2 statistics, PCA, regularized CCA, ridge regression, permutation tests and shrinkage LDA. No neural network is trained. Everything needed for the numerical study is local to this project; the original HAR repository is only a source of raw data and frozen PE vectors.
 

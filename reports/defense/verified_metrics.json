@@ -1,0 +1,264 @@
+{
+  "mean_class_recall": {
+    "pe_text": {
+      "cca": 0.4981160578262108,
+      "minimal": 0.4849038068853682,
+      "ridge": 0.4881658018823199
+    },
+    "mpnet_text": {
+      "cca": 0.5476221850537872,
+      "minimal": 0.5118869914042039,
+      "ridge": 0.5229337976172479
+    },
+    "pe_video": {
+      "cca": 0.5215712070230969,
+      "minimal": 0.5027794820708825,
+      "ridge": 0.48182679643384924
+    },
+    "sk_filtered": {
+      "cca": 0.5970567514033491,
+      "minimal": 0.52310665163865,
+      "ridge": 0.5028783202879887
+    },
+    "matched_18120": {
+      "cca": 0.5646183935784508,
+      "minimal": 0.47616681084455736,
+      "ridge": 0.49449349646583407
+    },
+    "matched_18121": {
+      "cca": 0.6064958319221827,
+      "minimal": 0.4973166742536427,
+      "ridge": 0.4777325918555809
+    },
+    "matched_18122": {
+      "cca": 0.5688908749317252,
+      "minimal": 0.5287280261261584,
+      "ridge": 0.5093296539054876
+    },
+    "matched_18123": {
+      "cca": 0.5865853493051192,
+      "minimal": 0.5071972968668345,
+      "ridge": 0.48847122296884465
+    },
+    "matched_18124": {
+      "cca": 0.6315029895204267,
+      "minimal": 0.5518781627418058,
+      "ridge": 0.47771165526471576
+    }
+  },
+  "skeleton_minus_video_pp": [
+    13.262023864836303,
+    12.988849048866413,
+    9.792580660077792,
+    -4.235545652849549,
+    -3.006026297406078,
+    15.30981327471938,
+    14.255992437434129,
+    3.715808995561387,
+    5.819527273542279,
+    7.5825207754700035
+  ],
+  "matched_mean": 0.5916186878515809,
+  "by_activity": {
+    "pe_text": {
+      "lying": 0.4229508196721311,
+      "sitting": 0.6805714285714286,
+      "standing": 0.16149584487534624,
+      "walking": 0.47951541850220264,
+      "running": 0.43315217391304345,
+      "cycling": 0.3549520766773163,
+      "Nordic walking": 0.511731843575419,
+      "watching TV": 0.9648148148148149,
+      "computer work": 0.48283333333333334,
+      "car driving": 0.05714285714285715,
+      "ascending stairs": 0.1610837438423645,
+      "descending stairs": 0.4546961325966851,
+      "vacuum cleaning": 0.7196374622356496,
+      "ironing": 0.7883259911894275,
+      "folding laundry": 0.7647368421052632,
+      "house cleaning": 0.7798882681564245,
+      "playing soccer": 0.26091954022988506,
+      "rope jumping": 0.48764044943820223
+    },
+    "mpnet_text": {
+      "lying": 0.2218579234972678,
+      "sitting": 0.6285714285714287,
+      "standing": 0.09058171745152353,
+      "walking": 0.898898678414097,
+      "running": 0.41032608695652184,
+      "cycling": 0.06485623003194887,
+      "Nordic walking": 0.7564245810055865,
+      "watching TV": 0.9580246913580247,
+      "computer work": 0.6656666666666666,
+      "car driving": 0.13904761904761903,
+      "ascending stairs": 0.4891625615763546,
+      "descending stairs": 0.4685082872928176,
+      "vacuum cleaning": 0.704833836858006,
+      "ironing": 0.7112334801762115,
+      "folding laundry": 0.798421052631579,
+      "house cleaning": 0.8494413407821231,
+      "playing soccer": 0.2597701149425287,
+      "rope jumping": 0.7415730337078652
+    },
+    "pe_video": {
+      "lying": 0.531967213114754,
+      "sitting": 0.8517142857142858,
+      "standing": 0.49806094182825483,
+      "walking": 0.6872246696035242,
+      "running": 0.7010869565217392,
+      "cycling": 0.3482428115015975,
+      "Nordic walking": 0.3712290502793296,
+      "watching TV": 0.7030864197530865,
+      "computer work": 0.6586666666666665,
+      "car driving": 0.0419047619047619,
+      "ascending stairs": 0.2482758620689655,
+      "descending stairs": 0.2906077348066299,
+      "vacuum cleaning": 0.6706948640483384,
+      "ironing": 0.5143171806167401,
+      "folding laundry": 0.7663157894736841,
+      "house cleaning": 0.729050279329609,
+      "playing soccer": 0.17471264367816092,
+      "rope jumping": 0.601123595505618
+    },
+    "sk_filtered": {
+      "lying": 0.6046448087431694,
+      "sitting": 0.6157142857142857,
+      "standing": 0.22742382271468148,
+      "walking": 0.8640969162995595,
+      "running": 0.4929347826086957,
+      "cycling": 0.41022364217252394,
+      "Nordic walking": 0.5089385474860336,
+      "watching TV": 0.984567901234568,
+      "computer work": 0.48983333333333345,
+      "car driving": 0.2857142857142857,
+      "ascending stairs": 0.6650246305418719,
+      "descending stairs": 0.5513812154696133,
+      "vacuum cleaning": 0.5184290030211479,
+      "ironing": 0.6753303964757709,
+      "folding laundry": 0.9078947368421051,
+      "house cleaning": 0.8178770949720671,
+      "playing soccer": 0.5011494252873563,
+      "rope jumping": 0.6258426966292134
+    }
+  },
+  "ablations": {
+    "pe_text": {
+      "minimal": 0.48490380688536816,
+      "sensor_ridge": 0.47881976521701813,
+      "description_ridge": 0.4852605945663377,
+      "both_ridge": 0.48204562280571756,
+      "sensor_pca": 0.45092709606504566,
+      "description_pca": 0.5777062025845441,
+      "weighting": 0.4847479242765216
+    },
+    "mpnet_text": {
+      "minimal": 0.5118869914042038,
+      "sensor_ridge": 0.5051565027115429,
+      "description_ridge": 0.5117386952210745,
+      "both_ridge": 0.5053588034763703,
+      "sensor_pca": 0.5036170412418775,
+      "description_pca": 0.5377157172320759,
+      "weighting": 0.5188972377664759
+    },
+    "pe_video": {
+      "minimal": 0.5027794820708825,
+      "sensor_ridge": 0.5157633309038732,
+      "description_ridge": 0.5027350443509525,
+      "both_ridge": 0.5160658686956119,
+      "sensor_pca": 0.4734567879153067,
+      "description_pca": 0.471324448415166,
+      "weighting": 0.5139854730577677
+    }
+  },
+  "cycling_fold": {
+    "cycle_hy": 0.7357883608394813,
+    "cycle_kimodo": 0.7485324428206587
+  },
+  "participant": {
+    "pe_text/cca": {
+      "restricted": 0.4129027932378499,
+      "restricted_stable": 0.3964920891393679,
+      "seen": 0.6601890432387953,
+      "unseen": 0.07200303369881972,
+      "harmonic": 0.12984465531703562
+    },
+    "pe_text/minimal": {
+      "restricted": 0.4327781467518432,
+      "restricted_stable": 0.40409324821800574,
+      "seen": 0.7539384942376157,
+      "unseen": 0.033388446099204626,
+      "harmonic": 0.06394506141552614
+    },
+    "pe_text/ridge": {
+      "restricted": 0.4624329346277913,
+      "restricted_stable": 0.39808520502554645,
+      "seen": 0.7516093778913426,
+      "unseen": 0.009055310817425354,
+      "harmonic": 0.017895024262664615
+    },
+    "mpnet_text/cca": {
+      "restricted": 0.5839678571172341,
+      "restricted_stable": 0.5975401996489541,
+      "seen": 0.6117278128834658,
+      "unseen": 0.14780250339867623,
+      "harmonic": 0.23808108828453106
+    },
+    "mpnet_text/minimal": {
+      "restricted": 0.5257085354258141,
+      "restricted_stable": 0.5169233435266066,
+      "seen": 0.7481092354073441,
+      "unseen": 0.08373030293523054,
+      "harmonic": 0.1506045577831237
+    },
+    "mpnet_text/ridge": {
+      "restricted": 0.5487309147831193,
+      "restricted_stable": 0.6262931896937662,
+      "seen": 0.7165588957500335,
+      "unseen": 0.0,
+      "harmonic": 0.0
+    },
+    "pe_video/cca": {
+      "restricted": 0.4327856093455711,
+      "restricted_stable": 0.502839254557952,
+      "seen": 0.6726950855230515,
+      "unseen": 0.04085551109178927,
+      "harmonic": 0.07703252343523455
+    },
+    "pe_video/minimal": {
+      "restricted": 0.5436409160525968,
+      "restricted_stable": 0.5801632974021421,
+      "seen": 0.7564489108070267,
+      "unseen": 0.09795711913499,
+      "harmonic": 0.17345279288463364
+    },
+    "pe_video/ridge": {
+      "restricted": 0.42029402221299916,
+      "restricted_stable": 0.5020539760808865,
+      "seen": 0.691968936630398,
+      "unseen": 0.003385657125269314,
+      "harmonic": 0.006738344958977682
+    },
+    "sk_filtered/cca": {
+      "restricted": 0.6618924460813168,
+      "restricted_stable": 0.6410093650245157,
+      "seen": 0.6994405931024565,
+      "unseen": 0.15605873683501928,
+      "harmonic": 0.25518153347632333
+    },
+    "sk_filtered/minimal": {
+      "restricted": 0.5864928778296695,
+      "restricted_stable": 0.5591475319700727,
+      "seen": 0.7614833529068742,
+      "unseen": 0.07537523379101248,
+      "harmonic": 0.13717248449298763
+    },
+    "sk_filtered/ridge": {
+      "restricted": 0.5015966464938647,
+      "restricted_stable": 0.46130497617780664,
+      "seen": 0.6408738173340006,
+      "unseen": 0.06183270382138898,
+      "harmonic": 0.11278381441214345
+    }
+  },
+  "verification": "Archive and file hashes, fold membership, prediction counts, confusion matrices, recall, paired scores, prior PE baseline, cycling controls and participant summaries checked."
+}

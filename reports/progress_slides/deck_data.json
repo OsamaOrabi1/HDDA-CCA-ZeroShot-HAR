@@ -1,0 +1,2485 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "summary": {
+    "status": "primary_complete",
+    "H1": [
+      {
+        "source": "pe_text",
+        "rank": 2,
+        "statistic": 1.7283723140768676,
+        "n_permutations": 1000,
+        "p": 0.003996003996003996,
+        "p_holm": 0.01998001998001998
+      },
+      {
+        "source": "pe_text",
+        "rank": 3,
+        "statistic": 2.610171157595756,
+        "n_permutations": 1000,
+        "p": 0.001998001998001998,
+        "p_holm": 0.011988011988011988
+      },
+      {
+        "source": "pe_text",
+        "rank": 5,
+        "statistic": 3.9995476984032376,
+        "n_permutations": 1000,
+        "p": 0.03296703296703297,
+        "p_holm": 0.13186813186813187
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 2,
+        "statistic": 1.7526985689862635,
+        "n_permutations": 1000,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 3,
+        "statistic": 2.5875168673678433,
+        "n_permutations": 1000,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 5,
+        "statistic": 4.163784086780501,
+        "n_permutations": 1000,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "pe_video",
+        "rank": 2,
+        "statistic": 1.5710466548727324,
+        "n_permutations": 1000,
+        "p": 0.17782217782217782,
+        "p_holm": 0.2137862137862138
+      },
+      {
+        "source": "pe_video",
+        "rank": 3,
+        "statistic": 2.3471777864959105,
+        "n_permutations": 1000,
+        "p": 0.1068931068931069,
+        "p_holm": 0.2137862137862138
+      },
+      {
+        "source": "pe_video",
+        "rank": 5,
+        "statistic": 3.9015333242743,
+        "n_permutations": 1000,
+        "p": 0.055944055944055944,
+        "p_holm": 0.16783216783216784
+      }
+    ],
+    "H2": [
+      {
+        "source": "pe_text",
+        "accuracy": 0.5047162456431722,
+        "chance": 0.2833333333333333,
+        "group_accuracies": [
+          0.5445594822278618,
+          0.43152107621761926,
+          0.4319003919536494,
+          0.49151127442492404,
+          0.424810299969146,
+          0.568455738427238,
+          0.5643106726161451,
+          0.5556713791752536,
+          0.5396149424075336,
+          0.4948071990123514
+        ],
+        "group_chance": [
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333
+        ],
+        "n_permutations": 1000,
+        "p_pairing": 0.001998001998001998,
+        "p_pairing_by_group": [
+          0.001998001998001998,
+          0.025974025974025976,
+          0.03396603396603397,
+          0.003996003996003996,
+          0.03496503496503497,
+          0.001998001998001998,
+          0.000999000999000999,
+          0.000999000999000999,
+          0.002997002997002997,
+          0.006993006993006993
+        ],
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      },
+      {
+        "source": "mpnet_text",
+        "accuracy": 0.5545683961021675,
+        "chance": 0.2833333333333333,
+        "group_accuracies": [
+          0.5854522666998889,
+          0.4634754335502972,
+          0.5985462360247611,
+          0.5502434966823364,
+          0.4911106746997963,
+          0.5755270019571003,
+          0.5992869973414299,
+          0.5713246873704462,
+          0.5133046725806661,
+          0.5974124941149517
+        ],
+        "group_chance": [
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333
+        ],
+        "n_permutations": 1000,
+        "p_pairing": 0.000999000999000999,
+        "p_pairing_by_group": [
+          0.000999000999000999,
+          0.014985014985014986,
+          0.000999000999000999,
+          0.001998001998001998,
+          0.003996003996003996,
+          0.000999000999000999,
+          0.000999000999000999,
+          0.000999000999000999,
+          0.001998001998001998,
+          0.000999000999000999
+        ],
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      },
+      {
+        "source": "pe_video",
+        "accuracy": 0.5290115447069416,
+        "chance": 0.2833333333333333,
+        "group_accuracies": [
+          0.530218556198996,
+          0.4422083156359145,
+          0.4913990091261152,
+          0.6060943790236697,
+          0.51062431425643,
+          0.4899884207549173,
+          0.530378673247502,
+          0.5696146215313902,
+          0.5156698979429859,
+          0.6039192593514942
+        ],
+        "group_chance": [
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333,
+          0.2833333333333333
+        ],
+        "n_permutations": 1000,
+        "p_pairing": 0.000999000999000999,
+        "p_pairing_by_group": [
+          0.005994005994005994,
+          0.01998001998001998,
+          0.007992007992007992,
+          0.000999000999000999,
+          0.000999000999000999,
+          0.003996003996003996,
+          0.002997002997002997,
+          0.000999000999000999,
+          0.001998001998001998,
+          0.000999000999000999
+        ],
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      }
+    ],
+    "H3": [
+      {
+        "source": "pe_text",
+        "group_differences": [
+          0.07357500077309914,
+          0.0008846100919584488,
+          -0.04395680469418228,
+          0.0536424548226172,
+          0.015111606701485814,
+          0.01105709589170556,
+          0.06636934500845598,
+          -0.04069883308600275,
+          0.1012994191006295,
+          -0.04321848635972814
+        ],
+        "mean_difference": 0.01940654082500385,
+        "p": 0.232421875,
+        "p_holm": 0.46484375
+      },
+      {
+        "source": "mpnet_text",
+        "group_differences": [
+          0.07476591743213967,
+          -0.02473307846017997,
+          0.029114597317848157,
+          0.06326532913098981,
+          0.1318398055335499,
+          -0.021448100294982342,
+          0.03242197615328568,
+          -0.009561552193870004,
+          0.03184961304695694,
+          0.05732880796714479
+        ],
+        "mean_difference": 0.036484331563288265,
+        "p": 0.02734375,
+        "p_holm": 0.08203125
+      },
+      {
+        "source": "pe_video",
+        "group_differences": [
+          -0.010093580060642204,
+          0.10344256238407806,
+          -0.002565154125939717,
+          0.10412019420389351,
+          0.00605158826246921,
+          -0.08500837791603993,
+          0.0108651832232457,
+          -0.01613368253096792,
+          0.052330528973997426,
+          0.06836880198070128
+        ],
+        "mean_difference": 0.02313780643947954,
+        "p": 0.322265625,
+        "p_holm": 0.46484375
+      }
+    ],
+    "transfer": [
+      {
+        "source": "pe_text",
+        "group": "published",
+        "cca": 0.4222704315615247,
+        "minimal": 0.45763564515108335,
+        "ridge": 0.4700479379708521,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_00",
+        "cca": 0.5445594822278618,
+        "minimal": 0.4709844814547626,
+        "ridge": 0.5677004526292195,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_01",
+        "cca": 0.43152107621761926,
+        "minimal": 0.4306364661256608,
+        "ridge": 0.39728955497371843,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_02",
+        "cca": 0.4319003919536494,
+        "minimal": 0.47585719664783166,
+        "ridge": 0.5358174258984727,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_03",
+        "cca": 0.49151127442492404,
+        "minimal": 0.43786881960230684,
+        "ridge": 0.4962295696042406,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_04",
+        "cca": 0.424810299969146,
+        "minimal": 0.4096986932676602,
+        "ridge": 0.44241525096279455,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_05",
+        "cca": 0.568455738427238,
+        "minimal": 0.5573986425355324,
+        "ridge": 0.5200711308781628,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_06",
+        "cca": 0.5643106726161451,
+        "minimal": 0.4979413276076891,
+        "ridge": 0.5719651602681923,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_07",
+        "cca": 0.5556713791752536,
+        "minimal": 0.5963702122612563,
+        "ridge": 0.49060817342683993,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_08",
+        "cca": 0.5396149424075336,
+        "minimal": 0.4383155233069041,
+        "ridge": 0.4611965349376982,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_text",
+        "group": "random_09",
+        "cca": 0.4948071990123514,
+        "minimal": 0.5380256853720795,
+        "ridge": 0.4716885006783734,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "published",
+        "cca": 0.5491258019287877,
+        "minimal": 0.5428090087780088,
+        "ridge": 0.5428967095078996,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_00",
+        "cca": 0.5854522666998889,
+        "minimal": 0.5106863492677493,
+        "ridge": 0.5824533936383435,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_01",
+        "cca": 0.4634754335502972,
+        "minimal": 0.48820851201047716,
+        "ridge": 0.4205478982545811,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_02",
+        "cca": 0.5985462360247611,
+        "minimal": 0.5694316387069129,
+        "ridge": 0.5399606513966714,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_03",
+        "cca": 0.5502434966823364,
+        "minimal": 0.4869781675513466,
+        "ridge": 0.579514273637509,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_04",
+        "cca": 0.4911106746997963,
+        "minimal": 0.3592708691662464,
+        "ridge": 0.4639192683507458,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_05",
+        "cca": 0.5755270019571003,
+        "minimal": 0.5969751022520826,
+        "ridge": 0.5496389646462805,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_06",
+        "cca": 0.5992869973414299,
+        "minimal": 0.5668650211881442,
+        "ridge": 0.5417602613676152,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_07",
+        "cca": 0.5713246873704462,
+        "minimal": 0.5808862395643162,
+        "ridge": 0.5737659999216045,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_08",
+        "cca": 0.5133046725806661,
+        "minimal": 0.4814550595337092,
+        "ridge": 0.44791701481096435,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "mpnet_text",
+        "group": "random_09",
+        "cca": 0.5974124941149517,
+        "minimal": 0.5400836861478069,
+        "ridge": 0.5616227841582266,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "published",
+        "cca": 0.4537447411876954,
+        "minimal": 0.580219281398981,
+        "ridge": 0.4335794163765022,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_00",
+        "cca": 0.530218556198996,
+        "minimal": 0.5403121362596383,
+        "ridge": 0.5582881195053715,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_01",
+        "cca": 0.4422083156359145,
+        "minimal": 0.33876575325183644,
+        "ridge": 0.3767102955533116,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_02",
+        "cca": 0.4913990091261152,
+        "minimal": 0.49396416325205494,
+        "ridge": 0.49987544427166525,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_03",
+        "cca": 0.6060943790236697,
+        "minimal": 0.5019741848197762,
+        "ridge": 0.49735979018475984,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_04",
+        "cca": 0.51062431425643,
+        "minimal": 0.5045727259939607,
+        "ridge": 0.4840829298470036,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_05",
+        "cca": 0.4899884207549173,
+        "minimal": 0.5749967986709572,
+        "ridge": 0.4773487591580725,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_06",
+        "cca": 0.530378673247502,
+        "minimal": 0.5195134900242563,
+        "ridge": 0.510966078893788,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_07",
+        "cca": 0.5696146215313902,
+        "minimal": 0.5857483040623581,
+        "ridge": 0.45727976685544663,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_08",
+        "cca": 0.5156698979429859,
+        "minimal": 0.4633393689689885,
+        "ridge": 0.48481945604852666,
+        "chance": 0.2833333333333333
+      },
+      {
+        "source": "pe_video",
+        "group": "random_09",
+        "cca": 0.6039192593514942,
+        "minimal": 0.5355504573707929,
+        "ridge": 0.4988531794174623,
+        "chance": 0.2833333333333333
+      }
+    ],
+    "LOPO": [
+      {
+        "source": "pe_text",
+        "person": "person_101",
+        "accuracy": 0.4319863997276278,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_102",
+        "accuracy": 0.4376382504183862,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_103",
+        "accuracy": 0.4866131458937698,
+        "folds_with_windows": 4
+      },
+      {
+        "source": "pe_text",
+        "person": "person_104",
+        "accuracy": 0.42131619799856423,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_105",
+        "accuracy": 0.42739054061081755,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_106",
+        "accuracy": 0.3953884596714583,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_107",
+        "accuracy": 0.44876031879189215,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_108",
+        "accuracy": 0.3957331060045168,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_text",
+        "person": "person_109",
+        "accuracy": 0.5112775382512225,
+        "folds_with_windows": 4
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_101",
+        "accuracy": 0.6729698476154005,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_102",
+        "accuracy": 0.49302843767951626,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_103",
+        "accuracy": 0.4213107642206888,
+        "folds_with_windows": 4
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_104",
+        "accuracy": 0.5931687296754748,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_105",
+        "accuracy": 0.5108845937917004,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_106",
+        "accuracy": 0.5435551692234749,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_107",
+        "accuracy": 0.5588339787696648,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_108",
+        "accuracy": 0.5873733665837308,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "mpnet_text",
+        "person": "person_109",
+        "accuracy": 0.8410484252589516,
+        "folds_with_windows": 4
+      },
+      {
+        "source": "pe_video",
+        "person": "person_101",
+        "accuracy": 0.4296650422279459,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_102",
+        "accuracy": 0.4158312697904978,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_103",
+        "accuracy": 0.4466838324554897,
+        "folds_with_windows": 4
+      },
+      {
+        "source": "pe_video",
+        "person": "person_104",
+        "accuracy": 0.41434157009830896,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_105",
+        "accuracy": 0.5295696368602283,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_106",
+        "accuracy": 0.4655322131117973,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_107",
+        "accuracy": 0.43958833406276127,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_108",
+        "accuracy": 0.4495767611964695,
+        "folds_with_windows": 5
+      },
+      {
+        "source": "pe_video",
+        "person": "person_109",
+        "accuracy": 0.7334119827540881,
+        "folds_with_windows": 4
+      }
+    ],
+    "supervised_reference_complete": true,
+    "lopo_complete": true,
+    "sources": [
+      "pe_text",
+      "mpnet_text",
+      "pe_video"
+    ],
+    "all_planned_sources": true,
+    "published_complete": true,
+    "full_study_complete": true,
+    "inference_note": "Regroupings reuse activities and windows. Wilcoxon tests are descriptive sensitivity tests, not independent population replications."
+  },
+  "audit": {
+    "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+    "date": "2026-11-05",
+    "sources": {
+      "pe_text": {
+        "groups": {
+          "published": {
+            "cca": 0.4222704315615247,
+            "minimal": 0.45763564515108335,
+            "ridge": 0.4700479379708521
+          },
+          "random_00": {
+            "cca": 0.5445594822278618,
+            "minimal": 0.4709844814547626,
+            "ridge": 0.5677004526292195
+          },
+          "random_01": {
+            "cca": 0.43152107621761926,
+            "minimal": 0.4306364661256608,
+            "ridge": 0.39728955497371843
+          },
+          "random_02": {
+            "cca": 0.4319003919536494,
+            "minimal": 0.47585719664783166,
+            "ridge": 0.5358174258984727
+          },
+          "random_03": {
+            "cca": 0.49151127442492404,
+            "minimal": 0.43786881960230684,
+            "ridge": 0.4962295696042406
+          },
+          "random_04": {
+            "cca": 0.424810299969146,
+            "minimal": 0.4096986932676602,
+            "ridge": 0.44241525096279455
+          },
+          "random_05": {
+            "cca": 0.568455738427238,
+            "minimal": 0.5573986425355324,
+            "ridge": 0.5200711308781628
+          },
+          "random_06": {
+            "cca": 0.5643106726161451,
+            "minimal": 0.4979413276076891,
+            "ridge": 0.5719651602681923
+          },
+          "random_07": {
+            "cca": 0.5556713791752536,
+            "minimal": 0.5963702122612563,
+            "ridge": 0.49060817342683993
+          },
+          "random_08": {
+            "cca": 0.5396149424075336,
+            "minimal": 0.4383155233069041,
+            "ridge": 0.4611965349376982
+          },
+          "random_09": {
+            "cca": 0.4948071990123514,
+            "minimal": 0.5380256853720795,
+            "ridge": 0.4716885006783734
+          }
+        },
+        "selected_parameters": {
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 14,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 8,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": null}": 5,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 3,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": null, \"y_components\": 5}": 3,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": null}": 2,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 3}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 3}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 128, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 3}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": 128, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 128, \"y_components\": null}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": 5}": 1
+        },
+        "published_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.8442622950819673
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.8085714285714286
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.055401662049861494
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.013215859030837005
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.41304347826086957
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.3738019169329074
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.07541899441340782
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.9876543209876543
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.025
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.02857142857142857
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.034482758620689655
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.06629834254143646
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.9788519637462235
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.5859030837004405
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.45789473684210524
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.7905027932960894
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.6436781609195402
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.6179775280898876
+          }
+        },
+        "lopo_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.7896174863387978
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.8085714285714286
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.027700831024930747
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.013215859030837005
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.3695652173913043
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.30990415335463256
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.0782122905027933
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.9567901234567902
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.021666666666666667
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.11428571428571428
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.08374384236453201
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.06629834254143646
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.9697885196374623
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.579295154185022
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.4631578947368421
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.7374301675977654
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.41379310344827586
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.6292134831460674
+          }
+        },
+        "invariance_max_abs_error": 1.887379141862766e-15,
+        "h1": [
+          {
+            "rank": 2,
+            "statistic": 1.7283723140768676,
+            "null_mean": 1.478297854833358,
+            "null_sd": 0.10195553656895083,
+            "null_95th": 1.6452523695771661
+          },
+          {
+            "rank": 3,
+            "statistic": 2.610171157595756,
+            "null_mean": 2.2177035241040146,
+            "null_sd": 0.13112047581894132,
+            "null_95th": 2.432421598888777
+          },
+          {
+            "rank": 5,
+            "statistic": 3.9995476984032376,
+            "null_mean": 3.696934977933382,
+            "null_sd": 0.15191074472196256,
+            "null_95th": 3.9632949626014624
+          }
+        ],
+        "random_summary": {
+          "cca": {
+            "mean": 0.5047162456431722,
+            "sd": 0.05805481015300204,
+            "minimum": 0.424810299969146,
+            "maximum": 0.568455738427238
+          },
+          "minimal": {
+            "mean": 0.4853097048181684,
+            "sd": 0.061399985950695284,
+            "minimum": 0.4096986932676602,
+            "maximum": 0.5963702122612563
+          },
+          "ridge": {
+            "mean": 0.49549817542577135,
+            "sd": 0.05529770028569753,
+            "minimum": 0.39728955497371843,
+            "maximum": 0.5719651602681923
+          }
+        },
+        "null_summary": {
+          "mean": 0.28387462170949757,
+          "sd": 0.052235771135080475,
+          "q95": 0.3764524770533885,
+          "exceedances": 1,
+          "true_minus_null": 0.22084162393367462
+        },
+        "h3_positive_groupings": 7,
+        "lopo": {
+          "participant_mean": 0.4395671063742506,
+          "participant_sd": 0.03849668078354835,
+          "participants": [
+            {
+              "person": 101,
+              "accuracy": 0.4319863997276278,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 891
+            },
+            {
+              "person": 102,
+              "accuracy": 0.4376382504183862,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 12,
+              "windows": 495
+            },
+            {
+              "person": 103,
+              "accuracy": 0.4866131458937698,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 8,
+              "windows": 325
+            },
+            {
+              "person": 104,
+              "accuracy": 0.42131619799856423,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 10,
+              "windows": 434
+            },
+            {
+              "person": 105,
+              "accuracy": 0.42739054061081755,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 781
+            },
+            {
+              "person": 106,
+              "accuracy": 0.3953884596714583,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 685
+            },
+            {
+              "person": 107,
+              "accuracy": 0.44876031879189215,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 11,
+              "windows": 437
+            },
+            {
+              "person": 108,
+              "accuracy": 0.3957331060045168,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 782
+            },
+            {
+              "person": 109,
+              "accuracy": 0.5112775382512225,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 5,
+              "windows": 316
+            }
+          ],
+          "pooled_class_macro": 0.4129027932378499,
+          "pooled_scope": "Exploratory reaggregation of the same saved LOPO predictions; each real window counted once, classes equally weighted"
+        }
+      },
+      "mpnet_text": {
+        "groups": {
+          "published": {
+            "cca": 0.5491258019287877,
+            "minimal": 0.5428090087780088,
+            "ridge": 0.5428967095078996
+          },
+          "random_00": {
+            "cca": 0.5854522666998889,
+            "minimal": 0.5106863492677493,
+            "ridge": 0.5824533936383435
+          },
+          "random_01": {
+            "cca": 0.4634754335502972,
+            "minimal": 0.48820851201047716,
+            "ridge": 0.4205478982545811
+          },
+          "random_02": {
+            "cca": 0.5985462360247611,
+            "minimal": 0.5694316387069129,
+            "ridge": 0.5399606513966714
+          },
+          "random_03": {
+            "cca": 0.5502434966823364,
+            "minimal": 0.4869781675513466,
+            "ridge": 0.579514273637509
+          },
+          "random_04": {
+            "cca": 0.4911106746997963,
+            "minimal": 0.3592708691662464,
+            "ridge": 0.4639192683507458
+          },
+          "random_05": {
+            "cca": 0.5755270019571003,
+            "minimal": 0.5969751022520826,
+            "ridge": 0.5496389646462805
+          },
+          "random_06": {
+            "cca": 0.5992869973414299,
+            "minimal": 0.5668650211881442,
+            "ridge": 0.5417602613676152
+          },
+          "random_07": {
+            "cca": 0.5713246873704462,
+            "minimal": 0.5808862395643162,
+            "ridge": 0.5737659999216045
+          },
+          "random_08": {
+            "cca": 0.5133046725806661,
+            "minimal": 0.4814550595337092,
+            "ridge": 0.44791701481096435
+          },
+          "random_09": {
+            "cca": 0.5974124941149517,
+            "minimal": 0.5400836861478069,
+            "ridge": 0.5616227841582266
+          }
+        },
+        "selected_parameters": {
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 9,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 5}": 9,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 6,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 5,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 3}": 5,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": null}": 3,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 128, \"y_components\": null}": 2,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 3}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": null, \"y_components\": null}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": null, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": null, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": 3}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": null, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": 5}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 1
+        },
+        "published_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.3633879781420765
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.9314285714285714
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.0
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.3458149779735683
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.9728260869565217
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.03514376996805112
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.9804469273743017
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.8950617283950617
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.145
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.0
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.4088669950738916
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.5138121546961326
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.9546827794561934
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.44493392070484583
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.6
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.9301675977653632
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.5172413793103449
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.9325842696629213
+          }
+        },
+        "lopo_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.4726775956284153
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.9114285714285715
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.0
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.7577092511013216
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.9728260869565217
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.054313099041533544
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.9720670391061452
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.9506172839506173
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.18166666666666667
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.0
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.5270935960591133
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.17679558011049723
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.9395770392749244
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.44933920704845814
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.6736842105263158
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.9413407821229051
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.5977011494252874
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.9325842696629213
+          }
+        },
+        "invariance_max_abs_error": 2.4424906541753444e-15,
+        "h1": [
+          {
+            "rank": 2,
+            "statistic": 1.7526985689862635,
+            "null_mean": 1.4775486886648663,
+            "null_sd": 0.08324297291185531,
+            "null_95th": 1.6189525725491334
+          },
+          {
+            "rank": 3,
+            "statistic": 2.5875168673678433,
+            "null_mean": 2.2164277282554803,
+            "null_sd": 0.0952933637376563,
+            "null_95th": 2.3728432469983134
+          },
+          {
+            "rank": 5,
+            "statistic": 4.163784086780501,
+            "null_mean": 3.691764081817452,
+            "null_sd": 0.11014056143682259,
+            "null_95th": 3.877726823408948
+          }
+        ],
+        "random_summary": {
+          "cca": {
+            "mean": 0.5545683961021675,
+            "sd": 0.04886430214952091,
+            "minimum": 0.4634754335502972,
+            "maximum": 0.5992869973414299
+          },
+          "minimal": {
+            "mean": 0.5180840645388791,
+            "sd": 0.07003666830432526,
+            "minimum": 0.3592708691662464,
+            "maximum": 0.5969751022520826
+          },
+          "ridge": {
+            "mean": 0.5261100510182543,
+            "sd": 0.05932436016386818,
+            "minimum": 0.4205478982545811,
+            "maximum": 0.5824533936383435
+          }
+        },
+        "null_summary": {
+          "mean": 0.2819133227468061,
+          "sd": 0.054081487054966994,
+          "q95": 0.3775047745281464,
+          "exceedances": 0,
+          "true_minus_null": 0.2726550733553614
+        },
+        "h3_positive_groupings": 7,
+        "lopo": {
+          "participant_mean": 0.5802414792020669,
+          "participant_sd": 0.12058006768693477,
+          "participants": [
+            {
+              "person": 101,
+              "accuracy": 0.6729698476154005,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 891
+            },
+            {
+              "person": 102,
+              "accuracy": 0.49302843767951626,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 12,
+              "windows": 495
+            },
+            {
+              "person": 103,
+              "accuracy": 0.4213107642206888,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 8,
+              "windows": 325
+            },
+            {
+              "person": 104,
+              "accuracy": 0.5931687296754748,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 10,
+              "windows": 434
+            },
+            {
+              "person": 105,
+              "accuracy": 0.5108845937917004,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 781
+            },
+            {
+              "person": 106,
+              "accuracy": 0.5435551692234749,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 685
+            },
+            {
+              "person": 107,
+              "accuracy": 0.5588339787696648,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 11,
+              "windows": 437
+            },
+            {
+              "person": 108,
+              "accuracy": 0.5873733665837308,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 782
+            },
+            {
+              "person": 109,
+              "accuracy": 0.8410484252589516,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 5,
+              "windows": 316
+            }
+          ],
+          "pooled_class_macro": 0.5839678571172341,
+          "pooled_scope": "Exploratory reaggregation of the same saved LOPO predictions; each real window counted once, classes equally weighted"
+        }
+      },
+      "pe_video": {
+        "groups": {
+          "published": {
+            "cca": 0.4537447411876954,
+            "minimal": 0.580219281398981,
+            "ridge": 0.4335794163765022
+          },
+          "random_00": {
+            "cca": 0.530218556198996,
+            "minimal": 0.5403121362596383,
+            "ridge": 0.5582881195053715
+          },
+          "random_01": {
+            "cca": 0.4422083156359145,
+            "minimal": 0.33876575325183644,
+            "ridge": 0.3767102955533116
+          },
+          "random_02": {
+            "cca": 0.4913990091261152,
+            "minimal": 0.49396416325205494,
+            "ridge": 0.49987544427166525
+          },
+          "random_03": {
+            "cca": 0.6060943790236697,
+            "minimal": 0.5019741848197762,
+            "ridge": 0.49735979018475984
+          },
+          "random_04": {
+            "cca": 0.51062431425643,
+            "minimal": 0.5045727259939607,
+            "ridge": 0.4840829298470036
+          },
+          "random_05": {
+            "cca": 0.4899884207549173,
+            "minimal": 0.5749967986709572,
+            "ridge": 0.4773487591580725
+          },
+          "random_06": {
+            "cca": 0.530378673247502,
+            "minimal": 0.5195134900242563,
+            "ridge": 0.510966078893788
+          },
+          "random_07": {
+            "cca": 0.5696146215313902,
+            "minimal": 0.5857483040623581,
+            "ridge": 0.45727976685544663
+          },
+          "random_08": {
+            "cca": 0.5156698979429859,
+            "minimal": 0.4633393689689885,
+            "ridge": 0.48481945604852666
+          },
+          "random_09": {
+            "cca": 0.6039192593514942,
+            "minimal": 0.5355504573707929,
+            "ridge": 0.4988531794174623
+          }
+        },
+        "selected_parameters": {
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 18,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 9,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": null}": 8,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 5}": 5,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": 5}": 3,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": null}": 2,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": null, \"y_components\": 5}": 2,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": 128, \"y_components\": null}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": false, \"x_components\": null, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 32, \"y_components\": 3}": 1,
+          "{\"alpha_x\": 0.01, \"alpha_y\": 0.01, \"rho_weighted\": false, \"x_components\": 32, \"y_components\": null}": 1,
+          "{\"alpha_x\": 1.0, \"alpha_y\": 1.0, \"rho_weighted\": true, \"x_components\": 128, \"y_components\": null}": 1
+        },
+        "published_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.07377049180327869
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.9771428571428571
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.19113573407202217
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.0
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.717391304347826
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.43450479233226835
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.06983240223463687
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.32098765432098764
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.945
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.01904761904761905
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.8374384236453202
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.0
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.5045317220543807
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.3920704845814978
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.6789473684210526
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.8770949720670391
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.3103448275862069
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.9550561797752809
+          }
+        },
+        "lopo_per_class": {
+          "lying": {
+            "support": 366,
+            "recall": 0.17759562841530055
+          },
+          "sitting": {
+            "support": 350,
+            "recall": 0.9685714285714285
+          },
+          "standing": {
+            "support": 361,
+            "recall": 0.39335180055401664
+          },
+          "walking": {
+            "support": 454,
+            "recall": 0.20704845814977973
+          },
+          "running": {
+            "support": 184,
+            "recall": 0.46195652173913043
+          },
+          "cycling": {
+            "support": 313,
+            "recall": 0.5175718849840255
+          },
+          "Nordic walking": {
+            "support": 358,
+            "recall": 0.0223463687150838
+          },
+          "watching TV": {
+            "support": 162,
+            "recall": 0.006172839506172839
+          },
+          "computer work": {
+            "support": 600,
+            "recall": 0.945
+          },
+          "car driving": {
+            "support": 105,
+            "recall": 0.0
+          },
+          "ascending stairs": {
+            "support": 203,
+            "recall": 0.7192118226600985
+          },
+          "descending stairs": {
+            "support": 181,
+            "recall": 0.0055248618784530384
+          },
+          "vacuum cleaning": {
+            "support": 331,
+            "recall": 0.42900302114803623
+          },
+          "ironing": {
+            "support": 454,
+            "recall": 0.43832599118942733
+          },
+          "folding laundry": {
+            "support": 190,
+            "recall": 0.5842105263157895
+          },
+          "house cleaning": {
+            "support": 358,
+            "recall": 0.729050279329609
+          },
+          "playing soccer": {
+            "support": 87,
+            "recall": 0.2413793103448276
+          },
+          "rope jumping": {
+            "support": 89,
+            "recall": 0.9438202247191011
+          }
+        },
+        "invariance_max_abs_error": 1.3322676295501878e-15,
+        "h1": [
+          {
+            "rank": 2,
+            "statistic": 1.5710466548727324,
+            "null_mean": 1.4757888409994062,
+            "null_sd": 0.10029165830810367,
+            "null_95th": 1.6377691129393983
+          },
+          {
+            "rank": 3,
+            "statistic": 2.3471777864959105,
+            "null_mean": 2.2112650592217333,
+            "null_sd": 0.11219042458091438,
+            "null_95th": 2.3930372067499497
+          },
+          {
+            "rank": 5,
+            "statistic": 3.9015333242743,
+            "null_mean": 3.690778003690988,
+            "null_sd": 0.13491122672291875,
+            "null_95th": 3.906845146559778
+          }
+        ],
+        "random_summary": {
+          "cca": {
+            "mean": 0.5290115447069416,
+            "sd": 0.051847278102065075,
+            "minimum": 0.4422083156359145,
+            "maximum": 0.6060943790236697
+          },
+          "minimal": {
+            "mean": 0.5058737382674618,
+            "sd": 0.06936512559247396,
+            "minimum": 0.33876575325183644,
+            "maximum": 0.5857483040623581
+          },
+          "ridge": {
+            "mean": 0.4845583819735408,
+            "sd": 0.046144550418039415,
+            "minimum": 0.3767102955533116,
+            "maximum": 0.5582881195053715
+          }
+        },
+        "null_summary": {
+          "mean": 0.2805847766536832,
+          "sd": 0.05205135295583768,
+          "q95": 0.3709082357835586,
+          "exceedances": 0,
+          "true_minus_null": 0.24842676805325836
+        },
+        "h3_positive_groupings": 6,
+        "lopo": {
+          "participant_mean": 0.4804667380619541,
+          "participant_sd": 0.10094122343611185,
+          "participants": [
+            {
+              "person": 101,
+              "accuracy": 0.4296650422279459,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 891
+            },
+            {
+              "person": 102,
+              "accuracy": 0.4158312697904978,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 12,
+              "windows": 495
+            },
+            {
+              "person": 103,
+              "accuracy": 0.4466838324554897,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 8,
+              "windows": 325
+            },
+            {
+              "person": 104,
+              "accuracy": 0.41434157009830896,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 10,
+              "windows": 434
+            },
+            {
+              "person": 105,
+              "accuracy": 0.5295696368602283,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 781
+            },
+            {
+              "person": 106,
+              "accuracy": 0.4655322131117973,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 14,
+              "windows": 685
+            },
+            {
+              "person": 107,
+              "accuracy": 0.43958833406276127,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 11,
+              "windows": 437
+            },
+            {
+              "person": 108,
+              "accuracy": 0.4495767611964695,
+              "chance": 0.2833333333333333,
+              "folds": 5,
+              "activities": 16,
+              "windows": 782
+            },
+            {
+              "person": 109,
+              "accuracy": 0.7334119827540881,
+              "chance": 0.2708333333333333,
+              "folds": 4,
+              "activities": 5,
+              "windows": 316
+            }
+          ],
+          "pooled_class_macro": 0.4327856093455711,
+          "pooled_scope": "Exploratory reaggregation of the same saved LOPO predictions; each real window counted once, classes equally weighted"
+        }
+      }
+    },
+    "class_names": [
+      "lying",
+      "sitting",
+      "standing",
+      "walking",
+      "running",
+      "cycling",
+      "Nordic walking",
+      "watching TV",
+      "computer work",
+      "car driving",
+      "ascending stairs",
+      "descending stairs",
+      "vacuum cleaning",
+      "ironing",
+      "folding laundry",
+      "house cleaning",
+      "playing soccer",
+      "rope jumping"
+    ],
+    "lda": {
+      "participant_mean": 0.7921327387936218,
+      "pooled_class_macro": 0.6847600185041389,
+      "people": [
+        {
+          "person": 101,
+          "accuracy": 0.6952002516161713,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 102,
+          "accuracy": 0.8278029230387444,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 103,
+          "accuracy": 0.8345475454506356,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 104,
+          "accuracy": 0.8864711285954975,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 105,
+          "accuracy": 0.759289023916114,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 106,
+          "accuracy": 0.8434586227932864,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 107,
+          "accuracy": 0.9237196070752091,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 108,
+          "accuracy": 0.7451096688505344,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "person": 109,
+          "accuracy": 0.6135958778064041,
+          "training_classes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    "H1": [
+      {
+        "source": "pe_text",
+        "rank": 2,
+        "statistic": 1.7283723140768676,
+        "p": 0.003996003996003996,
+        "p_holm": 0.01998001998001998
+      },
+      {
+        "source": "pe_text",
+        "rank": 3,
+        "statistic": 2.610171157595756,
+        "p": 0.001998001998001998,
+        "p_holm": 0.011988011988011988
+      },
+      {
+        "source": "pe_text",
+        "rank": 5,
+        "statistic": 3.9995476984032376,
+        "p": 0.03296703296703297,
+        "p_holm": 0.13186813186813187
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 2,
+        "statistic": 1.7526985689862635,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 3,
+        "statistic": 2.5875168673678433,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "mpnet_text",
+        "rank": 5,
+        "statistic": 4.163784086780501,
+        "p": 0.000999000999000999,
+        "p_holm": 0.008991008991008992
+      },
+      {
+        "source": "pe_video",
+        "rank": 2,
+        "statistic": 1.5710466548727324,
+        "p": 0.17782217782217782,
+        "p_holm": 0.2137862137862138
+      },
+      {
+        "source": "pe_video",
+        "rank": 3,
+        "statistic": 2.3471777864959105,
+        "p": 0.1068931068931069,
+        "p_holm": 0.2137862137862138
+      },
+      {
+        "source": "pe_video",
+        "rank": 5,
+        "statistic": 3.9015333242743,
+        "p": 0.055944055944055944,
+        "p_holm": 0.16783216783216784
+      }
+    ],
+    "H2": [
+      {
+        "source": "pe_text",
+        "accuracy": 0.5047162456431722,
+        "chance": 0.2833333333333333,
+        "p_pairing": 0.001998001998001998,
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      },
+      {
+        "source": "mpnet_text",
+        "accuracy": 0.5545683961021675,
+        "chance": 0.2833333333333333,
+        "p_pairing": 0.000999000999000999,
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      },
+      {
+        "source": "pe_video",
+        "accuracy": 0.5290115447069416,
+        "chance": 0.2833333333333333,
+        "p_pairing": 0.000999000999000999,
+        "p_chance": 0.0009765625,
+        "p_pairing_holm": 0.002997002997002997,
+        "p_chance_holm": 0.0029296875
+      }
+    ],
+    "H3": [
+      {
+        "source": "pe_text",
+        "mean_difference": 0.01940654082500385,
+        "p": 0.232421875,
+        "p_holm": 0.46484375
+      },
+      {
+        "source": "mpnet_text",
+        "mean_difference": 0.036484331563288265,
+        "p": 0.02734375,
+        "p_holm": 0.08203125
+      },
+      {
+        "source": "pe_video",
+        "mean_difference": 0.02313780643947954,
+        "p": 0.322265625,
+        "p_holm": 0.46484375
+      }
+    ],
+    "null_recorded_fit_hours": 5.662973709862627,
+    "counts": {
+      "h1_observed": 3,
+      "h1_permutations": 3000,
+      "observed_method_predictions": 495,
+      "observed_folds": 165,
+      "h2_null_records": 150000,
+      "lopo_records": 135,
+      "lopo_skips": 6,
+      "supervised_people": 9
+    },
+    "replay": {
+      "performed": true,
+      "checks": [
+        {
+          "kind": "cca",
+          "source": "pe_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "pe_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "pe_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "cca",
+          "source": "mpnet_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "mpnet_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "mpnet_text",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "cca",
+          "source": "pe_video",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "pe_video",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "pe_video",
+          "group": "published",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "cca",
+          "source": "pe_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "pe_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "pe_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "null",
+          "source": "pe_text",
+          "group": "random_00",
+          "fold": 0,
+          "index": 0,
+          "accuracy": "match"
+        },
+        {
+          "kind": "null",
+          "source": "pe_text",
+          "group": "random_00",
+          "fold": 0,
+          "index": 999,
+          "accuracy": "match"
+        },
+        {
+          "kind": "cca",
+          "source": "mpnet_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "mpnet_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "mpnet_text",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "null",
+          "source": "mpnet_text",
+          "group": "random_00",
+          "fold": 0,
+          "index": 0,
+          "accuracy": "match"
+        },
+        {
+          "kind": "null",
+          "source": "mpnet_text",
+          "group": "random_00",
+          "fold": 0,
+          "index": 999,
+          "accuracy": "match"
+        },
+        {
+          "kind": "cca",
+          "source": "pe_video",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "minimal",
+          "source": "pe_video",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "ridge",
+          "source": "pe_video",
+          "group": "random_00",
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "null",
+          "source": "pe_video",
+          "group": "random_00",
+          "fold": 0,
+          "index": 0,
+          "accuracy": "match"
+        },
+        {
+          "kind": "null",
+          "source": "pe_video",
+          "group": "random_00",
+          "fold": 0,
+          "index": 999,
+          "accuracy": "match"
+        },
+        {
+          "kind": "lopo",
+          "source": "pe_text",
+          "person": 101,
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "lopo",
+          "source": "mpnet_text",
+          "person": 101,
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "lopo",
+          "source": "pe_video",
+          "person": 101,
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "lopo",
+          "source": "pe_text",
+          "person": 109,
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "lopo",
+          "source": "mpnet_text",
+          "person": 109,
+          "fold": 0,
+          "predictions": "exact_match"
+        },
+        {
+          "kind": "lopo",
+          "source": "pe_video",
+          "person": 109,
+          "fold": 0,
+          "predictions": "exact_match"
+        }
+      ],
+      "total": 30
+    },
+    "audit_status": "passed",
+    "limits": [
+      "All observed/LOPO/LDA prediction metrics and all saved H1/H2 statistics/assignments were audited. Null predictions are not stored; only selected null accuracies were replayed.",
+      "Selected replays use the original implementation, not an independent implementation of CCA. Analytical covariance/ridge tests provide a separate numerical cross-check.",
+      "This checks artifact consistency and selected deterministic reproduction; it does not create independent participants/activities or prove the study's assumptions."
+    ]
+  },
+  "source_labels": [
+    "PE text",
+    "MPNet text",
+    "PE video"
+  ],
+  "source_keys": [
+    "pe_text",
+    "mpnet_text",
+    "pe_video"
+  ],
+  "tests": [
+    {
+      "method": "test_378_features_and_parseval",
+      "label": "378 features and FFT energy"
+    },
+    {
+      "method": "test_correct_raw_sensor_columns",
+      "label": "Correct raw sensor columns"
+    },
+    {
+      "method": "test_segment_boundaries_and_window_compatibility",
+      "label": "Segments and window start schedule"
+    },
+    {
+      "method": "test_full_rank_invariance_to_onehot_and_permutation",
+      "label": "Full-rank CCA and label invariance"
+    },
+    {
+      "method": "test_cca_matches_direct_covariance_solution",
+      "label": "CCA versus direct covariance solution"
+    },
+    {
+      "method": "test_rank_restriction_uses_semantic_geometry",
+      "label": "Rank restriction uses description geometry"
+    },
+    {
+      "method": "test_no_outer_feature_or_description_leakage",
+      "label": "No outer feature or description leakage"
+    },
+    {
+      "method": "test_ridge_matches_closed_form",
+      "label": "Ridge versus direct linear solve"
+    },
+    {
+      "method": "test_ridge_prediction_preserves_unseen_orthogonal_components",
+      "label": "Ridge keeps full unseen-vector geometry"
+    },
+    {
+      "method": "test_folds_and_chance",
+      "label": "Fixed folds and correct chance levels"
+    },
+    {
+      "method": "test_macro_metric_and_statistics",
+      "label": "Macro accuracy and statistical calculations"
+    },
+    {
+      "method": "test_macro_not_window_weighted_accuracy",
+      "label": "Macro rather than window-weighted accuracy"
+    },
+    {
+      "method": "test_incorrect_accuracy_is_rejected",
+      "label": "Reject wrong saved accuracy"
+    },
+    {
+      "method": "test_outside_candidate_prediction_is_rejected",
+      "label": "Reject predictions outside candidate set"
+    },
+    {
+      "method": "test_wrong_window_indices_are_rejected",
+      "label": "Reject incorrect test-window indices"
+    },
+    {
+      "method": "test_wrong_confusion_is_rejected",
+      "label": "Reject incorrect confusion matrices"
+    },
+    {
+      "method": "test_plus_one_ties_and_multiplicity",
+      "label": "Plus-one p-values, ties and Holm correction"
+    }
+  ],
+  "assets": {
+    "activity_failures": "reports\\progress_slides\\assets\\activity_failures.png",
+    "cca_invariance": "reports\\progress_slides\\assets\\cca_invariance.png",
+    "full_activity_recalls": "reports\\progress_slides\\assets\\full_activity_recalls.png",
+    "full_class_coverage": "reports\\progress_slides\\assets\\full_class_coverage.png",
+    "h1_mpnet_rank3": "reports\\progress_slides\\assets\\h1_mpnet_rank3.png",
+    "h2_all_sources": "reports\\progress_slides\\assets\\h2_all_sources.png",
+    "h3_mpnet_differences": "reports\\progress_slides\\assets\\h3_mpnet_differences.png",
+    "lopo_mpnet_coverage": "reports\\progress_slides\\assets\\lopo_mpnet_coverage.png",
+    "sensor_pca": "reports\\progress_slides\\assets\\sensor_pca.png"
+  }
+}

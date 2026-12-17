@@ -1,0 +1,1189 @@
+source,group,fold,method,activity,recall,support,candidates
+pe_video,published,0,cca,watching TV,0.32098765432098764,162,4
+pe_video,published,0,cca,house cleaning,0.8770949720670391,358,4
+pe_video,published,0,cca,standing,0.19113573407202217,361,4
+pe_video,published,0,cca,ascending stairs,0.8374384236453202,203,4
+pe_video,published,1,cca,walking,0.0,454,4
+pe_video,published,1,cca,rope jumping,0.9550561797752809,89,4
+pe_video,published,1,cca,sitting,0.9771428571428571,350,4
+pe_video,published,1,cca,descending stairs,0.0,181,4
+pe_video,published,2,cca,playing soccer,0.3103448275862069,87,4
+pe_video,published,2,cca,lying,0.07377049180327869,366,4
+pe_video,published,2,cca,vacuum cleaning,0.5045317220543807,331,4
+pe_video,published,2,cca,computer work,0.945,600,4
+pe_video,published,3,cca,cycling,0.43450479233226835,313,3
+pe_video,published,3,cca,running,0.717391304347826,184,3
+pe_video,published,3,cca,Nordic walking,0.06983240223463687,358,3
+pe_video,published,4,cca,ironing,0.3920704845814978,454,3
+pe_video,published,4,cca,car driving,0.01904761904761905,105,3
+pe_video,published,4,cca,folding laundry,0.6789473684210526,190,3
+pe_video,published,0,minimal,watching TV,0.0,162,4
+pe_video,published,0,minimal,house cleaning,0.7094972067039106,358,4
+pe_video,published,0,minimal,standing,0.739612188365651,361,4
+pe_video,published,0,minimal,ascending stairs,0.8275862068965517,203,4
+pe_video,published,1,minimal,walking,0.1145374449339207,454,4
+pe_video,published,1,minimal,rope jumping,0.011235955056179775,89,4
+pe_video,published,1,minimal,sitting,0.78,350,4
+pe_video,published,1,minimal,descending stairs,0.6519337016574586,181,4
+pe_video,published,2,minimal,playing soccer,0.5747126436781609,87,4
+pe_video,published,2,minimal,lying,0.6284153005464481,366,4
+pe_video,published,2,minimal,vacuum cleaning,0.8429003021148036,331,4
+pe_video,published,2,minimal,computer work,0.9116666666666666,600,4
+pe_video,published,3,minimal,cycling,0.7635782747603834,313,3
+pe_video,published,3,minimal,running,0.8532608695652174,184,3
+pe_video,published,3,minimal,Nordic walking,0.5502793296089385,358,3
+pe_video,published,4,minimal,ironing,0.19823788546255505,454,3
+pe_video,published,4,minimal,car driving,0.3333333333333333,105,3
+pe_video,published,4,minimal,folding laundry,0.9105263157894737,190,3
+pe_video,published,0,ridge,watching TV,0.0,162,4
+pe_video,published,0,ridge,house cleaning,0.008379888268156424,358,4
+pe_video,published,0,ridge,standing,1.0,361,4
+pe_video,published,0,ridge,ascending stairs,0.2660098522167488,203,4
+pe_video,published,1,ridge,walking,0.9449339207048458,454,4
+pe_video,published,1,ridge,rope jumping,0.011235955056179775,89,4
+pe_video,published,1,ridge,sitting,0.9742857142857143,350,4
+pe_video,published,1,ridge,descending stairs,0.12154696132596685,181,4
+pe_video,published,2,ridge,playing soccer,0.0,87,4
+pe_video,published,2,ridge,lying,0.2923497267759563,366,4
+pe_video,published,2,ridge,vacuum cleaning,0.6918429003021148,331,4
+pe_video,published,2,ridge,computer work,0.8883333333333333,600,4
+pe_video,published,3,ridge,cycling,0.3514376996805112,313,3
+pe_video,published,3,ridge,running,0.9891304347826086,184,3
+pe_video,published,3,ridge,Nordic walking,0.16759776536312848,358,3
+pe_video,published,4,ridge,ironing,0.9647577092511013,454,3
+pe_video,published,4,ridge,car driving,0.0,105,3
+pe_video,published,4,ridge,folding laundry,0.13157894736842105,190,3
+pe_video,random_00,0,cca,computer work,0.6633333333333333,600,4
+pe_video,random_00,0,cca,rope jumping,0.033707865168539325,89,4
+pe_video,random_00,0,cca,walking,0.19823788546255505,454,4
+pe_video,random_00,0,cca,Nordic walking,0.15363128491620112,358,4
+pe_video,random_00,1,cca,descending stairs,0.4861878453038674,181,4
+pe_video,random_00,1,cca,ironing,0.4052863436123348,454,4
+pe_video,random_00,1,cca,standing,0.6426592797783933,361,4
+pe_video,random_00,1,cca,folding laundry,0.6157894736842106,190,4
+pe_video,random_00,2,cca,house cleaning,0.7318435754189944,358,4
+pe_video,random_00,2,cca,ascending stairs,0.2512315270935961,203,4
+pe_video,random_00,2,cca,car driving,0.41904761904761906,105,4
+pe_video,random_00,2,cca,sitting,0.8542857142857143,350,4
+pe_video,random_00,3,cca,vacuum cleaning,0.6827794561933535,331,3
+pe_video,random_00,3,cca,watching TV,0.36419753086419754,162,3
+pe_video,random_00,3,cca,playing soccer,0.3218390804597701,87,3
+pe_video,random_00,4,cca,lying,0.7049180327868853,366,3
+pe_video,random_00,4,cca,cycling,0.8913738019169329,313,3
+pe_video,random_00,4,cca,running,0.8967391304347826,184,3
+pe_video,random_00,0,minimal,computer work,0.6866666666666666,600,4
+pe_video,random_00,0,minimal,rope jumping,0.02247191011235955,89,4
+pe_video,random_00,0,minimal,walking,0.08149779735682819,454,4
+pe_video,random_00,0,minimal,Nordic walking,0.0111731843575419,358,4
+pe_video,random_00,1,minimal,descending stairs,0.6685082872928176,181,4
+pe_video,random_00,1,minimal,ironing,0.14757709251101322,454,4
+pe_video,random_00,1,minimal,standing,0.6842105263157895,361,4
+pe_video,random_00,1,minimal,folding laundry,0.8842105263157894,190,4
+pe_video,random_00,2,minimal,house cleaning,0.7094972067039106,358,4
+pe_video,random_00,2,minimal,ascending stairs,0.5566502463054187,203,4
+pe_video,random_00,2,minimal,car driving,0.4095238095238095,105,4
+pe_video,random_00,2,minimal,sitting,0.78,350,4
+pe_video,random_00,3,minimal,vacuum cleaning,0.9244712990936556,331,3
+pe_video,random_00,3,minimal,watching TV,0.018518518518518517,162,3
+pe_video,random_00,3,minimal,playing soccer,0.7126436781609196,87,3
+pe_video,random_00,4,minimal,lying,0.9508196721311475,366,3
+pe_video,random_00,4,minimal,cycling,0.8210862619808307,313,3
+pe_video,random_00,4,minimal,running,0.44565217391304346,184,3
+pe_video,random_00,0,ridge,computer work,0.9233333333333333,600,4
+pe_video,random_00,0,ridge,rope jumping,0.0,89,4
+pe_video,random_00,0,ridge,walking,0.986784140969163,454,4
+pe_video,random_00,0,ridge,Nordic walking,0.0,358,4
+pe_video,random_00,1,ridge,descending stairs,0.7016574585635359,181,4
+pe_video,random_00,1,ridge,ironing,0.0,454,4
+pe_video,random_00,1,ridge,standing,0.9667590027700831,361,4
+pe_video,random_00,1,ridge,folding laundry,0.5210526315789473,190,4
+pe_video,random_00,2,ridge,house cleaning,0.0893854748603352,358,4
+pe_video,random_00,2,ridge,ascending stairs,0.9211822660098522,203,4
+pe_video,random_00,2,ridge,car driving,0.0,105,4
+pe_video,random_00,2,ridge,sitting,1.0,350,4
+pe_video,random_00,3,ridge,vacuum cleaning,0.9577039274924471,331,3
+pe_video,random_00,3,ridge,watching TV,0.9938271604938271,162,3
+pe_video,random_00,3,ridge,playing soccer,0.09195402298850575,87,3
+pe_video,random_00,4,ridge,lying,0.9426229508196722,366,3
+pe_video,random_00,4,ridge,cycling,0.04472843450479233,313,3
+pe_video,random_00,4,ridge,running,0.7608695652173914,184,3
+pe_video,random_01,0,cca,computer work,0.17666666666666667,600,4
+pe_video,random_01,0,cca,car driving,0.0,105,4
+pe_video,random_01,0,cca,standing,0.48476454293628807,361,4
+pe_video,random_01,0,cca,walking,0.9845814977973568,454,4
+pe_video,random_01,1,cca,sitting,0.7457142857142857,350,4
+pe_video,random_01,1,cca,house cleaning,0.5977653631284916,358,4
+pe_video,random_01,1,cca,vacuum cleaning,0.3413897280966767,331,4
+pe_video,random_01,1,cca,rope jumping,0.23595505617977527,89,4
+pe_video,random_01,2,cca,running,0.9510869565217391,184,4
+pe_video,random_01,2,cca,playing soccer,0.011494252873563218,87,4
+pe_video,random_01,2,cca,descending stairs,0.12154696132596685,181,4
+pe_video,random_01,2,cca,ascending stairs,0.16748768472906403,203,4
+pe_video,random_01,3,cca,folding laundry,0.9315789473684211,190,3
+pe_video,random_01,3,cca,watching TV,0.9506172839506173,162,3
+pe_video,random_01,3,cca,lying,0.00273224043715847,366,3
+pe_video,random_01,4,cca,Nordic walking,0.027932960893854747,358,3
+pe_video,random_01,4,cca,ironing,0.9977973568281938,454,3
+pe_video,random_01,4,cca,cycling,0.10862619808306709,313,3
+pe_video,random_01,0,minimal,computer work,0.008333333333333333,600,4
+pe_video,random_01,0,minimal,car driving,0.009523809523809525,105,4
+pe_video,random_01,0,minimal,standing,0.6038781163434903,361,4
+pe_video,random_01,0,minimal,walking,0.6828193832599119,454,4
+pe_video,random_01,1,minimal,sitting,0.7028571428571428,350,4
+pe_video,random_01,1,minimal,house cleaning,0.6284916201117319,358,4
+pe_video,random_01,1,minimal,vacuum cleaning,0.4169184290030212,331,4
+pe_video,random_01,1,minimal,rope jumping,0.033707865168539325,89,4
+pe_video,random_01,2,minimal,running,0.05434782608695652,184,4
+pe_video,random_01,2,minimal,playing soccer,0.3218390804597701,87,4
+pe_video,random_01,2,minimal,descending stairs,0.19889502762430938,181,4
+pe_video,random_01,2,minimal,ascending stairs,0.35960591133004927,203,4
+pe_video,random_01,3,minimal,folding laundry,0.9105263157894737,190,3
+pe_video,random_01,3,minimal,watching TV,0.043209876543209874,162,3
+pe_video,random_01,3,minimal,lying,0.0546448087431694,366,3
+pe_video,random_01,4,minimal,Nordic walking,0.12011173184357542,358,3
+pe_video,random_01,4,minimal,ironing,0.7070484581497798,454,3
+pe_video,random_01,4,minimal,cycling,0.23003194888178913,313,3
+pe_video,random_01,0,ridge,computer work,0.0,600,4
+pe_video,random_01,0,ridge,car driving,0.0,105,4
+pe_video,random_01,0,ridge,standing,0.9944598337950139,361,4
+pe_video,random_01,0,ridge,walking,0.9801762114537445,454,4
+pe_video,random_01,1,ridge,sitting,0.9971428571428571,350,4
+pe_video,random_01,1,ridge,house cleaning,0.03910614525139665,358,4
+pe_video,random_01,1,ridge,vacuum cleaning,0.1268882175226586,331,4
+pe_video,random_01,1,ridge,rope jumping,0.9325842696629213,89,4
+pe_video,random_01,2,ridge,running,0.11413043478260869,184,4
+pe_video,random_01,2,ridge,playing soccer,0.0,87,4
+pe_video,random_01,2,ridge,descending stairs,0.24861878453038674,181,4
+pe_video,random_01,2,ridge,ascending stairs,0.0,203,4
+pe_video,random_01,3,ridge,folding laundry,0.3263157894736842,190,3
+pe_video,random_01,3,ridge,watching TV,0.9876543209876543,162,3
+pe_video,random_01,3,ridge,lying,0.00546448087431694,366,3
+pe_video,random_01,4,ridge,Nordic walking,0.0,358,3
+pe_video,random_01,4,ridge,ironing,1.0,454,3
+pe_video,random_01,4,ridge,cycling,0.006389776357827476,313,3
+pe_video,random_02,0,cca,descending stairs,0.8176795580110497,181,4
+pe_video,random_02,0,cca,playing soccer,0.20689655172413793,87,4
+pe_video,random_02,0,cca,house cleaning,0.5418994413407822,358,4
+pe_video,random_02,0,cca,ironing,0.10792951541850221,454,4
+pe_video,random_02,1,cca,running,0.8097826086956522,184,4
+pe_video,random_02,1,cca,standing,0.3767313019390582,361,4
+pe_video,random_02,1,cca,cycling,0.3226837060702875,313,4
+pe_video,random_02,1,cca,computer work,0.025,600,4
+pe_video,random_02,2,cca,ascending stairs,0.0,203,4
+pe_video,random_02,2,cca,Nordic walking,0.4720670391061452,358,4
+pe_video,random_02,2,cca,vacuum cleaning,0.8126888217522659,331,4
+pe_video,random_02,2,cca,sitting,0.8542857142857143,350,4
+pe_video,random_02,3,cca,rope jumping,0.47191011235955055,89,3
+pe_video,random_02,3,cca,walking,0.11674008810572688,454,3
+pe_video,random_02,3,cca,watching TV,0.9567901234567902,162,3
+pe_video,random_02,4,cca,lying,0.8306010928961749,366,3
+pe_video,random_02,4,cca,folding laundry,0.9842105263157894,190,3
+pe_video,random_02,4,cca,car driving,0.0,105,3
+pe_video,random_02,0,minimal,descending stairs,0.9171270718232044,181,4
+pe_video,random_02,0,minimal,playing soccer,0.27586206896551724,87,4
+pe_video,random_02,0,minimal,house cleaning,0.553072625698324,358,4
+pe_video,random_02,0,minimal,ironing,0.08590308370044053,454,4
+pe_video,random_02,1,minimal,running,0.6032608695652174,184,4
+pe_video,random_02,1,minimal,standing,0.5844875346260388,361,4
+pe_video,random_02,1,minimal,cycling,0.20766773162939298,313,4
+pe_video,random_02,1,minimal,computer work,0.0033333333333333335,600,4
+pe_video,random_02,2,minimal,ascending stairs,0.729064039408867,203,4
+pe_video,random_02,2,minimal,Nordic walking,0.8938547486033519,358,4
+pe_video,random_02,2,minimal,vacuum cleaning,0.8368580060422961,331,4
+pe_video,random_02,2,minimal,sitting,0.8085714285714286,350,4
+pe_video,random_02,3,minimal,rope jumping,0.0449438202247191,89,3
+pe_video,random_02,3,minimal,walking,0.2687224669603524,454,3
+pe_video,random_02,3,minimal,watching TV,0.08641975308641975,162,3
+pe_video,random_02,4,minimal,lying,0.9453551912568307,366,3
+pe_video,random_02,4,minimal,folding laundry,0.9421052631578948,190,3
+pe_video,random_02,4,minimal,car driving,0.24761904761904763,105,3
+pe_video,random_02,0,ridge,descending stairs,0.994475138121547,181,4
+pe_video,random_02,0,ridge,playing soccer,0.0,87,4
+pe_video,random_02,0,ridge,house cleaning,0.5670391061452514,358,4
+pe_video,random_02,0,ridge,ironing,0.13876651982378854,454,4
+pe_video,random_02,1,ridge,running,0.9021739130434783,184,4
+pe_video,random_02,1,ridge,standing,1.0,361,4
+pe_video,random_02,1,ridge,cycling,0.0,313,4
+pe_video,random_02,1,ridge,computer work,0.0,600,4
+pe_video,random_02,2,ridge,ascending stairs,0.9211822660098522,203,4
+pe_video,random_02,2,ridge,Nordic walking,0.0,358,4
+pe_video,random_02,2,ridge,vacuum cleaning,0.5347432024169184,331,4
+pe_video,random_02,2,ridge,sitting,0.9857142857142858,350,4
+pe_video,random_02,3,ridge,rope jumping,0.011235955056179775,89,3
+pe_video,random_02,3,ridge,walking,0.9845814977973568,454,3
+pe_video,random_02,3,ridge,watching TV,0.9567901234567902,162,3
+pe_video,random_02,4,ridge,lying,0.9808743169398907,366,3
+pe_video,random_02,4,ridge,folding laundry,0.031578947368421054,190,3
+pe_video,random_02,4,ridge,car driving,0.0,105,3
+pe_video,random_03,0,cca,rope jumping,0.33707865168539325,89,4
+pe_video,random_03,0,cca,ironing,0.18061674008810572,454,4
+pe_video,random_03,0,cca,folding laundry,0.8473684210526315,190,4
+pe_video,random_03,0,cca,Nordic walking,0.6508379888268156,358,4
+pe_video,random_03,1,cca,standing,0.0,361,4
+pe_video,random_03,1,cca,ascending stairs,0.8916256157635468,203,4
+pe_video,random_03,1,cca,watching TV,0.9259259259259259,162,4
+pe_video,random_03,1,cca,vacuum cleaning,0.9637462235649547,331,4
+pe_video,random_03,2,cca,running,0.7771739130434783,184,4
+pe_video,random_03,2,cca,playing soccer,0.011494252873563218,87,4
+pe_video,random_03,2,cca,lying,0.8989071038251366,366,4
+pe_video,random_03,2,cca,descending stairs,0.07734806629834254,181,4
+pe_video,random_03,3,cca,sitting,0.9942857142857143,350,3
+pe_video,random_03,3,cca,walking,0.9713656387665198,454,3
+pe_video,random_03,3,cca,cycling,0.5143769968051118,313,3
+pe_video,random_03,4,cca,car driving,0.0,105,3
+pe_video,random_03,4,cca,computer work,0.8266666666666667,600,3
+pe_video,random_03,4,cca,house cleaning,0.8631284916201117,358,3
+pe_video,random_03,0,minimal,rope jumping,0.033707865168539325,89,4
+pe_video,random_03,0,minimal,ironing,0.15198237885462554,454,4
+pe_video,random_03,0,minimal,folding laundry,0.8736842105263158,190,4
+pe_video,random_03,0,minimal,Nordic walking,0.39385474860335196,358,4
+pe_video,random_03,1,minimal,standing,0.6565096952908587,361,4
+pe_video,random_03,1,minimal,ascending stairs,0.8078817733990148,203,4
+pe_video,random_03,1,minimal,watching TV,0.006172839506172839,162,4
+pe_video,random_03,1,minimal,vacuum cleaning,0.9123867069486404,331,4
+pe_video,random_03,2,minimal,running,0.30978260869565216,184,4
+pe_video,random_03,2,minimal,playing soccer,0.21839080459770116,87,4
+pe_video,random_03,2,minimal,lying,0.9508196721311475,366,4
+pe_video,random_03,2,minimal,descending stairs,0.8729281767955801,181,4
+pe_video,random_03,3,minimal,sitting,0.7485714285714286,350,3
+pe_video,random_03,3,minimal,walking,0.6696035242290749,454,3
+pe_video,random_03,3,minimal,cycling,0.19488817891373802,313,3
+pe_video,random_03,4,minimal,car driving,0.009523809523809525,105,3
+pe_video,random_03,4,minimal,computer work,0.495,600,3
+pe_video,random_03,4,minimal,house cleaning,0.770949720670391,358,3
+pe_video,random_03,0,ridge,rope jumping,0.1797752808988764,89,4
+pe_video,random_03,0,ridge,ironing,0.2775330396475771,454,4
+pe_video,random_03,0,ridge,folding laundry,0.8947368421052632,190,4
+pe_video,random_03,0,ridge,Nordic walking,0.9022346368715084,358,4
+pe_video,random_03,1,ridge,standing,1.0,361,4
+pe_video,random_03,1,ridge,ascending stairs,0.49261083743842365,203,4
+pe_video,random_03,1,ridge,watching TV,0.0,162,4
+pe_video,random_03,1,ridge,vacuum cleaning,0.02416918429003021,331,4
+pe_video,random_03,2,ridge,running,0.5217391304347826,184,4
+pe_video,random_03,2,ridge,playing soccer,0.0,87,4
+pe_video,random_03,2,ridge,lying,0.1885245901639344,366,4
+pe_video,random_03,2,ridge,descending stairs,0.7900552486187845,181,4
+pe_video,random_03,3,ridge,sitting,0.9885714285714285,350,3
+pe_video,random_03,3,ridge,walking,0.9823788546255506,454,3
+pe_video,random_03,3,ridge,cycling,0.0,313,3
+pe_video,random_03,4,ridge,car driving,0.0,105,3
+pe_video,random_03,4,ridge,computer work,0.9716666666666667,600,3
+pe_video,random_03,4,ridge,house cleaning,0.5642458100558659,358,3
+pe_video,random_04,0,cca,playing soccer,0.011494252873563218,87,4
+pe_video,random_04,0,cca,rope jumping,0.9550561797752809,89,4
+pe_video,random_04,0,cca,standing,0.9335180055401662,361,4
+pe_video,random_04,0,cca,cycling,0.04153354632587859,313,4
+pe_video,random_04,1,cca,descending stairs,0.04419889502762431,181,4
+pe_video,random_04,1,cca,running,0.6304347826086957,184,4
+pe_video,random_04,1,cca,ascending stairs,0.5763546798029556,203,4
+pe_video,random_04,1,cca,house cleaning,0.8631284916201117,358,4
+pe_video,random_04,2,cca,vacuum cleaning,0.6827794561933535,331,4
+pe_video,random_04,2,cca,Nordic walking,0.013966480446927373,358,4
+pe_video,random_04,2,cca,sitting,0.8657142857142858,350,4
+pe_video,random_04,2,cca,walking,0.9713656387665198,454,4
+pe_video,random_04,3,cca,car driving,0.0,105,3
+pe_video,random_04,3,cca,watching TV,0.9444444444444444,162,3
+pe_video,random_04,3,cca,computer work,0.8133333333333334,600,3
+pe_video,random_04,4,cca,lying,0.04918032786885246,366,3
+pe_video,random_04,4,cca,ironing,0.13656387665198239,454,3
+pe_video,random_04,4,cca,folding laundry,0.7736842105263158,190,3
+pe_video,random_04,0,minimal,playing soccer,0.21839080459770116,87,4
+pe_video,random_04,0,minimal,rope jumping,0.0898876404494382,89,4
+pe_video,random_04,0,minimal,standing,0.7950138504155124,361,4
+pe_video,random_04,0,minimal,cycling,0.5431309904153354,313,4
+pe_video,random_04,1,minimal,descending stairs,0.09944751381215469,181,4
+pe_video,random_04,1,minimal,running,0.45108695652173914,184,4
+pe_video,random_04,1,minimal,ascending stairs,0.19704433497536947,203,4
+pe_video,random_04,1,minimal,house cleaning,0.8016759776536313,358,4
+pe_video,random_04,2,minimal,vacuum cleaning,0.851963746223565,331,4
+pe_video,random_04,2,minimal,Nordic walking,0.32122905027932963,358,4
+pe_video,random_04,2,minimal,sitting,0.74,350,4
+pe_video,random_04,2,minimal,walking,0.5484581497797357,454,4
+pe_video,random_04,3,minimal,car driving,0.02857142857142857,105,3
+pe_video,random_04,3,minimal,watching TV,0.30864197530864196,162,3
+pe_video,random_04,3,minimal,computer work,0.9833333333333333,600,3
+pe_video,random_04,4,minimal,lying,0.953551912568306,366,3
+pe_video,random_04,4,minimal,ironing,0.14096916299559473,454,3
+pe_video,random_04,4,minimal,folding laundry,0.9105263157894737,190,3
+pe_video,random_04,0,ridge,playing soccer,0.0,87,4
+pe_video,random_04,0,ridge,rope jumping,0.898876404494382,89,4
+pe_video,random_04,0,ridge,standing,1.0,361,4
+pe_video,random_04,0,ridge,cycling,0.0,313,4
+pe_video,random_04,1,ridge,descending stairs,0.17679558011049723,181,4
+pe_video,random_04,1,ridge,running,0.875,184,4
+pe_video,random_04,1,ridge,ascending stairs,0.0,203,4
+pe_video,random_04,1,ridge,house cleaning,0.6061452513966481,358,4
+pe_video,random_04,2,ridge,vacuum cleaning,0.8610271903323263,331,4
+pe_video,random_04,2,ridge,Nordic walking,0.0,358,4
+pe_video,random_04,2,ridge,sitting,0.9314285714285714,350,4
+pe_video,random_04,2,ridge,walking,0.9779735682819384,454,4
+pe_video,random_04,3,ridge,car driving,0.0,105,3
+pe_video,random_04,3,ridge,watching TV,1.0,162,3
+pe_video,random_04,3,ridge,computer work,0.07,600,3
+pe_video,random_04,4,ridge,lying,0.46994535519125685,366,3
+pe_video,random_04,4,ridge,ironing,0.09691629955947137,454,3
+pe_video,random_04,4,ridge,folding laundry,0.8789473684210526,190,3
+pe_video,random_05,0,cca,computer work,0.8916666666666667,600,4
+pe_video,random_05,0,cca,playing soccer,0.022988505747126436,87,4
+pe_video,random_05,0,cca,folding laundry,0.7789473684210526,190,4
+pe_video,random_05,0,cca,rope jumping,0.8426966292134831,89,4
+pe_video,random_05,1,cca,lying,0.06830601092896176,366,4
+pe_video,random_05,1,cca,vacuum cleaning,0.6072507552870091,331,4
+pe_video,random_05,1,cca,sitting,0.8542857142857143,350,4
+pe_video,random_05,1,cca,descending stairs,0.49171270718232046,181,4
+pe_video,random_05,2,cca,walking,0.9581497797356828,454,4
+pe_video,random_05,2,cca,running,0.07608695652173914,184,4
+pe_video,random_05,2,cca,car driving,0.0,105,4
+pe_video,random_05,2,cca,Nordic walking,0.10335195530726257,358,4
+pe_video,random_05,3,cca,cycling,0.2747603833865815,313,3
+pe_video,random_05,3,cca,house cleaning,0.8966480446927374,358,3
+pe_video,random_05,3,cca,ascending stairs,0.15270935960591134,203,3
+pe_video,random_05,4,cca,ironing,0.9427312775330396,454,3
+pe_video,random_05,4,cca,standing,0.7867036011080333,361,3
+pe_video,random_05,4,cca,watching TV,0.024691358024691357,162,3
+pe_video,random_05,0,minimal,computer work,0.7816666666666666,600,4
+pe_video,random_05,0,minimal,playing soccer,0.2413793103448276,87,4
+pe_video,random_05,0,minimal,folding laundry,0.8263157894736842,190,4
+pe_video,random_05,0,minimal,rope jumping,0.19101123595505617,89,4
+pe_video,random_05,1,minimal,lying,0.8497267759562842,366,4
+pe_video,random_05,1,minimal,vacuum cleaning,0.8489425981873112,331,4
+pe_video,random_05,1,minimal,sitting,0.8228571428571428,350,4
+pe_video,random_05,1,minimal,descending stairs,0.7734806629834254,181,4
+pe_video,random_05,2,minimal,walking,0.28854625550660795,454,4
+pe_video,random_05,2,minimal,running,0.40217391304347827,184,4
+pe_video,random_05,2,minimal,car driving,0.9047619047619048,105,4
+pe_video,random_05,2,minimal,Nordic walking,0.0111731843575419,358,4
+pe_video,random_05,3,minimal,cycling,0.3929712460063898,313,3
+pe_video,random_05,3,minimal,house cleaning,0.6815642458100558,358,3
+pe_video,random_05,3,minimal,ascending stairs,0.8423645320197044,203,3
+pe_video,random_05,4,minimal,ironing,0.7951541850220264,454,3
+pe_video,random_05,4,minimal,standing,0.7063711911357341,361,3
+pe_video,random_05,4,minimal,watching TV,0.0,162,3
+pe_video,random_05,0,ridge,computer work,0.9533333333333334,600,4
+pe_video,random_05,0,ridge,playing soccer,0.0,87,4
+pe_video,random_05,0,ridge,folding laundry,0.6105263157894737,190,4
+pe_video,random_05,0,ridge,rope jumping,0.7528089887640449,89,4
+pe_video,random_05,1,ridge,lying,0.04918032786885246,366,4
+pe_video,random_05,1,ridge,vacuum cleaning,0.5649546827794562,331,4
+pe_video,random_05,1,ridge,sitting,0.9571428571428572,350,4
+pe_video,random_05,1,ridge,descending stairs,0.7845303867403315,181,4
+pe_video,random_05,2,ridge,walking,0.47577092511013214,454,4
+pe_video,random_05,2,ridge,running,0.8043478260869565,184,4
+pe_video,random_05,2,ridge,car driving,0.0,105,4
+pe_video,random_05,2,ridge,Nordic walking,0.0,358,4
+pe_video,random_05,3,ridge,cycling,0.06389776357827476,313,3
+pe_video,random_05,3,ridge,house cleaning,0.6675977653631285,358,3
+pe_video,random_05,3,ridge,ascending stairs,0.9753694581280788,203,3
+pe_video,random_05,4,ridge,ironing,0.0,454,3
+pe_video,random_05,4,ridge,standing,0.9889196675900277,361,3
+pe_video,random_05,4,ridge,watching TV,0.0,162,3
+pe_video,random_06,0,cca,watching TV,0.018518518518518517,162,4
+pe_video,random_06,0,cca,running,0.6847826086956522,184,4
+pe_video,random_06,0,cca,folding laundry,0.8263157894736842,190,4
+pe_video,random_06,0,cca,playing soccer,0.09195402298850575,87,4
+pe_video,random_06,1,cca,ascending stairs,0.35960591133004927,203,4
+pe_video,random_06,1,cca,rope jumping,0.9213483146067416,89,4
+pe_video,random_06,1,cca,standing,0.0,361,4
+pe_video,random_06,1,cca,sitting,0.9685714285714285,350,4
+pe_video,random_06,2,cca,Nordic walking,0.5614525139664804,358,4
+pe_video,random_06,2,cca,cycling,0.3993610223642173,313,4
+pe_video,random_06,2,cca,lying,0.9180327868852459,366,4
+pe_video,random_06,2,cca,ironing,0.3524229074889868,454,4
+pe_video,random_06,3,cca,vacuum cleaning,0.3413897280966767,331,3
+pe_video,random_06,3,cca,descending stairs,0.5248618784530387,181,3
+pe_video,random_06,3,cca,house cleaning,0.553072625698324,358,3
+pe_video,random_06,4,cca,walking,0.9845814977973568,454,3
+pe_video,random_06,4,cca,car driving,0.0,105,3
+pe_video,random_06,4,cca,computer work,0.975,600,3
+pe_video,random_06,0,minimal,watching TV,0.012345679012345678,162,4
+pe_video,random_06,0,minimal,running,0.7119565217391305,184,4
+pe_video,random_06,0,minimal,folding laundry,0.8526315789473684,190,4
+pe_video,random_06,0,minimal,playing soccer,0.3103448275862069,87,4
+pe_video,random_06,1,minimal,ascending stairs,0.9014778325123153,203,4
+pe_video,random_06,1,minimal,rope jumping,0.033707865168539325,89,4
+pe_video,random_06,1,minimal,standing,0.10249307479224377,361,4
+pe_video,random_06,1,minimal,sitting,0.8571428571428571,350,4
+pe_video,random_06,2,minimal,Nordic walking,0.1787709497206704,358,4
+pe_video,random_06,2,minimal,cycling,0.3226837060702875,313,4
+pe_video,random_06,2,minimal,lying,0.9617486338797814,366,4
+pe_video,random_06,2,minimal,ironing,0.3722466960352423,454,4
+pe_video,random_06,3,minimal,vacuum cleaning,0.5498489425981873,331,3
+pe_video,random_06,3,minimal,descending stairs,0.9502762430939227,181,3
+pe_video,random_06,3,minimal,house cleaning,0.6256983240223464,358,3
+pe_video,random_06,4,minimal,walking,0.7158590308370044,454,3
+pe_video,random_06,4,minimal,car driving,0.009523809523809525,105,3
+pe_video,random_06,4,minimal,computer work,0.7283333333333334,600,3
+pe_video,random_06,0,ridge,watching TV,0.9753086419753086,162,4
+pe_video,random_06,0,ridge,running,0.6902173913043478,184,4
+pe_video,random_06,0,ridge,folding laundry,0.3263157894736842,190,4
+pe_video,random_06,0,ridge,playing soccer,0.0,87,4
+pe_video,random_06,1,ridge,ascending stairs,0.896551724137931,203,4
+pe_video,random_06,1,ridge,rope jumping,0.011235955056179775,89,4
+pe_video,random_06,1,ridge,standing,0.9861495844875346,361,4
+pe_video,random_06,1,ridge,sitting,0.3914285714285714,350,4
+pe_video,random_06,2,ridge,Nordic walking,0.0223463687150838,358,4
+pe_video,random_06,2,ridge,cycling,0.17252396166134185,313,4
+pe_video,random_06,2,ridge,lying,0.5628415300546448,366,4
+pe_video,random_06,2,ridge,ironing,0.019823788546255508,454,4
+pe_video,random_06,3,ridge,vacuum cleaning,0.5891238670694864,331,3
+pe_video,random_06,3,ridge,descending stairs,0.988950276243094,181,3
+pe_video,random_06,3,ridge,house cleaning,0.3435754189944134,358,3
+pe_video,random_06,4,ridge,walking,0.986784140969163,454,3
+pe_video,random_06,4,ridge,car driving,0.0,105,3
+pe_video,random_06,4,ridge,computer work,0.965,600,3
+pe_video,random_07,0,cca,computer work,0.9583333333333334,600,4
+pe_video,random_07,0,cca,rope jumping,0.4943820224719101,89,4
+pe_video,random_07,0,cca,car driving,0.0,105,4
+pe_video,random_07,0,cca,lying,0.1557377049180328,366,4
+pe_video,random_07,1,cca,ascending stairs,0.029556650246305417,203,4
+pe_video,random_07,1,cca,sitting,0.9542857142857143,350,4
+pe_video,random_07,1,cca,Nordic walking,0.5893854748603352,358,4
+pe_video,random_07,1,cca,running,0.2608695652173913,184,4
+pe_video,random_07,2,cca,cycling,0.5527156549520766,313,4
+pe_video,random_07,2,cca,standing,0.6177285318559557,361,4
+pe_video,random_07,2,cca,vacuum cleaning,0.9667673716012085,331,4
+pe_video,random_07,2,cca,ironing,0.09251101321585903,454,4
+pe_video,random_07,3,cca,walking,0.9801762114537445,454,3
+pe_video,random_07,3,cca,playing soccer,0.3333333333333333,87,3
+pe_video,random_07,3,cca,house cleaning,0.8044692737430168,358,3
+pe_video,random_07,4,cca,watching TV,0.9197530864197531,162,3
+pe_video,random_07,4,cca,descending stairs,0.3259668508287293,181,3
+pe_video,random_07,4,cca,folding laundry,0.9263157894736842,190,3
+pe_video,random_07,0,minimal,computer work,0.9466666666666667,600,4
+pe_video,random_07,0,minimal,rope jumping,0.06741573033707865,89,4
+pe_video,random_07,0,minimal,car driving,0.0,105,4
+pe_video,random_07,0,minimal,lying,0.7021857923497268,366,4
+pe_video,random_07,1,minimal,ascending stairs,0.7931034482758621,203,4
+pe_video,random_07,1,minimal,sitting,0.9257142857142857,350,4
+pe_video,random_07,1,minimal,Nordic walking,0.7569832402234636,358,4
+pe_video,random_07,1,minimal,running,0.1358695652173913,184,4
+pe_video,random_07,2,minimal,cycling,0.20766773162939298,313,4
+pe_video,random_07,2,minimal,standing,0.778393351800554,361,4
+pe_video,random_07,2,minimal,vacuum cleaning,0.8126888217522659,331,4
+pe_video,random_07,2,minimal,ironing,0.6079295154185022,454,4
+pe_video,random_07,3,minimal,walking,0.9823788546255506,454,3
+pe_video,random_07,3,minimal,playing soccer,0.27586206896551724,87,3
+pe_video,random_07,3,minimal,house cleaning,0.723463687150838,358,3
+pe_video,random_07,4,minimal,watching TV,0.19135802469135801,162,3
+pe_video,random_07,4,minimal,descending stairs,0.6464088397790055,181,3
+pe_video,random_07,4,minimal,folding laundry,0.9157894736842105,190,3
+pe_video,random_07,0,ridge,computer work,0.86,600,4
+pe_video,random_07,0,ridge,rope jumping,0.25842696629213485,89,4
+pe_video,random_07,0,ridge,car driving,0.0,105,4
+pe_video,random_07,0,ridge,lying,0.6584699453551912,366,4
+pe_video,random_07,1,ridge,ascending stairs,0.3251231527093596,203,4
+pe_video,random_07,1,ridge,sitting,0.9971428571428571,350,4
+pe_video,random_07,1,ridge,Nordic walking,0.0,358,4
+pe_video,random_07,1,ridge,running,0.14673913043478262,184,4
+pe_video,random_07,2,ridge,cycling,0.0,313,4
+pe_video,random_07,2,ridge,standing,1.0,361,4
+pe_video,random_07,2,ridge,vacuum cleaning,0.0,331,4
+pe_video,random_07,2,ridge,ironing,0.0,454,4
+pe_video,random_07,3,ridge,walking,1.0,454,3
+pe_video,random_07,3,ridge,playing soccer,0.0,87,3
+pe_video,random_07,3,ridge,house cleaning,0.5670391061452514,358,3
+pe_video,random_07,4,ridge,watching TV,0.9753086419753086,162,3
+pe_video,random_07,4,ridge,descending stairs,0.7955801104972375,181,3
+pe_video,random_07,4,ridge,folding laundry,0.3368421052631579,190,3
+pe_video,random_08,0,cca,sitting,0.8457142857142858,350,4
+pe_video,random_08,0,cca,car driving,0.0,105,4
+pe_video,random_08,0,cca,folding laundry,0.23684210526315788,190,4
+pe_video,random_08,0,cca,vacuum cleaning,0.3564954682779456,331,4
+pe_video,random_08,1,cca,playing soccer,0.21839080459770116,87,4
+pe_video,random_08,1,cca,running,0.9619565217391305,184,4
+pe_video,random_08,1,cca,walking,0.0,454,4
+pe_video,random_08,1,cca,computer work,0.975,600,4
+pe_video,random_08,2,cca,Nordic walking,0.16201117318435754,358,4
+pe_video,random_08,2,cca,ascending stairs,0.054187192118226604,203,4
+pe_video,random_08,2,cca,watching TV,0.9691358024691358,162,4
+pe_video,random_08,2,cca,descending stairs,0.011049723756906077,181,4
+pe_video,random_08,3,cca,house cleaning,0.7458100558659218,358,3
+pe_video,random_08,3,cca,rope jumping,0.7640449438202247,89,3
+pe_video,random_08,3,cca,lying,0.8224043715846995,366,3
+pe_video,random_08,4,cca,ironing,0.9691629955947136,454,3
+pe_video,random_08,4,cca,standing,0.6648199445983379,361,3
+pe_video,random_08,4,cca,cycling,0.1757188498402556,313,3
+pe_video,random_08,0,minimal,sitting,0.74,350,4
+pe_video,random_08,0,minimal,car driving,0.0761904761904762,105,4
+pe_video,random_08,0,minimal,folding laundry,0.2578947368421053,190,4
+pe_video,random_08,0,minimal,vacuum cleaning,0.1268882175226586,331,4
+pe_video,random_08,1,minimal,playing soccer,0.47126436781609193,87,4
+pe_video,random_08,1,minimal,running,0.625,184,4
+pe_video,random_08,1,minimal,walking,0.7092511013215859,454,4
+pe_video,random_08,1,minimal,computer work,0.68,600,4
+pe_video,random_08,2,minimal,Nordic walking,0.6675977653631285,358,4
+pe_video,random_08,2,minimal,ascending stairs,0.13793103448275862,203,4
+pe_video,random_08,2,minimal,watching TV,0.04938271604938271,162,4
+pe_video,random_08,2,minimal,descending stairs,0.03314917127071823,181,4
+pe_video,random_08,3,minimal,house cleaning,0.7206703910614525,358,3
+pe_video,random_08,3,minimal,rope jumping,0.1348314606741573,89,3
+pe_video,random_08,3,minimal,lying,0.9590163934426229,366,3
+pe_video,random_08,4,minimal,ironing,0.7422907488986784,454,3
+pe_video,random_08,4,minimal,standing,0.6620498614958449,361,3
+pe_video,random_08,4,minimal,cycling,0.3003194888178914,313,3
+pe_video,random_08,0,ridge,sitting,0.9542857142857143,350,4
+pe_video,random_08,0,ridge,car driving,0.0,105,4
+pe_video,random_08,0,ridge,folding laundry,0.19473684210526315,190,4
+pe_video,random_08,0,ridge,vacuum cleaning,0.27794561933534745,331,4
+pe_video,random_08,1,ridge,playing soccer,0.04597701149425287,87,4
+pe_video,random_08,1,ridge,running,0.8967391304347826,184,4
+pe_video,random_08,1,ridge,walking,0.9757709251101322,454,4
+pe_video,random_08,1,ridge,computer work,0.92,600,4
+pe_video,random_08,2,ridge,Nordic walking,0.0,358,4
+pe_video,random_08,2,ridge,ascending stairs,0.0,203,4
+pe_video,random_08,2,ridge,watching TV,1.0,162,4
+pe_video,random_08,2,ridge,descending stairs,0.9005524861878453,181,4
+pe_video,random_08,3,ridge,house cleaning,0.553072625698324,358,3
+pe_video,random_08,3,ridge,rope jumping,0.07865168539325842,89,3
+pe_video,random_08,3,ridge,lying,0.9617486338797814,366,3
+pe_video,random_08,4,ridge,ironing,0.0,454,3
+pe_video,random_08,4,ridge,standing,1.0,361,3
+pe_video,random_08,4,ridge,cycling,0.054313099041533544,313,3
+pe_video,random_09,0,cca,computer work,0.2816666666666667,600,4
+pe_video,random_09,0,cca,Nordic walking,0.9776536312849162,358,4
+pe_video,random_09,0,cca,sitting,0.58,350,4
+pe_video,random_09,0,cca,folding laundry,0.7421052631578947,190,4
+pe_video,random_09,1,cca,vacuum cleaning,0.9516616314199395,331,4
+pe_video,random_09,1,cca,ascending stairs,0.0,203,4
+pe_video,random_09,1,cca,running,0.9619565217391305,184,4
+pe_video,random_09,1,cca,standing,0.47368421052631576,361,4
+pe_video,random_09,2,cca,cycling,0.2012779552715655,313,4
+pe_video,random_09,2,cca,descending stairs,0.0055248618784530384,181,4
+pe_video,random_09,2,cca,watching TV,0.9567901234567902,162,4
+pe_video,random_09,2,cca,ironing,0.9581497797356828,454,4
+pe_video,random_09,3,cca,car driving,0.0,105,3
+pe_video,random_09,3,cca,playing soccer,0.5172413793103449,87,3
+pe_video,random_09,3,cca,lying,0.8688524590163934,366,3
+pe_video,random_09,4,cca,house cleaning,0.6927374301675978,358,3
+pe_video,random_09,4,cca,rope jumping,0.9550561797752809,89,3
+pe_video,random_09,4,cca,walking,0.7070484581497798,454,3
+pe_video,random_09,0,minimal,computer work,0.0016666666666666668,600,4
+pe_video,random_09,0,minimal,Nordic walking,0.7039106145251397,358,4
+pe_video,random_09,0,minimal,sitting,0.8571428571428571,350,4
+pe_video,random_09,0,minimal,folding laundry,0.8315789473684211,190,4
+pe_video,random_09,1,minimal,vacuum cleaning,0.8851963746223565,331,4
+pe_video,random_09,1,minimal,ascending stairs,0.7635467980295566,203,4
+pe_video,random_09,1,minimal,running,0.13043478260869565,184,4
+pe_video,random_09,1,minimal,standing,0.739612188365651,361,4
+pe_video,random_09,2,minimal,cycling,0.11182108626198083,313,4
+pe_video,random_09,2,minimal,descending stairs,0.9337016574585635,181,4
+pe_video,random_09,2,minimal,watching TV,0.08024691358024691,162,4
+pe_video,random_09,2,minimal,ironing,0.5616740088105727,454,4
+pe_video,random_09,3,minimal,car driving,0.6857142857142857,105,3
+pe_video,random_09,3,minimal,playing soccer,0.41379310344827586,87,3
+pe_video,random_09,3,minimal,lying,0.9562841530054644,366,3
+pe_video,random_09,4,minimal,house cleaning,0.6955307262569832,358,3
+pe_video,random_09,4,minimal,rope jumping,0.16853932584269662,89,3
+pe_video,random_09,4,minimal,walking,0.16299559471365638,454,3
+pe_video,random_09,0,ridge,computer work,0.015,600,4
+pe_video,random_09,0,ridge,Nordic walking,0.7625698324022346,358,4
+pe_video,random_09,0,ridge,sitting,0.9457142857142857,350,4
+pe_video,random_09,0,ridge,folding laundry,0.5263157894736842,190,4
+pe_video,random_09,1,ridge,vacuum cleaning,0.7613293051359517,331,4
+pe_video,random_09,1,ridge,ascending stairs,0.458128078817734,203,4
+pe_video,random_09,1,ridge,running,0.25,184,4
+pe_video,random_09,1,ridge,standing,0.9418282548476454,361,4
+pe_video,random_09,2,ridge,cycling,0.003194888178913738,313,4
+pe_video,random_09,2,ridge,descending stairs,0.9171270718232044,181,4
+pe_video,random_09,2,ridge,watching TV,0.9938271604938271,162,4
+pe_video,random_09,2,ridge,ironing,0.0,454,4
+pe_video,random_09,3,ridge,car driving,0.0,105,3
+pe_video,random_09,3,ridge,playing soccer,0.0,87,3
+pe_video,random_09,3,ridge,lying,0.9972677595628415,366,3
+pe_video,random_09,4,ridge,house cleaning,0.5586592178770949,358,3
+pe_video,random_09,4,ridge,rope jumping,0.0,89,3
+pe_video,random_09,4,ridge,walking,0.9955947136563876,454,3
+sk_filtered,published,0,cca,watching TV,0.9753086419753086,162,4
+sk_filtered,published,0,cca,house cleaning,0.8268156424581006,358,4
+sk_filtered,published,0,cca,standing,0.04155124653739612,361,4
+sk_filtered,published,0,cca,ascending stairs,0.7684729064039408,203,4
+sk_filtered,published,1,cca,walking,0.8502202643171806,454,4
+sk_filtered,published,1,cca,rope jumping,0.9550561797752809,89,4
+sk_filtered,published,1,cca,sitting,0.7114285714285714,350,4
+sk_filtered,published,1,cca,descending stairs,0.08287292817679558,181,4
+sk_filtered,published,2,cca,playing soccer,0.7816091954022989,87,4
+sk_filtered,published,2,cca,lying,0.9617486338797814,366,4
+sk_filtered,published,2,cca,vacuum cleaning,0.8700906344410876,331,4
+sk_filtered,published,2,cca,computer work,0.9083333333333333,600,4
+sk_filtered,published,3,cca,cycling,0.30670926517571884,313,3
+sk_filtered,published,3,cca,running,0.9565217391304348,184,3
+sk_filtered,published,3,cca,Nordic walking,0.9441340782122905,358,3
+sk_filtered,published,4,cca,ironing,0.0947136563876652,454,3
+sk_filtered,published,4,cca,car driving,0.5047619047619047,105,3
+sk_filtered,published,4,cca,folding laundry,0.8789473684210526,190,3
+sk_filtered,published,0,minimal,watching TV,0.9320987654320988,162,4
+sk_filtered,published,0,minimal,house cleaning,0.664804469273743,358,4
+sk_filtered,published,0,minimal,standing,0.07479224376731301,361,4
+sk_filtered,published,0,minimal,ascending stairs,0.9408866995073891,203,4
+sk_filtered,published,1,minimal,walking,0.2555066079295154,454,4
+sk_filtered,published,1,minimal,rope jumping,0.19101123595505617,89,4
+sk_filtered,published,1,minimal,sitting,0.58,350,4
+sk_filtered,published,1,minimal,descending stairs,0.2541436464088398,181,4
+sk_filtered,published,2,minimal,playing soccer,0.2988505747126437,87,4
+sk_filtered,published,2,minimal,lying,0.9344262295081968,366,4
+sk_filtered,published,2,minimal,vacuum cleaning,0.6918429003021148,331,4
+sk_filtered,published,2,minimal,computer work,0.43333333333333335,600,4
+sk_filtered,published,3,minimal,cycling,0.9744408945686901,313,3
+sk_filtered,published,3,minimal,running,0.7336956521739131,184,3
+sk_filtered,published,3,minimal,Nordic walking,0.8491620111731844,358,3
+sk_filtered,published,4,minimal,ironing,0.09691629955947137,454,3
+sk_filtered,published,4,minimal,car driving,0.8380952380952381,105,3
+sk_filtered,published,4,minimal,folding laundry,0.7,190,3
+sk_filtered,published,0,ridge,watching TV,0.9876543209876543,162,4
+sk_filtered,published,0,ridge,house cleaning,0.8659217877094972,358,4
+sk_filtered,published,0,ridge,standing,0.038781163434903045,361,4
+sk_filtered,published,0,ridge,ascending stairs,0.9704433497536946,203,4
+sk_filtered,published,1,ridge,walking,0.28854625550660795,454,4
+sk_filtered,published,1,ridge,rope jumping,0.8876404494382022,89,4
+sk_filtered,published,1,ridge,sitting,0.32,350,4
+sk_filtered,published,1,ridge,descending stairs,0.09944751381215469,181,4
+sk_filtered,published,2,ridge,playing soccer,0.5402298850574713,87,4
+sk_filtered,published,2,ridge,lying,0.01366120218579235,366,4
+sk_filtered,published,2,ridge,vacuum cleaning,0.9848942598187311,331,4
+sk_filtered,published,2,ridge,computer work,0.65,600,4
+sk_filtered,published,3,ridge,cycling,0.006389776357827476,313,3
+sk_filtered,published,3,ridge,running,0.1358695652173913,184,3
+sk_filtered,published,3,ridge,Nordic walking,0.9888268156424581,358,3
+sk_filtered,published,4,ridge,ironing,0.566079295154185,454,3
+sk_filtered,published,4,ridge,car driving,0.8285714285714286,105,3
+sk_filtered,published,4,ridge,folding laundry,0.3368421052631579,190,3
+sk_filtered,random_00,0,cca,computer work,0.88,600,4
+sk_filtered,random_00,0,cca,rope jumping,0.5955056179775281,89,4
+sk_filtered,random_00,0,cca,walking,0.8348017621145375,454,4
+sk_filtered,random_00,0,cca,Nordic walking,0.030726256983240222,358,4
+sk_filtered,random_00,1,cca,descending stairs,0.8176795580110497,181,4
+sk_filtered,random_00,1,cca,ironing,0.07268722466960352,454,4
+sk_filtered,random_00,1,cca,standing,0.20498614958448755,361,4
+sk_filtered,random_00,1,cca,folding laundry,0.8736842105263158,190,4
+sk_filtered,random_00,2,cca,house cleaning,0.946927374301676,358,4
+sk_filtered,random_00,2,cca,ascending stairs,0.9113300492610837,203,4
+sk_filtered,random_00,2,cca,car driving,0.05714285714285714,105,4
+sk_filtered,random_00,2,cca,sitting,0.2342857142857143,350,4
+sk_filtered,random_00,3,cca,vacuum cleaning,0.9667673716012085,331,3
+sk_filtered,random_00,3,cca,watching TV,0.9876543209876543,162,3
+sk_filtered,random_00,3,cca,playing soccer,0.735632183908046,87,3
+sk_filtered,random_00,4,cca,lying,0.9726775956284153,366,3
+sk_filtered,random_00,4,cca,cycling,0.6198083067092651,313,3
+sk_filtered,random_00,4,cca,running,0.9619565217391305,184,3
+sk_filtered,random_00,0,minimal,computer work,0.425,600,4
+sk_filtered,random_00,0,minimal,rope jumping,0.15730337078651685,89,4
+sk_filtered,random_00,0,minimal,walking,0.16079295154185022,454,4
+sk_filtered,random_00,0,minimal,Nordic walking,0.5,358,4
+sk_filtered,random_00,1,minimal,descending stairs,0.6464088397790055,181,4
+sk_filtered,random_00,1,minimal,ironing,0.1211453744493392,454,4
+sk_filtered,random_00,1,minimal,standing,0.17174515235457063,361,4
+sk_filtered,random_00,1,minimal,folding laundry,0.5,190,4
+sk_filtered,random_00,2,minimal,house cleaning,0.48324022346368717,358,4
+sk_filtered,random_00,2,minimal,ascending stairs,0.6650246305418719,203,4
+sk_filtered,random_00,2,minimal,car driving,0.11428571428571428,105,4
+sk_filtered,random_00,2,minimal,sitting,0.5228571428571429,350,4
+sk_filtered,random_00,3,minimal,vacuum cleaning,0.7341389728096677,331,3
+sk_filtered,random_00,3,minimal,watching TV,0.9938271604938271,162,3
+sk_filtered,random_00,3,minimal,playing soccer,0.6436781609195402,87,3
+sk_filtered,random_00,4,minimal,lying,0.9453551912568307,366,3
+sk_filtered,random_00,4,minimal,cycling,0.13099041533546327,313,3
+sk_filtered,random_00,4,minimal,running,0.9728260869565217,184,3
+sk_filtered,random_00,0,ridge,computer work,0.19833333333333333,600,4
+sk_filtered,random_00,0,ridge,rope jumping,0.6741573033707865,89,4
+sk_filtered,random_00,0,ridge,walking,0.6167400881057269,454,4
+sk_filtered,random_00,0,ridge,Nordic walking,0.2877094972067039,358,4
+sk_filtered,random_00,1,ridge,descending stairs,0.861878453038674,181,4
+sk_filtered,random_00,1,ridge,ironing,0.0,454,4
+sk_filtered,random_00,1,ridge,standing,0.889196675900277,361,4
+sk_filtered,random_00,1,ridge,folding laundry,0.16842105263157894,190,4
+sk_filtered,random_00,2,ridge,house cleaning,0.888268156424581,358,4
+sk_filtered,random_00,2,ridge,ascending stairs,0.9211822660098522,203,4
+sk_filtered,random_00,2,ridge,car driving,0.01904761904761905,105,4
+sk_filtered,random_00,2,ridge,sitting,0.0,350,4
+sk_filtered,random_00,3,ridge,vacuum cleaning,0.9939577039274925,331,3
+sk_filtered,random_00,3,ridge,watching TV,0.2654320987654321,162,3
+sk_filtered,random_00,3,ridge,playing soccer,0.6896551724137931,87,3
+sk_filtered,random_00,4,ridge,lying,0.0,366,3
+sk_filtered,random_00,4,ridge,cycling,0.006389776357827476,313,3
+sk_filtered,random_00,4,ridge,running,1.0,184,3
+sk_filtered,random_01,0,cca,computer work,0.10333333333333333,600,4
+sk_filtered,random_01,0,cca,car driving,0.5047619047619047,105,4
+sk_filtered,random_01,0,cca,standing,0.23822714681440443,361,4
+sk_filtered,random_01,0,cca,walking,0.9779735682819384,454,4
+sk_filtered,random_01,1,cca,sitting,0.76,350,4
+sk_filtered,random_01,1,cca,house cleaning,0.9664804469273743,358,4
+sk_filtered,random_01,1,cca,vacuum cleaning,0.006042296072507553,331,4
+sk_filtered,random_01,1,cca,rope jumping,0.9325842696629213,89,4
+sk_filtered,random_01,2,cca,running,0.0,184,4
+sk_filtered,random_01,2,cca,playing soccer,0.11494252873563218,87,4
+sk_filtered,random_01,2,cca,descending stairs,0.16022099447513813,181,4
+sk_filtered,random_01,2,cca,ascending stairs,0.8866995073891626,203,4
+sk_filtered,random_01,3,cca,folding laundry,0.9473684210526315,190,3
+sk_filtered,random_01,3,cca,watching TV,0.9691358024691358,162,3
+sk_filtered,random_01,3,cca,lying,0.05191256830601093,366,3
+sk_filtered,random_01,4,cca,Nordic walking,0.9776536312849162,358,3
+sk_filtered,random_01,4,cca,ironing,0.9713656387665198,454,3
+sk_filtered,random_01,4,cca,cycling,0.6070287539936102,313,3
+sk_filtered,random_01,0,minimal,computer work,0.08666666666666667,600,4
+sk_filtered,random_01,0,minimal,car driving,0.7333333333333333,105,4
+sk_filtered,random_01,0,minimal,standing,0.09418282548476455,361,4
+sk_filtered,random_01,0,minimal,walking,0.9823788546255506,454,4
+sk_filtered,random_01,1,minimal,sitting,0.5028571428571429,350,4
+sk_filtered,random_01,1,minimal,house cleaning,0.2122905027932961,358,4
+sk_filtered,random_01,1,minimal,vacuum cleaning,0.5287009063444109,331,4
+sk_filtered,random_01,1,minimal,rope jumping,0.29213483146067415,89,4
+sk_filtered,random_01,2,minimal,running,0.02717391304347826,184,4
+sk_filtered,random_01,2,minimal,playing soccer,0.12643678160919541,87,4
+sk_filtered,random_01,2,minimal,descending stairs,0.23204419889502761,181,4
+sk_filtered,random_01,2,minimal,ascending stairs,0.7684729064039408,203,4
+sk_filtered,random_01,3,minimal,folding laundry,0.8105263157894737,190,3
+sk_filtered,random_01,3,minimal,watching TV,0.9074074074074074,162,3
+sk_filtered,random_01,3,minimal,lying,0.6666666666666666,366,3
+sk_filtered,random_01,4,minimal,Nordic walking,0.7402234636871509,358,3
+sk_filtered,random_01,4,minimal,ironing,0.9074889867841409,454,3
+sk_filtered,random_01,4,minimal,cycling,0.8817891373801917,313,3
+sk_filtered,random_01,0,ridge,computer work,0.0033333333333333335,600,4
+sk_filtered,random_01,0,ridge,car driving,0.7142857142857143,105,4
+sk_filtered,random_01,0,ridge,standing,0.7174515235457064,361,4
+sk_filtered,random_01,0,ridge,walking,0.9823788546255506,454,4
+sk_filtered,random_01,1,ridge,sitting,0.28,350,4
+sk_filtered,random_01,1,ridge,house cleaning,0.8156424581005587,358,4
+sk_filtered,random_01,1,ridge,vacuum cleaning,0.006042296072507553,331,4
+sk_filtered,random_01,1,ridge,rope jumping,0.6179775280898876,89,4
+sk_filtered,random_01,2,ridge,running,0.07065217391304347,184,4
+sk_filtered,random_01,2,ridge,playing soccer,0.22988505747126436,87,4
+sk_filtered,random_01,2,ridge,descending stairs,0.027624309392265192,181,4
+sk_filtered,random_01,2,ridge,ascending stairs,0.8817733990147784,203,4
+sk_filtered,random_01,3,ridge,folding laundry,1.0,190,3
+sk_filtered,random_01,3,ridge,watching TV,0.9382716049382716,162,3
+sk_filtered,random_01,3,ridge,lying,0.0,366,3
+sk_filtered,random_01,4,ridge,Nordic walking,0.9804469273743017,358,3
+sk_filtered,random_01,4,ridge,ironing,1.0,454,3
+sk_filtered,random_01,4,ridge,cycling,0.006389776357827476,313,3
+sk_filtered,random_02,0,cca,descending stairs,0.5359116022099447,181,4
+sk_filtered,random_02,0,cca,playing soccer,0.5747126436781609,87,4
+sk_filtered,random_02,0,cca,house cleaning,0.2346368715083799,358,4
+sk_filtered,random_02,0,cca,ironing,0.6431718061674009,454,4
+sk_filtered,random_02,1,cca,running,0.9619565217391305,184,4
+sk_filtered,random_02,1,cca,standing,0.11911357340720222,361,4
+sk_filtered,random_02,1,cca,cycling,0.33226837060702874,313,4
+sk_filtered,random_02,1,cca,computer work,0.9533333333333334,600,4
+sk_filtered,random_02,2,cca,ascending stairs,0.15763546798029557,203,4
+sk_filtered,random_02,2,cca,Nordic walking,0.4106145251396648,358,4
+sk_filtered,random_02,2,cca,vacuum cleaning,0.8217522658610272,331,4
+sk_filtered,random_02,2,cca,sitting,0.6342857142857142,350,4
+sk_filtered,random_02,3,cca,rope jumping,0.8314606741573034,89,3
+sk_filtered,random_02,3,cca,walking,0.9779735682819384,454,3
+sk_filtered,random_02,3,cca,watching TV,0.9876543209876543,162,3
+sk_filtered,random_02,4,cca,lying,0.29508196721311475,366,3
+sk_filtered,random_02,4,cca,folding laundry,0.9894736842105263,190,3
+sk_filtered,random_02,4,cca,car driving,0.009523809523809525,105,3
+sk_filtered,random_02,0,minimal,descending stairs,0.56353591160221,181,4
+sk_filtered,random_02,0,minimal,playing soccer,0.1839080459770115,87,4
+sk_filtered,random_02,0,minimal,house cleaning,0.23184357541899442,358,4
+sk_filtered,random_02,0,minimal,ironing,0.47577092511013214,454,4
+sk_filtered,random_02,1,minimal,running,0.9510869565217391,184,4
+sk_filtered,random_02,1,minimal,standing,0.08310249307479224,361,4
+sk_filtered,random_02,1,minimal,cycling,0.025559105431309903,313,4
+sk_filtered,random_02,1,minimal,computer work,0.2916666666666667,600,4
+sk_filtered,random_02,2,minimal,ascending stairs,0.3497536945812808,203,4
+sk_filtered,random_02,2,minimal,Nordic walking,0.5698324022346368,358,4
+sk_filtered,random_02,2,minimal,vacuum cleaning,0.4561933534743202,331,4
+sk_filtered,random_02,2,minimal,sitting,0.5571428571428572,350,4
+sk_filtered,random_02,3,minimal,rope jumping,0.3258426966292135,89,3
+sk_filtered,random_02,3,minimal,walking,0.2775330396475771,454,3
+sk_filtered,random_02,3,minimal,watching TV,0.9814814814814815,162,3
+sk_filtered,random_02,4,minimal,lying,0.9617486338797814,366,3
+sk_filtered,random_02,4,minimal,folding laundry,0.8526315789473684,190,3
+sk_filtered,random_02,4,minimal,car driving,0.780952380952381,105,3
+sk_filtered,random_02,0,ridge,descending stairs,0.4861878453038674,181,4
+sk_filtered,random_02,0,ridge,playing soccer,0.3333333333333333,87,4
+sk_filtered,random_02,0,ridge,house cleaning,0.7374301675977654,358,4
+sk_filtered,random_02,0,ridge,ironing,0.05286343612334802,454,4
+sk_filtered,random_02,1,ridge,running,0.9402173913043478,184,4
+sk_filtered,random_02,1,ridge,standing,1.0,361,4
+sk_filtered,random_02,1,ridge,cycling,0.0,313,4
+sk_filtered,random_02,1,ridge,computer work,0.008333333333333333,600,4
+sk_filtered,random_02,2,ridge,ascending stairs,0.9310344827586207,203,4
+sk_filtered,random_02,2,ridge,Nordic walking,0.0,358,4
+sk_filtered,random_02,2,ridge,vacuum cleaning,0.7643504531722054,331,4
+sk_filtered,random_02,2,ridge,sitting,0.5228571428571429,350,4
+sk_filtered,random_02,3,ridge,rope jumping,0.9887640449438202,89,3
+sk_filtered,random_02,3,ridge,walking,0.513215859030837,454,3
+sk_filtered,random_02,3,ridge,watching TV,0.345679012345679,162,3
+sk_filtered,random_02,4,ridge,lying,0.0,366,3
+sk_filtered,random_02,4,ridge,folding laundry,1.0,190,3
+sk_filtered,random_02,4,ridge,car driving,0.02857142857142857,105,3
+sk_filtered,random_03,0,cca,rope jumping,0.02247191011235955,89,4
+sk_filtered,random_03,0,cca,ironing,0.3458149779735683,454,4
+sk_filtered,random_03,0,cca,folding laundry,0.49473684210526314,190,4
+sk_filtered,random_03,0,cca,Nordic walking,0.7681564245810056,358,4
+sk_filtered,random_03,1,cca,standing,0.09418282548476455,361,4
+sk_filtered,random_03,1,cca,ascending stairs,0.7093596059113301,203,4
+sk_filtered,random_03,1,cca,watching TV,0.9938271604938271,162,4
+sk_filtered,random_03,1,cca,vacuum cleaning,0.7250755287009063,331,4
+sk_filtered,random_03,2,cca,running,0.010869565217391304,184,4
+sk_filtered,random_03,2,cca,playing soccer,0.6206896551724138,87,4
+sk_filtered,random_03,2,cca,lying,0.9699453551912568,366,4
+sk_filtered,random_03,2,cca,descending stairs,0.49171270718232046,181,4
+sk_filtered,random_03,3,cca,sitting,0.8771428571428571,350,3
+sk_filtered,random_03,3,cca,walking,0.986784140969163,454,3
+sk_filtered,random_03,3,cca,cycling,0.3546325878594249,313,3
+sk_filtered,random_03,4,cca,car driving,0.44761904761904764,105,3
+sk_filtered,random_03,4,cca,computer work,0.08166666666666667,600,3
+sk_filtered,random_03,4,cca,house cleaning,0.9748603351955307,358,3
+sk_filtered,random_03,0,minimal,rope jumping,0.42696629213483145,89,4
+sk_filtered,random_03,0,minimal,ironing,0.0947136563876652,454,4
+sk_filtered,random_03,0,minimal,folding laundry,0.8736842105263158,190,4
+sk_filtered,random_03,0,minimal,Nordic walking,0.9664804469273743,358,4
+sk_filtered,random_03,1,minimal,standing,0.08033240997229917,361,4
+sk_filtered,random_03,1,minimal,ascending stairs,0.20689655172413793,203,4
+sk_filtered,random_03,1,minimal,watching TV,0.9876543209876543,162,4
+sk_filtered,random_03,1,minimal,vacuum cleaning,0.4501510574018127,331,4
+sk_filtered,random_03,2,minimal,running,0.11956521739130435,184,4
+sk_filtered,random_03,2,minimal,playing soccer,0.1724137931034483,87,4
+sk_filtered,random_03,2,minimal,lying,0.9262295081967213,366,4
+sk_filtered,random_03,2,minimal,descending stairs,0.9447513812154696,181,4
+sk_filtered,random_03,3,minimal,sitting,0.68,350,3
+sk_filtered,random_03,3,minimal,walking,0.9933920704845814,454,3
+sk_filtered,random_03,3,minimal,cycling,0.8115015974440895,313,3
+sk_filtered,random_03,4,minimal,car driving,0.7904761904761904,105,3
+sk_filtered,random_03,4,minimal,computer work,0.125,600,3
+sk_filtered,random_03,4,minimal,house cleaning,0.49162011173184356,358,3
+sk_filtered,random_03,0,ridge,rope jumping,0.5168539325842697,89,4
+sk_filtered,random_03,0,ridge,ironing,0.0,454,4
+sk_filtered,random_03,0,ridge,folding laundry,0.09473684210526316,190,4
+sk_filtered,random_03,0,ridge,Nordic walking,0.5363128491620112,358,4
+sk_filtered,random_03,1,ridge,standing,0.060941828254847646,361,4
+sk_filtered,random_03,1,ridge,ascending stairs,0.9950738916256158,203,4
+sk_filtered,random_03,1,ridge,watching TV,0.48148148148148145,162,4
+sk_filtered,random_03,1,ridge,vacuum cleaning,0.2537764350453172,331,4
+sk_filtered,random_03,2,ridge,running,0.010869565217391304,184,4
+sk_filtered,random_03,2,ridge,playing soccer,0.10344827586206896,87,4
+sk_filtered,random_03,2,ridge,lying,0.0,366,4
+sk_filtered,random_03,2,ridge,descending stairs,0.5303867403314917,181,4
+sk_filtered,random_03,3,ridge,sitting,0.66,350,3
+sk_filtered,random_03,3,ridge,walking,1.0,454,3
+sk_filtered,random_03,3,ridge,cycling,0.12460063897763578,313,3
+sk_filtered,random_03,4,ridge,car driving,0.6095238095238096,105,3
+sk_filtered,random_03,4,ridge,computer work,0.0016666666666666668,600,3
+sk_filtered,random_03,4,ridge,house cleaning,0.994413407821229,358,3
+sk_filtered,random_04,0,cca,playing soccer,0.12643678160919541,87,4
+sk_filtered,random_04,0,cca,rope jumping,0.7078651685393258,89,4
+sk_filtered,random_04,0,cca,standing,0.18005540166204986,361,4
+sk_filtered,random_04,0,cca,cycling,0.13099041533546327,313,4
+sk_filtered,random_04,1,cca,descending stairs,0.055248618784530384,181,4
+sk_filtered,random_04,1,cca,running,0.28804347826086957,184,4
+sk_filtered,random_04,1,cca,ascending stairs,0.7093596059113301,203,4
+sk_filtered,random_04,1,cca,house cleaning,0.8463687150837989,358,4
+sk_filtered,random_04,2,cca,vacuum cleaning,0.8700906344410876,331,4
+sk_filtered,random_04,2,cca,Nordic walking,0.12011173184357542,358,4
+sk_filtered,random_04,2,cca,sitting,0.7685714285714286,350,4
+sk_filtered,random_04,2,cca,walking,0.9889867841409692,454,4
+sk_filtered,random_04,3,cca,car driving,0.009523809523809525,105,3
+sk_filtered,random_04,3,cca,watching TV,0.9753086419753086,162,3
+sk_filtered,random_04,3,cca,computer work,0.055,600,3
+sk_filtered,random_04,4,cca,lying,0.953551912568306,366,3
+sk_filtered,random_04,4,cca,ironing,0.07488986784140969,454,3
+sk_filtered,random_04,4,cca,folding laundry,0.9052631578947369,190,3
+sk_filtered,random_04,0,minimal,playing soccer,0.5287356321839081,87,4
+sk_filtered,random_04,0,minimal,rope jumping,0.29213483146067415,89,4
+sk_filtered,random_04,0,minimal,standing,0.23545706371191136,361,4
+sk_filtered,random_04,0,minimal,cycling,0.01597444089456869,313,4
+sk_filtered,random_04,1,minimal,descending stairs,0.16022099447513813,181,4
+sk_filtered,random_04,1,minimal,running,0.8586956521739131,184,4
+sk_filtered,random_04,1,minimal,ascending stairs,0.15270935960591134,203,4
+sk_filtered,random_04,1,minimal,house cleaning,0.48044692737430167,358,4
+sk_filtered,random_04,2,minimal,vacuum cleaning,0.5861027190332326,331,4
+sk_filtered,random_04,2,minimal,Nordic walking,0.5642458100558659,358,4
+sk_filtered,random_04,2,minimal,sitting,0.6057142857142858,350,4
+sk_filtered,random_04,2,minimal,walking,0.2422907488986784,454,4
+sk_filtered,random_04,3,minimal,car driving,0.6571428571428571,105,3
+sk_filtered,random_04,3,minimal,watching TV,0.006172839506172839,162,3
+sk_filtered,random_04,3,minimal,computer work,0.015,600,3
+sk_filtered,random_04,4,minimal,lying,0.860655737704918,366,3
+sk_filtered,random_04,4,minimal,ironing,0.11894273127753303,454,3
+sk_filtered,random_04,4,minimal,folding laundry,0.6473684210526316,190,3
+sk_filtered,random_04,0,ridge,playing soccer,0.3448275862068966,87,4
+sk_filtered,random_04,0,ridge,rope jumping,0.8876404494382022,89,4
+sk_filtered,random_04,0,ridge,standing,0.8393351800554016,361,4
+sk_filtered,random_04,0,ridge,cycling,0.003194888178913738,313,4
+sk_filtered,random_04,1,ridge,descending stairs,0.06629834254143646,181,4
+sk_filtered,random_04,1,ridge,running,0.266304347826087,184,4
+sk_filtered,random_04,1,ridge,ascending stairs,0.8078817733990148,203,4
+sk_filtered,random_04,1,ridge,house cleaning,0.8966480446927374,358,4
+sk_filtered,random_04,2,ridge,vacuum cleaning,0.9879154078549849,331,4
+sk_filtered,random_04,2,ridge,Nordic walking,0.6256983240223464,358,4
+sk_filtered,random_04,2,ridge,sitting,0.47714285714285715,350,4
+sk_filtered,random_04,2,ridge,walking,0.775330396475771,454,4
+sk_filtered,random_04,3,ridge,car driving,0.8952380952380953,105,3
+sk_filtered,random_04,3,ridge,watching TV,0.0,162,3
+sk_filtered,random_04,3,ridge,computer work,0.02666666666666667,600,3
+sk_filtered,random_04,4,ridge,lying,0.0,366,3
+sk_filtered,random_04,4,ridge,ironing,0.5484581497797357,454,3
+sk_filtered,random_04,4,ridge,folding laundry,0.41578947368421054,190,3
+sk_filtered,random_05,0,cca,computer work,0.935,600,4
+sk_filtered,random_05,0,cca,playing soccer,0.6436781609195402,87,4
+sk_filtered,random_05,0,cca,folding laundry,0.9842105263157894,190,4
+sk_filtered,random_05,0,cca,rope jumping,0.39325842696629215,89,4
+sk_filtered,random_05,1,cca,lying,0.06557377049180328,366,4
+sk_filtered,random_05,1,cca,vacuum cleaning,0.8157099697885196,331,4
+sk_filtered,random_05,1,cca,sitting,0.7942857142857143,350,4
+sk_filtered,random_05,1,cca,descending stairs,0.7790055248618785,181,4
+sk_filtered,random_05,2,cca,walking,0.4669603524229075,454,4
+sk_filtered,random_05,2,cca,running,0.7445652173913043,184,4
+sk_filtered,random_05,2,cca,car driving,0.6952380952380952,105,4
+sk_filtered,random_05,2,cca,Nordic walking,0.01675977653631285,358,4
+sk_filtered,random_05,3,cca,cycling,0.3769968051118211,313,3
+sk_filtered,random_05,3,cca,house cleaning,0.9497206703910615,358,3
+sk_filtered,random_05,3,cca,ascending stairs,0.896551724137931,203,3
+sk_filtered,random_05,4,cca,ironing,0.9295154185022027,454,3
+sk_filtered,random_05,4,cca,standing,0.060941828254847646,361,3
+sk_filtered,random_05,4,cca,watching TV,0.9814814814814815,162,3
+sk_filtered,random_05,0,minimal,computer work,0.475,600,4
+sk_filtered,random_05,0,minimal,playing soccer,0.7011494252873564,87,4
+sk_filtered,random_05,0,minimal,folding laundry,0.9052631578947369,190,4
+sk_filtered,random_05,0,minimal,rope jumping,0.39325842696629215,89,4
+sk_filtered,random_05,1,minimal,lying,0.8661202185792349,366,4
+sk_filtered,random_05,1,minimal,vacuum cleaning,0.43202416918429004,331,4
+sk_filtered,random_05,1,minimal,sitting,0.48,350,4
+sk_filtered,random_05,1,minimal,descending stairs,0.6795580110497238,181,4
+sk_filtered,random_05,2,minimal,walking,0.15198237885462554,454,4
+sk_filtered,random_05,2,minimal,running,0.7391304347826086,184,4
+sk_filtered,random_05,2,minimal,car driving,0.8476190476190476,105,4
+sk_filtered,random_05,2,minimal,Nordic walking,0.5,358,4
+sk_filtered,random_05,3,minimal,cycling,0.9361022364217252,313,3
+sk_filtered,random_05,3,minimal,house cleaning,0.31843575418994413,358,3
+sk_filtered,random_05,3,minimal,ascending stairs,0.7881773399014779,203,3
+sk_filtered,random_05,4,minimal,ironing,0.6938325991189427,454,3
+sk_filtered,random_05,4,minimal,standing,0.13573407202216067,361,3
+sk_filtered,random_05,4,minimal,watching TV,0.9753086419753086,162,3
+sk_filtered,random_05,0,ridge,computer work,0.17,600,4
+sk_filtered,random_05,0,ridge,playing soccer,0.4827586206896552,87,4
+sk_filtered,random_05,0,ridge,folding laundry,0.9526315789473684,190,4
+sk_filtered,random_05,0,ridge,rope jumping,0.449438202247191,89,4
+sk_filtered,random_05,1,ridge,lying,0.0,366,4
+sk_filtered,random_05,1,ridge,vacuum cleaning,0.9154078549848943,331,4
+sk_filtered,random_05,1,ridge,sitting,0.38857142857142857,350,4
+sk_filtered,random_05,1,ridge,descending stairs,0.712707182320442,181,4
+sk_filtered,random_05,2,ridge,walking,0.7268722466960352,454,4
+sk_filtered,random_05,2,ridge,running,0.021739130434782608,184,4
+sk_filtered,random_05,2,ridge,car driving,0.8571428571428571,105,4
+sk_filtered,random_05,2,ridge,Nordic walking,0.36033519553072624,358,4
+sk_filtered,random_05,3,ridge,cycling,0.022364217252396165,313,3
+sk_filtered,random_05,3,ridge,house cleaning,0.8491620111731844,358,3
+sk_filtered,random_05,3,ridge,ascending stairs,0.9802955665024631,203,3
+sk_filtered,random_05,4,ridge,ironing,0.5418502202643172,454,3
+sk_filtered,random_05,4,ridge,standing,0.8808864265927978,361,3
+sk_filtered,random_05,4,ridge,watching TV,0.9814814814814815,162,3
+sk_filtered,random_06,0,cca,watching TV,0.9876543209876543,162,4
+sk_filtered,random_06,0,cca,running,0.021739130434782608,184,4
+sk_filtered,random_06,0,cca,folding laundry,0.9631578947368421,190,4
+sk_filtered,random_06,0,cca,playing soccer,0.8505747126436781,87,4
+sk_filtered,random_06,1,cca,ascending stairs,0.8571428571428571,203,4
+sk_filtered,random_06,1,cca,rope jumping,0.5842696629213483,89,4
+sk_filtered,random_06,1,cca,standing,0.47368421052631576,361,4
+sk_filtered,random_06,1,cca,sitting,0.7085714285714285,350,4
+sk_filtered,random_06,2,cca,Nordic walking,0.9832402234636871,358,4
+sk_filtered,random_06,2,cca,cycling,0.23961661341853036,313,4
+sk_filtered,random_06,2,cca,lying,0.9590163934426229,366,4
+sk_filtered,random_06,2,cca,ironing,0.9757709251101322,454,4
+sk_filtered,random_06,3,cca,vacuum cleaning,0.0,331,3
+sk_filtered,random_06,3,cca,descending stairs,0.6906077348066298,181,3
+sk_filtered,random_06,3,cca,house cleaning,0.9720670391061452,358,3
+sk_filtered,random_06,4,cca,walking,0.9911894273127754,454,3
+sk_filtered,random_06,4,cca,car driving,0.6857142857142857,105,3
+sk_filtered,random_06,4,cca,computer work,0.10333333333333333,600,3
+sk_filtered,random_06,0,minimal,watching TV,0.9814814814814815,162,4
+sk_filtered,random_06,0,minimal,running,0.2826086956521739,184,4
+sk_filtered,random_06,0,minimal,folding laundry,0.8947368421052632,190,4
+sk_filtered,random_06,0,minimal,playing soccer,0.5057471264367817,87,4
+sk_filtered,random_06,1,minimal,ascending stairs,0.5172413793103449,203,4
+sk_filtered,random_06,1,minimal,rope jumping,0.1348314606741573,89,4
+sk_filtered,random_06,1,minimal,standing,0.09418282548476455,361,4
+sk_filtered,random_06,1,minimal,sitting,0.5971428571428572,350,4
+sk_filtered,random_06,2,minimal,Nordic walking,0.6955307262569832,358,4
+sk_filtered,random_06,2,minimal,cycling,0.7284345047923323,313,4
+sk_filtered,random_06,2,minimal,lying,0.819672131147541,366,4
+sk_filtered,random_06,2,minimal,ironing,0.7973568281938326,454,4
+sk_filtered,random_06,3,minimal,vacuum cleaning,0.48942598187311176,331,3
+sk_filtered,random_06,3,minimal,descending stairs,0.8287292817679558,181,3
+sk_filtered,random_06,3,minimal,house cleaning,0.5921787709497207,358,3
+sk_filtered,random_06,4,minimal,walking,0.7334801762114538,454,3
+sk_filtered,random_06,4,minimal,car driving,0.7714285714285715,105,3
+sk_filtered,random_06,4,minimal,computer work,0.075,600,3
+sk_filtered,random_06,0,ridge,watching TV,0.11728395061728394,162,4
+sk_filtered,random_06,0,ridge,running,0.005434782608695652,184,4
+sk_filtered,random_06,0,ridge,folding laundry,1.0,190,4
+sk_filtered,random_06,0,ridge,playing soccer,0.9540229885057471,87,4
+sk_filtered,random_06,1,ridge,ascending stairs,0.8768472906403941,203,4
+sk_filtered,random_06,1,ridge,rope jumping,0.5842696629213483,89,4
+sk_filtered,random_06,1,ridge,standing,0.26038781163434904,361,4
+sk_filtered,random_06,1,ridge,sitting,0.4142857142857143,350,4
+sk_filtered,random_06,2,ridge,Nordic walking,0.9776536312849162,358,4
+sk_filtered,random_06,2,ridge,cycling,0.03514376996805112,313,4
+sk_filtered,random_06,2,ridge,lying,0.0,366,4
+sk_filtered,random_06,2,ridge,ironing,0.9977973568281938,454,4
+sk_filtered,random_06,3,ridge,vacuum cleaning,0.006042296072507553,331,3
+sk_filtered,random_06,3,ridge,descending stairs,0.7624309392265194,181,3
+sk_filtered,random_06,3,ridge,house cleaning,0.9050279329608939,358,3
+sk_filtered,random_06,4,ridge,walking,0.9977973568281938,454,3
+sk_filtered,random_06,4,ridge,car driving,0.8380952380952381,105,3
+sk_filtered,random_06,4,ridge,computer work,0.0,600,3
+sk_filtered,random_07,0,cca,computer work,0.06666666666666667,600,4
+sk_filtered,random_07,0,cca,rope jumping,0.7865168539325843,89,4
+sk_filtered,random_07,0,cca,car driving,0.3619047619047619,105,4
+sk_filtered,random_07,0,cca,lying,0.6174863387978142,366,4
+sk_filtered,random_07,1,cca,ascending stairs,0.11330049261083744,203,4
+sk_filtered,random_07,1,cca,sitting,0.9514285714285714,350,4
+sk_filtered,random_07,1,cca,Nordic walking,0.16201117318435754,358,4
+sk_filtered,random_07,1,cca,running,0.9565217391304348,184,4
+sk_filtered,random_07,2,cca,cycling,0.3865814696485623,313,4
+sk_filtered,random_07,2,cca,standing,0.08587257617728532,361,4
+sk_filtered,random_07,2,cca,vacuum cleaning,0.09365558912386707,331,4
+sk_filtered,random_07,2,cca,ironing,0.8986784140969163,454,4
+sk_filtered,random_07,3,cca,walking,0.9801762114537445,454,3
+sk_filtered,random_07,3,cca,playing soccer,0.39080459770114945,87,3
+sk_filtered,random_07,3,cca,house cleaning,0.9134078212290503,358,3
+sk_filtered,random_07,4,cca,watching TV,0.9753086419753086,162,3
+sk_filtered,random_07,4,cca,descending stairs,0.9171270718232044,181,3
+sk_filtered,random_07,4,cca,folding laundry,0.9736842105263158,190,3
+sk_filtered,random_07,0,minimal,computer work,0.05,600,4
+sk_filtered,random_07,0,minimal,rope jumping,0.4044943820224719,89,4
+sk_filtered,random_07,0,minimal,car driving,0.6285714285714286,105,4
+sk_filtered,random_07,0,minimal,lying,0.8770491803278688,366,4
+sk_filtered,random_07,1,minimal,ascending stairs,0.4827586206896552,203,4
+sk_filtered,random_07,1,minimal,sitting,0.6171428571428571,350,4
+sk_filtered,random_07,1,minimal,Nordic walking,0.7458100558659218,358,4
+sk_filtered,random_07,1,minimal,running,0.6684782608695652,184,4
+sk_filtered,random_07,2,minimal,cycling,0.41533546325878595,313,4
+sk_filtered,random_07,2,minimal,standing,0.0997229916897507,361,4
+sk_filtered,random_07,2,minimal,vacuum cleaning,0.16012084592145015,331,4
+sk_filtered,random_07,2,minimal,ironing,0.711453744493392,454,4
+sk_filtered,random_07,3,minimal,walking,0.9889867841409692,454,3
+sk_filtered,random_07,3,minimal,playing soccer,0.5402298850574713,87,3
+sk_filtered,random_07,3,minimal,house cleaning,0.31564245810055863,358,3
+sk_filtered,random_07,4,minimal,watching TV,0.9814814814814815,162,3
+sk_filtered,random_07,4,minimal,descending stairs,0.8011049723756906,181,3
+sk_filtered,random_07,4,minimal,folding laundry,0.9,190,3
+sk_filtered,random_07,0,ridge,computer work,0.0,600,4
+sk_filtered,random_07,0,ridge,rope jumping,1.0,89,4
+sk_filtered,random_07,0,ridge,car driving,0.06666666666666667,105,4
+sk_filtered,random_07,0,ridge,lying,0.0,366,4
+sk_filtered,random_07,1,ridge,ascending stairs,0.9507389162561576,203,4
+sk_filtered,random_07,1,ridge,sitting,0.4742857142857143,350,4
+sk_filtered,random_07,1,ridge,Nordic walking,0.05307262569832402,358,4
+sk_filtered,random_07,1,ridge,running,0.0,184,4
+sk_filtered,random_07,2,ridge,cycling,0.01597444089456869,313,4
+sk_filtered,random_07,2,ridge,standing,0.9307479224376731,361,4
+sk_filtered,random_07,2,ridge,vacuum cleaning,0.30513595166163143,331,4
+sk_filtered,random_07,2,ridge,ironing,0.7158590308370044,454,4
+sk_filtered,random_07,3,ridge,walking,0.9757709251101322,454,3
+sk_filtered,random_07,3,ridge,playing soccer,0.3333333333333333,87,3
+sk_filtered,random_07,3,ridge,house cleaning,0.8966480446927374,358,3
+sk_filtered,random_07,4,ridge,watching TV,0.9814814814814815,162,3
+sk_filtered,random_07,4,ridge,descending stairs,0.8839779005524862,181,3
+sk_filtered,random_07,4,ridge,folding laundry,0.8842105263157894,190,3
+sk_filtered,random_08,0,cca,sitting,0.13428571428571429,350,4
+sk_filtered,random_08,0,cca,car driving,0.047619047619047616,105,4
+sk_filtered,random_08,0,cca,folding laundry,0.9894736842105263,190,4
+sk_filtered,random_08,0,cca,vacuum cleaning,0.2054380664652568,331,4
+sk_filtered,random_08,1,cca,playing soccer,0.0,87,4
+sk_filtered,random_08,1,cca,running,0.08152173913043478,184,4
+sk_filtered,random_08,1,cca,walking,0.9449339207048458,454,4
+sk_filtered,random_08,1,cca,computer work,0.98,600,4
+sk_filtered,random_08,2,cca,Nordic walking,0.6815642458100558,358,4
+sk_filtered,random_08,2,cca,ascending stairs,0.5320197044334976,203,4
+sk_filtered,random_08,2,cca,watching TV,1.0,162,4
+sk_filtered,random_08,2,cca,descending stairs,0.32044198895027626,181,4
+sk_filtered,random_08,3,cca,house cleaning,0.9050279329608939,358,3
+sk_filtered,random_08,3,cca,rope jumping,0.9325842696629213,89,3
+sk_filtered,random_08,3,cca,lying,0.9644808743169399,366,3
+sk_filtered,random_08,4,cca,ironing,0.9008810572687225,454,3
+sk_filtered,random_08,4,cca,standing,0.06925207756232687,361,3
+sk_filtered,random_08,4,cca,cycling,0.29073482428115016,313,3
+sk_filtered,random_08,0,minimal,sitting,0.13142857142857142,350,4
+sk_filtered,random_08,0,minimal,car driving,0.3619047619047619,105,4
+sk_filtered,random_08,0,minimal,folding laundry,0.8263157894736842,190,4
+sk_filtered,random_08,0,minimal,vacuum cleaning,0.3021148036253776,331,4
+sk_filtered,random_08,1,minimal,playing soccer,0.2413793103448276,87,4
+sk_filtered,random_08,1,minimal,running,0.34782608695652173,184,4
+sk_filtered,random_08,1,minimal,walking,0.8524229074889867,454,4
+sk_filtered,random_08,1,minimal,computer work,0.44,600,4
+sk_filtered,random_08,2,minimal,Nordic walking,0.46368715083798884,358,4
+sk_filtered,random_08,2,minimal,ascending stairs,0.7241379310344828,203,4
+sk_filtered,random_08,2,minimal,watching TV,0.9567901234567902,162,4
+sk_filtered,random_08,2,minimal,descending stairs,0.18232044198895028,181,4
+sk_filtered,random_08,3,minimal,house cleaning,0.19273743016759776,358,3
+sk_filtered,random_08,3,minimal,rope jumping,0.449438202247191,89,3
+sk_filtered,random_08,3,minimal,lying,0.855191256830601,366,3
+sk_filtered,random_08,4,minimal,ironing,0.73568281938326,454,3
+sk_filtered,random_08,4,minimal,standing,0.11080332409972299,361,3
+sk_filtered,random_08,4,minimal,cycling,0.07987220447284345,313,3
+sk_filtered,random_08,0,ridge,sitting,0.0,350,4
+sk_filtered,random_08,0,ridge,car driving,0.01904761904761905,105,4
+sk_filtered,random_08,0,ridge,folding laundry,0.7052631578947368,190,4
+sk_filtered,random_08,0,ridge,vacuum cleaning,0.622356495468278,331,4
+sk_filtered,random_08,1,ridge,playing soccer,0.04597701149425287,87,4
+sk_filtered,random_08,1,ridge,running,0.0,184,4
+sk_filtered,random_08,1,ridge,walking,0.9933920704845814,454,4
+sk_filtered,random_08,1,ridge,computer work,0.44166666666666665,600,4
+sk_filtered,random_08,2,ridge,Nordic walking,0.12569832402234637,358,4
+sk_filtered,random_08,2,ridge,ascending stairs,0.9408866995073891,203,4
+sk_filtered,random_08,2,ridge,watching TV,0.9876543209876543,162,4
+sk_filtered,random_08,2,ridge,descending stairs,0.07734806629834254,181,4
+sk_filtered,random_08,3,ridge,house cleaning,0.88268156424581,358,3
+sk_filtered,random_08,3,ridge,rope jumping,0.7191011235955056,89,3
+sk_filtered,random_08,3,ridge,lying,0.0,366,3
+sk_filtered,random_08,4,ridge,ironing,0.6277533039647577,454,3
+sk_filtered,random_08,4,ridge,standing,0.9279778393351801,361,3
+sk_filtered,random_08,4,ridge,cycling,0.012779552715654952,313,3
+sk_filtered,random_09,0,cca,computer work,0.74,600,4
+sk_filtered,random_09,0,cca,Nordic walking,0.9385474860335196,358,4
+sk_filtered,random_09,0,cca,sitting,0.29428571428571426,350,4
+sk_filtered,random_09,0,cca,folding laundry,0.9578947368421052,190,4
+sk_filtered,random_09,1,cca,vacuum cleaning,0.6797583081570997,331,4
+sk_filtered,random_09,1,cca,ascending stairs,0.8768472906403941,203,4
+sk_filtered,random_09,1,cca,running,0.9021739130434783,184,4
+sk_filtered,random_09,1,cca,standing,0.7479224376731302,361,4
+sk_filtered,random_09,2,cca,cycling,0.7635782747603834,313,4
+sk_filtered,random_09,2,cca,descending stairs,0.7458563535911602,181,4
+sk_filtered,random_09,2,cca,watching TV,0.9876543209876543,162,4
+sk_filtered,random_09,2,cca,ironing,0.9405286343612335,454,4
+sk_filtered,random_09,3,cca,car driving,0.0380952380952381,105,3
+sk_filtered,random_09,3,cca,playing soccer,0.9540229885057471,87,3
+sk_filtered,random_09,3,cca,lying,0.19672131147540983,366,3
+sk_filtered,random_09,4,cca,house cleaning,0.4692737430167598,358,3
+sk_filtered,random_09,4,cca,rope jumping,0.47191011235955055,89,3
+sk_filtered,random_09,4,cca,walking,0.4911894273127753,454,3
+sk_filtered,random_09,0,minimal,computer work,0.7866666666666666,600,4
+sk_filtered,random_09,0,minimal,Nordic walking,0.9636871508379888,358,4
+sk_filtered,random_09,0,minimal,sitting,0.10571428571428572,350,4
+sk_filtered,random_09,0,minimal,folding laundry,0.7736842105263158,190,4
+sk_filtered,random_09,1,minimal,vacuum cleaning,0.4078549848942598,331,4
+sk_filtered,random_09,1,minimal,ascending stairs,0.270935960591133,203,4
+sk_filtered,random_09,1,minimal,running,0.02717391304347826,184,4
+sk_filtered,random_09,1,minimal,standing,0.0997229916897507,361,4
+sk_filtered,random_09,2,minimal,cycling,0.7412140575079872,313,4
+sk_filtered,random_09,2,minimal,descending stairs,0.5248618784530387,181,4
+sk_filtered,random_09,2,minimal,watching TV,0.9691358024691358,162,4
+sk_filtered,random_09,2,minimal,ironing,0.7687224669603524,454,4
+sk_filtered,random_09,3,minimal,car driving,0.8761904761904762,105,3
+sk_filtered,random_09,3,minimal,playing soccer,0.28735632183908044,87,3
+sk_filtered,random_09,3,minimal,lying,0.9371584699453552,366,3
+sk_filtered,random_09,4,minimal,house cleaning,0.31564245810055863,358,3
+sk_filtered,random_09,4,minimal,rope jumping,0.38202247191011235,89,3
+sk_filtered,random_09,4,minimal,walking,0.2422907488986784,454,3
+sk_filtered,random_09,0,ridge,computer work,0.0016666666666666668,600,4
+sk_filtered,random_09,0,ridge,Nordic walking,0.9804469273743017,358,4
+sk_filtered,random_09,0,ridge,sitting,0.17142857142857143,350,4
+sk_filtered,random_09,0,ridge,folding laundry,0.9894736842105263,190,4
+sk_filtered,random_09,1,ridge,vacuum cleaning,0.7794561933534743,331,4
+sk_filtered,random_09,1,ridge,ascending stairs,0.9852216748768473,203,4
+sk_filtered,random_09,1,ridge,running,0.010869565217391304,184,4
+sk_filtered,random_09,1,ridge,standing,0.19667590027700832,361,4
+sk_filtered,random_09,2,ridge,cycling,0.03194888178913738,313,4
+sk_filtered,random_09,2,ridge,descending stairs,0.9779005524861878,181,4
+sk_filtered,random_09,2,ridge,watching TV,0.9814814814814815,162,4
+sk_filtered,random_09,2,ridge,ironing,0.9162995594713657,454,4
+sk_filtered,random_09,3,ridge,car driving,0.8476190476190476,105,3
+sk_filtered,random_09,3,ridge,playing soccer,0.9885057471264368,87,3
+sk_filtered,random_09,3,ridge,lying,0.0,366,3
+sk_filtered,random_09,4,ridge,house cleaning,0.8603351955307262,358,3
+sk_filtered,random_09,4,ridge,rope jumping,0.0898876404494382,89,3
+sk_filtered,random_09,4,ridge,walking,0.8414096916299559,454,3

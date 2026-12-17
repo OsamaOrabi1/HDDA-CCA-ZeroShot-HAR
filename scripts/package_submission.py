@@ -7,6 +7,7 @@ from pathlib import Path
 import hashlib
 import json
 import subprocess
+import tempfile
 import zipfile
 
 import fitz
@@ -23,7 +24,7 @@ def main():
     final=ROOT / verify["pdf"]
     if sha(final.read_bytes())!=verify["pdf_sha256"]:raise AssertionError("Verified PDF changed")
     files={}
-    for name in ["main.tex","main.bbl","references.bib","results_macros.tex","FIGURE_GALLERY.md","figures_manifest.json","tables_manifest.json","visual_analysis.json"]:
+    for name in ["main.tex","followup.tex","main.bbl","references.bib","results_macros.tex","FIGURE_GALLERY.md","figures_manifest.json","tables_manifest.json","visual_analysis.json"]:
         files[name]=(SUB / name).read_bytes()
     for folder in ["tables","figures"]:
         for p in sorted((SUB / folder).iterdir()):
@@ -31,12 +32,18 @@ def main():
     files["HDDA_Final_Report.pdf"]=final.read_bytes()
     for name in ["AUDIT.md","AUDIT.json","main_metrics.csv","summary.json","run.json"]:
         files["evidence/"+name]=(ROOT / "reports/final" / name).read_bytes()
-    for name in ["build_submission_figures.py","build_submission_tables.py","compile_submission.py","verify_submission.py"]:
+    results=ROOT / "results" / verify["exploratory_run"] / "results"
+    for name in ["pairs.csv","cycling.csv","participant_summary.csv","matched_pairs.csv","scores.csv","primary.json","run.json","ablation.csv","classes.csv","participant_counts.csv"]:
+        files["evidence/followup/"+name]=(results / name).read_bytes()
+    files["evidence/followup/verified_metrics.json"]=(ROOT / "reports/defense/verified_metrics.json").read_bytes()
+    files["evidence/followup/DEFENSE_EXPERIMENTS.md"]=(ROOT / "docs/DEFENSE_EXPERIMENTS.md").read_bytes()
+    for name in ["build_submission_figures.py","build_submission_tables.py","compile_submission.py","verify_submission.py",
+                 "prepare_defense.py","run_defense.py","check_defense_results.py","plot_defense_results.py"]:
         files["generators/"+name]=(ROOT / "scripts" / name).read_bytes()
-    readme="""# HDDA final-report LaTeX source
+    readme=f"""# HDDA final-report LaTeX source
 
-This package contains the 21-page report, 17 multi-panel figures, seven
-data-bound tables, bibliography, and compact audited evidence.
+This package contains the {verify['pages']}-page report, {verify['figure_assets']} figures,
+{verify['table_assets']} tables, the bibliography and supporting evidence.
 
 Compile from this folder with a standard LaTeX distribution:
 
@@ -49,22 +56,22 @@ The resulting file is main.pdf. HDDA_Final_Report.pdf is the inspected,
 precompiled version. No experiment data, Python or network access is needed for
 compilation when the standard LaTeX packages are already installed.
 
-main.tex is fully editable. Figures are supplied as vector-first PDFs and PNG
-previews; the figure gallery describes their scope. Numerical tables/macros were
-generated from the unchanged audited run, whose identifier and evidence are in
-evidence/. This package does not contain the full 150,000-record null archive.
+Edit main.tex and followup.tex. Each figure has a vector PDF and a PNG preview.
+The gallery and original manifests describe the first 17 figures and seven
+generated tables. The exploratory section adds three figures and four inline
+tables. The primary evidence is in evidence/ and the December comparisons are in
+evidence/followup/. The large archive of 150,000 null records is omitted.
 
 Copies of generator code are included in generators/ for inspection. They expect
 the full project directory layout and prepared/audited inputs; use the original
 scripts/ paths in the project to regenerate analyses. The full repository is:
 https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR (private; access required).
 
-All-class geometry, pooled LOPO reaggregation and coefficient views are explicitly
-descriptive. The report does not claim an H3 regularization advantage or report
-prospective follow-up experiments as completed findings.
+The original tests average folds equally. The exploratory comparisons give
+each activity equal weight. The follow-up adds no new confirmatory tests.
 """
     files["README.md"]=readme.encode()
-    manifest={"run_id":verify["run_id"],"files":{name:{"bytes":len(raw),"sha256":sha(raw)} for name,raw in sorted(files.items())}}
+    manifest={"run_id":verify["run_id"],"exploratory_run":verify["exploratory_run"],"files":{name:{"bytes":len(raw),"sha256":sha(raw)} for name,raw in sorted(files.items())}}
     files["SOURCE_MANIFEST.json"]=(json.dumps(manifest,indent=2)+"\n").encode()
     dest=SUB / "HDDA_LaTeX_Source.zip"
     with zipfile.ZipFile(dest,"w",compression=zipfile.ZIP_DEFLATED,compresslevel=8) as z:
@@ -73,7 +80,7 @@ prospective follow-up experiments as completed findings.
         if z.testzip():raise AssertionError("Source archive CRC failure")
         for name,meta in manifest["files"].items():
             if sha(z.read(name))!=meta["sha256"]:raise AssertionError("Source member hash mismatch")
-        target=ROOT / "tmp/latex_source_check"
+        target=Path(tempfile.mkdtemp(prefix="latex_source_check_",dir=ROOT / "tmp"))
         if not target.resolve().is_relative_to((ROOT / "tmp").resolve()):raise AssertionError("Unsafe source-check directory")
         target.mkdir(parents=True,exist_ok=True)
         z.extractall(target)

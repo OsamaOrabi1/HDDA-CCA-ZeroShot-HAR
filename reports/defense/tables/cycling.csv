@@ -1,0 +1,19 @@
+source,true,predicted,count
+cycle_hy,cycling,cycling,96
+cycle_hy,cycling,running,0
+cycle_hy,cycling,Nordic walking,217
+cycle_hy,running,cycling,6
+cycle_hy,running,running,176
+cycle_hy,running,Nordic walking,2
+cycle_hy,Nordic walking,cycling,8
+cycle_hy,Nordic walking,running,12
+cycle_hy,Nordic walking,Nordic walking,338
+cycle_kimodo,cycling,cycling,119
+cycle_kimodo,cycling,running,0
+cycle_kimodo,cycling,Nordic walking,194
+cycle_kimodo,running,cycling,13
+cycle_kimodo,running,running,169
+cycle_kimodo,running,Nordic walking,2
+cycle_kimodo,Nordic walking,cycling,7
+cycle_kimodo,Nordic walking,running,12
+cycle_kimodo,Nordic walking,Nordic walking,339

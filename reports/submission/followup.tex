@@ -1,0 +1,101 @@
+\clearpage
+\section{Exploratory follow-up on descriptions, tuning and candidate labels}\label{sec:follow}
+\subsection{How do rendered skeletons compare with real video?}
+A parallel study used rendered skeletons to describe activities visually and to simulate accelerometers \citep{harDraft}. We used only its cached visual descriptions. For comparison with the original PE video descriptions from real clips, we kept the same 5,146 windows, 378 features, activity groups and training-only selection rules as in our original study. The parallel study used 5,148 windows, a learned sensor encoder and different regroupings, so we exclude its recognition scores from this comparison.
+
+The skeleton bank contains 176 HY-Motion clips generated from prompts and 418 HumanML3D clips selected by filtering motion captions \citep{hyMotion,humanml}. Each clip contributes 16 rendered frames. A frozen PE-Core L/14 encoder represents each frame, and the normalized mean of unit frame vectors represents the clip. As with the 177 real clips, we average unit clip vectors within each activity and normalize the result. We tune each source separately using the same grid and inner folds. The original PE video checkpoint revision remains unknown.
+
+\paragraph{Two weighting rules.}
+The original study gave each fold weight $1/5$. Under that rule, tuned CCA scored $52.90\%$ with real video and $60.41\%$ with skeletons, against $28.33\%$ chance. A three-activity fold then gives each activity more weight than a four-activity fold. For the follow-up we give every activity equal weight, computing $A=\sum_f |\mathcal U_f|a_f/18$ within each grouping. Uniform guessing now gives $5/18=27.78\%$. We report the published grouping separately. Earlier findings motivated these exploratory analyses, which add no tests to the original correction families.
+
+\begin{table}[!htbp]\centering\small
+\caption{Mean recall (\%) across ten random regroupings with equal weight per activity. Each decision has three or four unseen candidates. The text rows use the original predictions rescored under this rule.}\label{tab:bridge}
+\begin{tabular}{lrrr}\toprule
+Description & Tuned CCA & Minimal CCA & Ridge\\\midrule
+PE text & 49.81 & 48.49 & 48.82\\
+MPNet text & 54.76 & 51.19 & 52.29\\
+Real video & 52.16 & 50.28 & 48.18\\
+Rendered skeletons & 59.71 & 52.31 & 50.29\\\bottomrule
+\end{tabular}
+\end{table}
+
+With equal activity weights, tuned CCA scored $59.71\%$ with skeletons and $52.16\%$ with real video, a gain of 7.55 percentage points (Table~\ref{tab:bridge}). Skeletons scored higher in eight of ten regroupings (Figure~\ref{fig:paired}). The paired differences ranged from $-4.24$ to $+15.31$ points, with a sample SD of 7.00 points. The published grouping alone gave a much larger gain of 22.86 points ($69.00\%$ versus $46.13\%$).
+
+\paragraph{Does the number of clips explain the gain?}
+We sampled skeleton clips without replacement to match each activity's real-video count (8--10). For five fixed draws (seeds 18120--18124), mean recall over the ten regroupings was 56.46, 60.65, 56.89, 58.66 and 63.15\%. Their average was $59.16\%$. Each exceeded the real-video mean of $52.16\%$. Clip count alone therefore appears insufficient to explain the difference. Motion selection, content and rendering still differ. The draws reuse the same recordings and overlapping clip sets.
+
+\figfull{paired_recall.pdf}{Paired tuned CCA recall by regrouping. Each line connects two evaluations on the same activity groups. The signed differences are in percentage points.}{fig:paired}
+
+\subsection{Which activities account for the difference?}
+With tuned CCA, skeletons improved mean recall for 13 of the 18 activities (Figure~\ref{fig:activities}). Recall rose by 41.67 percentage points for ascending stairs but fell by 27.06 points for standing and 23.60 points for sitting.
+
+\figfull{activity_changes.pdf}{Change in each activity's recall when skeletons replace real video. Bars average the paired changes across the same ten regroupings.}{fig:activities}
+
+\subsection{A controlled change to the cycling description}\label{sec:cycling}
+The MPNet errors in Figure~\ref{fig:confusion} motivated this test. We compared two skeleton descriptions of cycling in the published fold with running and Nordic walking. No recorded cycling motion passed the caption filter, so the baseline used ten generated HY-Motion clips. We replaced them with ten previously selected Kimodo clips \citep{kimodo,harDraft}. The other 17 description vectors, fitted parameters, inner validation score, test windows and cosine similarities for running and Nordic walking remained unchanged.
+
+\begin{table}[!htbp]\centering\small
+\caption{Predictions after changing only the cycling description in one published fold. Each row gives the true activity. The three columns in each condition count predictions for cycling (C), running (R) and Nordic walking (N).}\label{tab:swap}
+\begin{tabular}{lrrrrrr}\toprule
+ & \multicolumn{3}{c}{HY-Motion}&\multicolumn{3}{c}{Kimodo}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+True activity & C & R & N & C & R & N\\\midrule
+Cycling & 96 & 0 & 217 & 119 & 0 & 194\\
+Running & 6 & 176 & 2 & 13 & 169 & 2\\
+Nordic walking & 8 & 12 & 338 & 7 & 12 & 339\\\bottomrule
+\end{tabular}
+\end{table}
+
+Cycling recall rose from $30.67\%$ to $38.02\%$ (23 additional correct windows out of 313). The model also classified seven more running windows as cycling. Across the three activities, mean recall rose from $73.58\%$ to $74.85\%$ (Table~\ref{tab:swap}). This comparison concerns one candidate set and one pair of clip selections.
+
+\subsection{Which CCA settings matter?}\label{sec:controls}
+H3 compared models that could differ in several settings. To examine each choice separately, we started from minimal CCA and varied one setting at a time. An additional comparison changed both ridge penalties together. We fixed the settings across folds for the original three sources. Table~\ref{tab:controls} reports differences from each source's minimal CCA score in Table~\ref{tab:bridge}.
+
+\begin{table}[!htbp]\centering\small
+\caption{Changes in mean recall (percentage points) relative to full-rank CCA with both penalty multipliers at $10^{-10}$ and weighting off. Each row starts from that reference. Penalty values denote $\alpha_x$ or $\alpha_y$ in Equation~\eqref{eq:penalty}.}\label{tab:controls}
+\begin{tabular}{lrrr}\toprule
+Change & PE text & MPNet text & Real video\\\midrule
+Sensor penalty $0.01$ & $-0.61$ & $-0.67$ & $+1.30$\\
+Description penalty $0.01$ & $+0.04$ & $-0.01$ & $0.00$\\
+Both penalties $0.01$ & $-0.29$ & $-0.65$ & $+1.33$\\
+128 sensor components & $-3.40$ & $-0.83$ & $-2.93$\\
+5 description components & $+9.28$ & $+2.58$ & $-3.15$\\
+Correlation weighting & $-0.02$ & $+0.70$ & $+1.12$\\\bottomrule
+\end{tabular}
+\end{table}
+
+Keeping five description components helped both text sources and hurt real video. The penalty changes were smaller and varied in direction. These comparisons describe effects at fixed settings. They cannot attribute the original tuned model's gain to a particular choice or establish a general benefit of regularization.
+
+\clearpage
+\subsection{Can the model recognize unseen activities when familiar labels compete?}
+For each held-out participant, we fitted all three methods on the remaining people and the seen activities of each published fold. We excluded the test person from tuning. We first scored unseen windows with just the fold's three or four possible labels. We then used the same fits with all 18 labels available, without calibrating the scores. Two of 45 participant-fold pairs had no unseen windows and were skipped (participants 103 and 109 in the cycling fold). The remaining 43 pairs cover all 5,146 unseen test windows once per method and source.
+
+We pool correct and total counts across participants within each activity before averaging recalls. In the 18-label task, $U$ is mean recall for unseen activities and $S$ is mean recall for activities represented in training. Activities missing from the training participants remain candidates but contribute no observations to $S$. A seen window can recur across folds. We summarize performance across both groups with the harmonic mean $H=2SU/(S+U)$.
+
+\begin{table}[!htbp]\centering\small
+\caption{Mean recall (\%) on held-out participants using the published grouping. Restricted recall uses three or four unseen labels. $U$ uses the same unseen windows with all 18 labels available. $S$ is seen recall and $H$ is the harmonic mean of $S$ and $U$ with all 18 labels.}\label{tab:general}
+\begin{tabular}{llrrrr}\toprule
+Source & Method & Restricted & $S$ & $U$ & $H$\\\midrule
+PE text & Tuned CCA & 41.29 & 66.02 & 7.20 & 12.98\\
+ & Minimal CCA & 43.28 & 75.39 & 3.34 & 6.39\\
+ & Ridge & 46.24 & 75.16 & 0.91 & 1.79\\
+\addlinespace
+MPNet text & Tuned CCA & 58.40 & 61.17 & 14.78 & 23.81\\
+ & Minimal CCA & 52.57 & 74.81 & 8.37 & 15.06\\
+ & Ridge & 54.87 & 71.66 & 0.00 & 0.00\\
+\addlinespace
+Real video & Tuned CCA & 43.28 & 67.27 & 4.09 & 7.70\\
+ & Minimal CCA & 54.36 & 75.64 & 9.80 & 17.35\\
+ & Ridge & 42.03 & 69.20 & 0.34 & 0.67\\
+\addlinespace
+Skeletons & Tuned CCA & 66.19 & 69.94 & 15.61 & 25.52\\
+ & Minimal CCA & 58.65 & 76.15 & 7.54 & 13.72\\
+ & Ridge & 50.16 & 64.09 & 6.18 & 11.28\\
+\bottomrule\end{tabular}
+\end{table}
+
+For tuned CCA with skeletons, mean recall on the same unseen windows fell from $66.19\%$ to $15.61\%$ when all labels became available (Figure~\ref{fig:people}). Expected recall under uniform guessing falls from $27.78\%$ to $5.56\%$. The model chose a training activity for 4,017 of 5,146 unseen windows ($78.06\%$). This last fraction counts windows directly, so longer recordings carry more weight. Seen recall reached $69.94\%$, yielding a harmonic mean of $25.52\%$ (Table~\ref{tab:general}).
+
+As a sensitivity check, we averaged restricted recall only over the 15 activities recorded for at least three participants. Tuned CCA scored $64.10\%$ with skeletons and $59.75\%$ with MPNet text. Watching TV, car driving and playing soccer remained candidate labels, but we excluded their recalls from this average without refitting the models.
+
+\figfull{held_out_people.pdf}{Unseen recall for tuned CCA on held-out people. The same test windows contribute to both bars for a given source. The wider choice includes activities seen during training.}{fig:people}

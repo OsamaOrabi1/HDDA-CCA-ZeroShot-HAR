@@ -1,11 +1,13 @@
 {
-  "date": "2026-11-05",
+  "date": "2026-12-18",
   "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
   "pdf": "output\\pdf\\HDDA_Final_Report.pdf",
-  "pdf_sha256": "3b32a2229808ecc79904c9f159cc8e8b4ee1181f48da96a57290b666548e53bb",
-  "pages": 21,
-  "figure_assets": 17,
-  "table_assets": 7,
+  "pdf_sha256": "16812ad83832f5ffdde052914e104940374d5648a42ab11b271d33871ba809c7",
+  "exploratory_run": "defense_20261217_4d83e5b2",
+  "exploratory_metrics_sha256": "9347715e7750f3bc821afd269577b269d88882e292f47e94d7d929fa5c1e46c3",
+  "pages": 27,
+  "figure_assets": 20,
+  "table_assets": 11,
   "latex_references_resolved": true,
   "overfull_boxes": 0,
   "missing_characters": 0,
@@ -16,148 +18,173 @@
   "page_inventory": [
     {
       "page": 1,
-      "characters": 3458,
+      "characters": 3123,
       "image_objects": 0,
       "text_preview": "Do Wearable Sensors and Activity Descriptions Share a Transferable\nLinear Subspace?\nA Regularized CCA Study on"
     },
     {
       "page": 2,
-      "characters": 3027,
+      "characters": 3003,
       "image_objects": 0,
-      "text_preview": "Our main observations are that low-rank text alignment is detectable, all three description sources\nsupport ab"
+      "text_preview": "PAMAP2 windows\n5,146 \u00d7 378 statistics\nFrozen descriptions\n18 activity prototypes\nSeen-only scaling\nand sensor "
     },
     {
       "page": 3,
-      "characters": 2682,
+      "characters": 2437,
       "image_objects": 2,
-      "text_preview": "Windows contain 521 samples, with stride 511. For compatibility with the earlier reader\u2019s start\nschedule, cand"
+      "text_preview": "The 5,146 prepared windows are unevenly distributed across activities and participants (Figure 2,\nTable 10). C"
     },
     {
       "page": 4,
-      "characters": 2693,
+      "characters": 2382,
       "image_objects": 0,
-      "text_preview": "The feature list was fixed before the real test-fold results. Constant-signal skewness, kurtosis and\nzero-vari"
+      "text_preview": "3.3\nFrozen activity descriptions\nWe compare three separately normalized representations:\n\u2022 PE text: a 1,024-di"
     },
     {
       "page": 5,
-      "characters": 3239,
+      "characters": 3211,
       "image_objects": 0,
-      "text_preview": "4\nMethods\n4.1\nWhy unrestricted CCA cannot identify semantic pairing\nLet Z \u2208{0, 1}n\u00d7C be the one-hot activity m"
+      "text_preview": "4\nMethods\n4.1\nWhy unrestricted CCA cannot identify semantic pairing\nLet X \u2208Rn\u00d7p contain the sensor features fo"
     },
     {
       "page": 6,
-      "characters": 3039,
+      "characters": 3360,
       "image_objects": 0,
-      "text_preview": "descriptions, including components orthogonal to the seen-description span. Predictions use cosine\nsimilarity "
+      "text_preview": "The minimal CCA reference retains full sensor and seen-description rank, uses \u03b1x = \u03b1y = 10\u221210,\nand does not we"
     },
     {
       "page": 7,
-      "characters": 3123,
+      "characters": 3293,
       "image_objects": 0,
-      "text_preview": "5.3\nH2: transfer above the pairing null and chance\nFor each permutation index, use the same seeded all-class a"
+      "text_preview": "compare the observed value with 1,000 values Tb obtained by uniformly permuting whole description\nvectors amon"
     },
     {
       "page": 8,
-      "characters": 2200,
+      "characters": 1666,
       "image_objects": 0,
-      "text_preview": "1.2\n1.4\n1.6\n\u2211\nj\n\u03c12\nj\n0\n20\n40\n60\n80\nPermutation count\nHolm p = 0.0200\nPE text, r = 2\n1.8\n2.0\n2.2\n2.4\n2.6\n\u2211\nj\n\u03c12"
+      "text_preview": "Table 1: H1 rank-restricted alignment. Null means use 1,000 pairing permutations; Holm correction is over all\n"
     },
     {
       "page": 9,
-      "characters": 1689,
+      "characters": 2133,
       "image_objects": 0,
-      "text_preview": "Table 2: Primary transfer results in percent. Values before the null column are mean \u00b1 sample SD over ten\nrand"
+      "text_preview": "6.2\nAll three sources outperform shuffled descriptions\nAcross the ten random regroupings, tuned CCA achieved m"
     },
     {
       "page": 10,
-      "characters": 2385,
+      "characters": 2671,
       "image_objects": 0,
-      "text_preview": "6.3\nRegularization\u2019s average gain is not confirmed after correction\nAll mean H3 differences are positive, but "
+      "text_preview": "MPNet\u2019s mean with tuned CCA exceeded those for PE text and PE video by 4.99 and 2.56\npercentage points, respec"
     },
     {
       "page": 11,
-      "characters": 2797,
+      "characters": 2133,
       "image_objects": 0,
-      "text_preview": "PE text\nMPNet text\nPE video\n25\n30\n35\n40\n45\n50\n55\n60\n65\n70\nUnseen accuracy (%)\nTuned CCA\nPE text\nMPNet text\nPE "
+      "text_preview": "Table 4: Mean macro recall (%) over the five equally weighted folds of the published grouping. Uniform\nguessin"
     },
     {
       "page": 12,
-      "characters": 2452,
+      "characters": 617,
       "image_objects": 0,
       "text_preview": "30\n40\n50\n60\n70\n80\n90\nLOPO participant score (%)\n(a) Held-out participant scores (planned aggregation)\nPE text\n"
     },
     {
       "page": 13,
-      "characters": 2505,
+      "characters": 1712,
       "image_objects": 2,
-      "text_preview": "PE text\nMPNet\nPE video\nPE text\nMPNet\nPE video\nLying\nSitting\nStanding\nWalking\nRunning\nCycling\nNordic walk\nWatch"
+      "text_preview": "6.6\nStrong average transfer coexists with severe class failures\nFigure 10 compares all activities and sources "
     },
     {
       "page": 14,
-      "characters": 1888,
+      "characters": 760,
       "image_objects": 2,
       "text_preview": "Lying\nSitting\nStanding\nWalking\nRunning\nCycling\nNordic walk\nWatching TV\nComputer work\nCar driving\nAsc. stairs\nD"
     },
     {
       "page": 15,
-      "characters": 3369,
+      "characters": 3271,
       "image_objects": 0,
-      "text_preview": "and report generation do not alter the recorded numerical implementation.\nAn independent audit recalculated al"
+      "text_preview": "7\nExploratory follow-up on descriptions, tuning and candidate labels\n7.1\nHow do rendered skeletons compare wit"
     },
     {
       "page": 16,
-      "characters": 2292,
+      "characters": 1245,
+      "image_objects": 0,
+      "text_preview": "00\n01\n02\n03\n04\n05\n06\n07\n08\n09\nActivity grouping\n35.0%\n40.0%\n45.0%\n50.0%\n55.0%\n60.0%\n65.0%\n70.0%\n75.0%\nMean rec"
+    },
+    {
+      "page": 17,
+      "characters": 2426,
+      "image_objects": 0,
+      "text_preview": "7.3\nA controlled change to the cycling description\nThe MPNet errors in Figure 11 motivated this test. We compa"
+    },
+    {
+      "page": 18,
+      "characters": 3242,
+      "image_objects": 0,
+      "text_preview": "7.5\nCan the model recognize unseen activities when familiar labels compete?\nFor each held-out participant, we "
+    },
+    {
+      "page": 19,
+      "characters": 2731,
+      "image_objects": 0,
+      "text_preview": "PE text\nReal video\nMPNet text\nRendered skeletons\n0%\n10%\n20%\n30%\n40%\n50%\n60%\n70%\n80%\nRecall on unseen activitie"
+    },
+    {
+      "page": 20,
+      "characters": 3500,
+      "image_objects": 0,
+      "text_preview": "9\nConclusion and next steps\nLinear models transferred information from activity descriptions to unseen movemen"
+    },
+    {
+      "page": 21,
+      "characters": 2095,
+      "image_objects": 0,
+      "text_preview": "[7] Nils Reimers and Iryna Gurevych. Sentence-BERT: Sentence embeddings using siamese BERT-\nnetworks. In Proce"
+    },
+    {
+      "page": 22,
+      "characters": 2220,
       "image_objects": 0,
       "text_preview": "A\nImplementation and exact class support\nA.1\nSignal statistics and missing values\nFeatures are ordered signal-"
     },
     {
-      "page": 17,
+      "page": 23,
       "characters": 492,
       "image_objects": 2,
       "text_preview": "B\nAdditional geometry and design visuals\n0\n50\n100\n150\n200\n250\n300\n350\nFeature index\n0\n50\n100\n150\n200\n250\n300\n3"
     },
     {
-      "page": 18,
+      "page": 24,
       "characters": 1116,
       "image_objects": 1,
       "text_preview": "2\n4\n6\n8\n10\n12\n14\n16\nCanonical dimension\n0.6\n0.7\n0.8\n0.9\n1.0\nUnregularized canonical correlation\n(a) Full-rank "
     },
     {
-      "page": 19,
+      "page": 25,
       "characters": 1938,
       "image_objects": 5,
       "text_preview": "Lying\nSitting\nStanding\nWalking\nRunning\nCycling\nNordic walk\nWatching TV\nComputer work\nCar driving\nAsc. stairs\nD"
     },
     {
-      "page": 20,
+      "page": 26,
       "characters": 1548,
       "image_objects": 5,
       "text_preview": "C\nSelection and standardized coefficients\n3\n5\nFull\nDescription PCA dimension\n32\n128\nFull\nSensor PCA dimension\n"
     },
     {
-      "page": 21,
-      "characters": 2765,
+      "page": 27,
+      "characters": 2798,
       "image_objects": 0,
-      "text_preview": "D\nAudit, evidence and reproduction\nTable 7: Audited evidence coverage. Empty participant/class-fold combinatio"
+      "text_preview": "D\nAudit, evidence and reproduction\nTable 11: Audited evidence coverage. Empty participant/class-fold combinati"
     }
   ],
-  "visual_review": {
-    "status": "passed",
-    "pdf_sha256": "3b32a2229808ecc79904c9f159cc8e8b4ee1181f48da96a57290b666548e53bb",
-    "all_pages_checked": 21,
-    "method": "All-page rendered contact sheets and full-size pages 1, 4, 8, 9, 17, 20.",
-    "corrections": "H2 legend and model-selection titles corrected; latest exact-Pearson correlation panel inspected."
-  },
-  "existing_scientific_and_audit_tests": {
-    "count": 17,
-    "passed": true,
-    "log": "validation/submission_tests.log"
-  },
+  "visual_review": "Every page rendered; contact sheets and selected full-size pages require inspection",
   "portable_source": {
     "zip": "reports\\submission\\HDDA_LaTeX_Source.zip",
-    "bytes": 6033152,
-    "sha256": "4142893d7bd127af751a6add13e362e19836ed4ea73e2528d03d229d7be450c2",
-    "members": 61,
+    "bytes": 6655148,
+    "sha256": "cc0d675871cdc6a8a78b05320f17fa85d503c1622e89405cfdccb0e1934f2e0d",
+    "members": 84,
     "all_member_hashes_verified": true,
     "standalone_compile": "passed without project data/results",
     "same_pages_and_text": true

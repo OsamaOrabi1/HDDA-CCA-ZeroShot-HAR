@@ -1,9 +1,9 @@
 # Submission-ready LaTeX report
 
-- `main.tex`: complete paper, including the visual appendix.
+- `main.tex` includes the December experiments in `followup.tex` and the visual appendix.
 - `references.bib` and `main.bbl`: bibliography source and resolved bibliography.
 - `results_macros.tex`, `tables/`: numeric macros and seven tables generated from audited evidence.
-- `figures/`: 17 vector-first PDF figures and PNG previews.
+- `figures/` contains 17 original figures and three December figures in PDF and PNG. Four additional tables are in `followup.tex`.
 - `FIGURE_GALLERY.md`: browsable figure gallery with descriptive scopes.
 - `../../output/pdf/HDDA_Final_Report.pdf`: final compiled PDF.
 
@@ -24,6 +24,8 @@ paper can compile independently of the experiment folders. Regenerating figures
 and tables requires the full project and compatible audited numerical inputs:
 
 ```text
+python scripts/restore_results.py --full
+python scripts/check_defense_results.py
 python scripts/build_submission_figures.py
 python scripts/build_submission_tables.py
 python scripts/compile_submission.py

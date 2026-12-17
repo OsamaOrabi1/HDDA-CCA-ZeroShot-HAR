@@ -1,0 +1,15 @@
+{
+  "run_id": "e0aedf01b9d598ad07102447c008036e1a8f5ece9c9febfc55c20a09f0139361",
+  "generator_sha256": "1804dc5b86c9b9a6b19a62cbcab5400458563be90084887df14c0349916ecf51",
+  "plots": {
+    "activity_failures.png": "83b84e9403e630ef45d69a8f8455987397171d7a72952db102d51fcb0089aebf",
+    "cca_invariance.png": "149655ba31da477cd90256b0395a6a9a04319ecbccc59593c1340f804fc40717",
+    "full_activity_recalls.png": "9c9ae2c88a6fe2627cefb7469b0c1d97a5a9bfabcdbd547a2a102e8b9318cd42",
+    "full_class_coverage.png": "d080848c28fbf04a09714d314fcf6d6cb6fd2f354d51a90cee39571fe770d125",
+    "h1_mpnet_rank3.png": "315b8c44372c853b7716308f878a80015f4a7643a8423af9903a897cc8f2d5bb",
+    "h2_all_sources.png": "06ea4ba00553f6e2ae34b735b9c68e57ecc38eb26fe7fff912a4f5dd1b72b018",
+    "h3_mpnet_differences.png": "8bf70f4139bbbb7552faab3f02263562c6eb35b07bbdb458f5fdbc30a77882bd",
+    "lopo_mpnet_coverage.png": "39b6c27c4fd1739f5b7827c5e987468968080acf79519ecab512fe66bb7f5e0a",
+    "sensor_pca.png": "b802e29036fad24420a40b842236d2ad03fe8c2f2a930c8b101edad938b2f90f"
+  }
+}

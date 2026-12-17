@@ -1,6 +1,14 @@
 # Submission figure gallery
 
-All plots use the unchanged audited run. PDF files are vector-first publication assets; PNGs are previews. Extra geometry/weight plots are descriptive.
+The first 17 figures below the follow-up section cover the original audited study. PDF files are publication assets and PNGs are previews.
+
+## December follow-up
+
+![Real video and skeleton recall for each grouping](figures/paired_recall.png)
+
+![Changes in recall for all 18 activities](figures/activity_changes.png)
+
+![Unseen recall on held-out people under two candidate sets](figures/held_out_people.png)
 
 ## 01_pipeline
 

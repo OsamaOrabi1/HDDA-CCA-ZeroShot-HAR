@@ -2,17 +2,18 @@
 
 ## Submission paper and visual analysis
 
-The final course paper is `output/pdf/HDDA_Final_Report.pdf` (21 pages, including
-references and appendices). Editable LaTeX, bibliography, seven generated tables
-and 17 PDF/PNG figure assets are in `reports/submission/`. Its
+The final course paper is `output/pdf/HDDA_Final_Report.pdf` (27 pages, including
+references and appendices). Editable LaTeX, bibliography, 11 tables
+and 20 PDF/PNG figure assets are in `reports/submission/`. Its
 `HDDA_LaTeX_Source.zip` compiles independently of the experiment data folders;
 the figure gallery and compilation instructions are included. Figure/table
 manifests bind the visual analysis to the audited numerical run. Validation is
 recorded in `validation/submission_verification.json`.
 
-This report adds descriptive geometry, coefficient and visualization analyses,
-not new classifier fits or confirmatory experiments. The completed raw-result
-archive and original numerical code remain unchanged.
+## December follow-up
+
+The [presentation and script](../reports/progress_slides/README.md) cover the primary study and six exploratory follow-ups.
+The [server run guide](DEFENSE_SERVER_RUN.md) lists the December input and result archives and explains how to restore them. The [December tables](../reports/defense/tables/) can be read directly on GitHub.
 
 ## Completed study: 5 November 2026
 
@@ -31,7 +32,7 @@ recomputing the full null.
 
 The original numerical code and inputs were not altered to produce the final
 report. New audit/report utilities are outside the completed run's numerical
-identity. Optional next-stage fits have not been executed.
+identity. The December fits are archived separately.
 
 ## Original partial snapshot
 
