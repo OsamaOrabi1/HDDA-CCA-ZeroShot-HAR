@@ -1,0 +1,36 @@
+{
+  "familiar": 4017,
+  "windows": 5146,
+  "familiar_pct": 78.06062961523513,
+  "delta_pp": 7.548554438025205,
+  "sd_pp": 6.995616651415123,
+  "wins": 8,
+  "range_pp": [
+    -4.235545652849549,
+    15.30981327471938
+  ],
+  "changes": {
+    "lying": 7.267759562841536,
+    "sitting": -23.60000000000001,
+    "standing": -27.063711911357334,
+    "walking": 17.68722466960353,
+    "running": -20.81521739130435,
+    "cycling": 6.198083067092641,
+    "Nordic walking": 13.7709497206704,
+    "watching TV": 28.148148148148156,
+    "computer work": -16.883333333333304,
+    "car driving": 24.38095238095238,
+    "ascending stairs": 41.67487684729064,
+    "descending stairs": 26.077348066298338,
+    "vacuum cleaning": -15.226586102719054,
+    "ironing": 16.101321585903072,
+    "folding laundry": 14.157894736842103,
+    "house cleaning": 8.882681564245809,
+    "playing soccer": 32.643678160919535,
+    "rope jumping": 2.4719101123595433
+  },
+  "improved": 13,
+  "chance_fold": 0.2833333333333333,
+  "chance_class": 0.2777777777777778,
+  "chance_all": 0.05555555555555555
+}

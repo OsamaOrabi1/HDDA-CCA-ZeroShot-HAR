@@ -1,0 +1,11 @@
+*.aux
+*.log
+*.out
+*.blg
+*.bbl
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+build.txt
+bib.txt
+main.pdf

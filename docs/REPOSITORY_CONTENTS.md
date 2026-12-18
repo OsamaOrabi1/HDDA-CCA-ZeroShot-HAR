@@ -1,8 +1,14 @@
 # Repository contents and result snapshot
 
-## Submission paper and visual analysis
+## Final course submission
 
-The final course paper is `output/pdf/HDDA_Final_Report.pdf` (27 pages, including
+The [Moodle folder](../output/Moodle/) contains the final report, ten slides and code ZIP.
+Follow the [reproduction guide](../README.md#reproduce-the-report) from the extracted archive.
+The [course sources](../reports/course/) include the seven-page main paper and its appendix.
+
+## Earlier extended report and visual analysis
+
+The extended paper is `output/pdf/HDDA_Final_Report.pdf` (27 pages, including
 references and appendices). Editable LaTeX, bibliography, 11 tables
 and 20 PDF/PNG figure assets are in `reports/submission/`. Its
 `HDDA_LaTeX_Source.zip` compiles independently of the experiment data folders;

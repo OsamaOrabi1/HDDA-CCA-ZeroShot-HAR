@@ -1,0 +1,60 @@
+\section{Sensor processing and sample composition}\label{app:data}
+We retained the $\pm16g$ accelerometer and gyroscope axes. We split at gaps above 0.015 seconds or non-increasing times, extended the nearest valid reading at segment ends and excluded a segment if an entire channel was absent. For a segment of length $L$, the reader uses \texttt{arange(0,L-521,511)[:-1]} to match the earlier window schedule. This drops the last candidate. Adjacent retained windows overlap by ten samples. The activity and participant splits keep adjacent windows from the same labelled segment together.
+
+For each signal we compute mean, population standard deviation, minimum, maximum, median, interquartile range, skewness, excess kurtosis, mean-square energy, mean-crossing rate, dominant nonzero frequency and four band energies. Frequency bands have edges at 0, 0.5, 3, 10 and 50 Hz. The one-sided periodogram of the demeaned signal integrates to its variance. Undefined correlations, skewness and excess kurtosis for constant channels are set to zero.
+\original{class_support}{Prepared activity counts. IDs index the analysis arrays. Fold numbers refer to the published grouping.}
+PE text uses the lower-case activity name in \emph{a video of a person [activity].} MPNet uses \emph{a person [activity]}. We provide the frozen vectors and the MPNet revision with the code. Each activity in the skeleton bank uses its selected clips. The five matched draws reuse the same recordings. Their means were 56.46, 60.65, 56.89, 58.66 and 63.15\%, respectively.
+\plotstudy{02_data_coverage}{Blank cells indicate that a person contributed no windows of that activity. The concentration of some activities in one or two people limits generalization.}{coverage}
+\plotstudy{01_pipeline}{Original study. We learn all predictive transformations on seen activities. Each test window competes only against the descriptions in its held-out fold.}{pipeline}
+\clearpage
+\section{Statistical checks and split sensitivity}\label{app:tests}
+\original{h1}{Alignment at fixed description rank $r$. Each null mean averages 1,000 assignments. The last column corrects across all nine tests.}
+\plotstudy{04_h1_nulls}{The black lines show the true pairing statistic. The histograms show the shuffled statistics. All comparisons use the same permutation schedule.}{h1}
+\plotstudy{A2_cca_invariance}{At full rank the spectra coincide with the one-hot spectrum up to numerical precision. The fit uses all activities for this diagnostic.}{invariance}
+\clearpage
+\original{h3}{Tuned versus minimal CCA over paired regroupings. Gains are percentage points.}
+\plotstudy{07_h3_paired_differences}{A point to the left of zero means minimal CCA scored higher on that grouping. Dashed lines show the mean differences.}{h3}
+\plotstudy{06_transfer_comparison}{Each line connects scores for the same grouping. Black diamonds show means. The shared windows make these comparisons dependent.}{transfer}
+\clearpage
+\original{published}{Recall (\%) averaged over the five folds of the published grouping.}
+\plotstudy{08_split_sensitivity}{The published grouping (stars) can give a different method ranking from the random groupings (circles).}{splits}
+\original{lopo}{Tuned CCA with each person held out. The first summary gives equal weight to people. The second pools predictions for each activity before taking the mean.}
+\plotstudy{09_lopo_coverage}{Each participant contributes a different set of activities. We skip person--fold pairs without any unseen windows.}{lopo}
+\clearpage
+\plotstudy{10_activity_recalls}{Recall by activity. The left columns use the published activity folds. The right columns also exclude the test participant and pool predictions by activity.}{recalls}
+\plotstudy{11_mpnet_confusion}{MPNet predictions on the published grouping. Gray cells indicate labels unavailable in that fold. Among 361 standing windows, the model chose watching TV 230 times and house cleaning 131 times.}{confusion}
+\clearpage
+\section{Exploratory comparisons}\label{app:follow}
+\follow{bridge}{Mean recall (\%) across the ten regroupings, weighting each activity equally. All methods use the same three or four candidates.}
+\follow{swap}{Changing the cycling description in one published fold. Columns give the number of predictions for cycling (C), running (R) or Nordic walking (N). Rows give the true activity.}
+\follow{controls}{Difference in percentage points relative to minimal CCA for the same source. The multipliers change from $10^{-10}$ to 0.01 in the indicated views. Each row starts from the same reference.}
+\follow{general}{Held-out people. Restricted recall uses only unseen labels. With all labels available, $S$ denotes recall on seen activities, $U$ on unseen activities and $H=2SU/(S+U)$. All values are percentages.}
+Activities absent from the training participants remain candidates but contribute no observations to $S$. Seen windows can recur across folds. Each unseen window contributes once. We skip two empty participant folds, both in the grouping with cycling, running and Nordic walking.
+\clearpage
+\plotstudy{activity_changes}{Per-activity changes under tuned CCA across ten regroupings. Positive bars favour skeletons. Real video performs better on five activities.}{changes}
+\plotstudy{A3_fold_assignments}{Each row reassigns the same 18 activities to five folds. These groupings measure sensitivity to the choice of competing labels.}{folds}
+\clearpage
+\section{Additional diagnostics}
+\plotstudy{A1_feature_correlations}{Correlations across all windows reveal redundancy between features. Each predictive fit estimates its own training transformations.}{features}
+\plotstudy{A4_class_geometry}{Within-space cosine similarities among activity centroids and centered class descriptions. These are descriptive summaries of the entire dataset.}{distances}
+\clearpage
+\plotstudy{12_model_selection}{The frequencies count selected settings across all 55 observed folds per source. We discard canonical directions below $10^{-10}$ of the largest singular value.}{selection}
+\plotstudy{A5_standardized_coefficients}{For the first published fold we express sensor weights in training-standardized units, apply the selected weighting and normalize the squared coefficient norm within each source. Correlated features can share weight, so these fractions do not measure causal importance.}{weights}
+\clearpage
+\section{Reproducing the results}\label{app:repro}
+Install \texttt{requirements.txt} and a LaTeX distribution. From the extracted folder, run \texttt{python reproduce.py -{}-pdf}. Use \texttt{python reproduce.py} to rebuild the analysis without LaTeX. Script names below are relative to \texttt{scripts/} in the archive.
+
+\paragraph{Figures.}
+\texttt{build\_submission\_figures.py} produces Figures~\ref{fig:geometry}, \ref{fig:h2}, \ref{fig:coverage}--\ref{fig:confusion}, and \ref{fig:folds}--\ref{fig:weights}. It uses the sensor features, frozen descriptions, original predictions, weights and permutation arrays. \texttt{plot\_defense\_results.py} produces Figures~\ref{fig:paired}, \ref{fig:people} and \ref{fig:changes} from the verified follow-up results.
+
+\paragraph{Tables.}
+\texttt{build\_submission\_tables.py} builds the original study tables (Tables~\ref{tab:primary}--\ref{tab:lopo} and \ref{tab:audit}). \texttt{build\_course\_tables.py} generates Tables~\ref{tab:bridge}--\ref{tab:general} and the count of familiar predictions. It reads both cycling confusion matrices and the participant-level predictions. The scripts also save the values behind the text in machine-readable form.
+
+\paragraph{Checks and refits.}
+The short path verifies the evidence hashes and recomputes scores and statistical comparisons. \texttt{check\_defense\_results.py} checks participant exclusions, paired scores, ablations and confusion matrices. For a new fit, \texttt{run\_study.py} implements the original analysis and \texttt{run\_defense.py} implements the follow-up. The README gives separate commands for each. The full permutation study is the expensive step because it repeats model selection for every assignment and fold.
+
+\original{audit}{Evidence from the original audit. The 150,000 transfer records correspond to three sources, 50 random folds and 1,000 assignments. The audit repeated a sample of fits.}
+
+The compact archive stores the null statistics and their seed. The original run used NumPy 1.26.4, SciPy 1.17.1 and scikit-learn 1.7.1. The follow-up used NumPy 2.5.4, SciPy 1.18.1 and scikit-learn 1.9.1. The follow-up replayed the original tuned real-video predictions and settings in all 55 folds. Exact floating-point results can vary across numerical libraries.
+
+The project repository is \url{https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR}. The submitted ZIP contains the course version and its build instructions.

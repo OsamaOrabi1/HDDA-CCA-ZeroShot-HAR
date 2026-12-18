@@ -1,4 +1,6 @@
-# Submission-ready LaTeX report
+# Earlier extended LaTeX report
+
+For the final course submission, see the [seven-page paper with appendices](../../output/Moodle/HDDA_HAR_Report.pdf) and [reproduction guide](../../README.md#reproduce-the-report). The instructions below describe the earlier 27-page version.
 
 - `main.tex` includes the December experiments in `followup.tex` and the visual appendix.
 - `references.bib` and `main.bbl`: bibliography source and resolved bibliography.
@@ -36,7 +38,4 @@ checked null cache is bound to the original run and audit. Additional covariance
 class-geometry and standardized-coefficient views are descriptive, not new
 confirmatory experiments. The original numerical code and results were not changed.
 
-The course brief did not specify a report page limit or mandatory paper template.
-The report uses a conventional single-column research-paper format and places
-additional visual evidence and implementation details in appendices. It retains
-the proposal's author order. The [project repository](https://github.com/OsamaOrabi1/HDDA-CCA-ZeroShot-HAR) contains the full study and presentation.
+The final course version uses the NeurIPS preprint style and includes the required team contributions. Its [LaTeX source](../course/main.tex) reuses the figures and generated tables in this directory.

@@ -1,4 +1,8 @@
-# Final presentation
+# Earlier presentations
+
+For the final talk, open the [10-slide PDF](../../output/Moodle/HDDA_HAR_Slides.pdf) and [two-speaker script](../../output/Rehearsal/HDDA_HAR_Speaking_Script.md).
+
+## Extended presentation and Q&A
 
 Open the [31-slide PowerPoint](../../output/presentation/HDDA_Final_Presentation.pptx) and [matching speaking script](presentation_script.md).
 Slides 1–23 are the main talk. Slides 24–31 answer likely questions, including the HDDA methods on slide 30.

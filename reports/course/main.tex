@@ -1,0 +1,158 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers,sort&compress}{natbib}
+\usepackage[preprint]{neurips_2025}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Zero-shot activity recognition with wearable sensors and activity descriptions},pdfauthor={Yazan Alnakri and Osama Orabi}}
+\graphicspath{{../submission/figures/}{../defense/}}
+\input{../submission/results_macros}
+\newcommand{\plotstudy}[3]{\begin{figure}[!htbp]\centering\includegraphics[width=\linewidth]{#1.pdf}\caption{#2}\label{fig:#3}\end{figure}}
+\newcommand{\original}[2]{\begin{table}[!htbp]\centering\small\caption{#2}\label{tab:#1}\input{../submission/tables/#1}\end{table}}
+\newcommand{\follow}[2]{\begin{table}[!htbp]\centering\small\caption{#2}\label{tab:#1}\input{tables/#1}\end{table}}
+\title{Zero-shot activity recognition with wearable sensors and activity descriptions}
+\author{Yazan Alnakri\\Innopolis University\\\texttt{y.alnakri@innopolis.university}\And Osama Orabi\\Innopolis University\\\texttt{o.orabi@innopolis.university}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can a wearable device recognize an activity without labelled sensor recordings of that activity? We paired 5,146 PAMAP2 windows with text or video descriptions and learned a linear mapping by regularized canonical correlation analysis (CCA). With unrestricted rank, even arbitrary assignments can give identical canonical correlations. We therefore tested alignment at low rank and evaluated prediction on unseen activities separately. All three original description sources beat shuffled assignments. MPNet text reached \MPNetAccuracy\% mean fold recall against 28.33\% chance. Tuning gave no reliable gain after correction. In an exploratory comparison with equal activity weights, rendered skeletons raised mean recall from 52.16\% to 59.71\% relative to real video. For held-out people, skeleton recall on the same unseen windows fell from 66.19\% to 15.61\% when familiar labels also competed.
+\end{abstract}
+\section{Introduction}
+A fitness tracker trained on walking and running may later encounter cycling. Collecting and labelling new recordings for every activity is expensive. A description is easier to obtain, but a useful model must connect that description to measurable motion. Zero-shot activity recognition asks whether a model can learn this connection from other activities.
+
+We study two obstacles to interpreting a good score. First, a rich description can act as an arbitrary label code. A strong correlation in the training data may then tell us little about the meaning of the description. Second, a test that offers only unfamiliar labels gives the classifier information that a wearable device would rarely have. We examine both obstacles on the same recordings.
+
+\section{Related work and research gap}
+Earlier studies used word embeddings \citep{matsuki2019} or video features \citep{tong2021} to describe activities. TEZARNet combines a temporal sensor model with auxiliary representations \citep{deelaka2023}. Our question concerns the information a linear mapping can recover when we hold the sensor features fixed. We compare CCA \citep{hardoon2004} with a direct ridge mapping motivated by linear zero-shot learning \citep{romera2015}.
+
+Our earlier activity-recognition work supplied fixed representations and a motivation for using simulated motion \citep{harDraft}. Here we use statistical sensor features and a separate evaluation protocol. We test the role of description pairing, compare model settings on identical splits and measure the cost of allowing familiar labels. These choices rule out direct score comparisons with the earlier neural pipeline.
+\clearpage
+\section{Data and dimensionality}
+\paragraph{Sensor recordings.}
+PAMAP2 contains 18 activities performed by nine people \citep{pamap2}. We combine the Protocol and Optional recordings using the original participant identities. Each of three sensors on the hand, chest and ankle provides three accelerometer and three gyroscope channels at 100 Hz. We split the recordings at activity changes, unlabelled samples and timestamp discontinuities. We interpolate missing readings only within a continuous labelled segment.
+
+Each of the 5,146 windows contains 521 samples (5.21 seconds), with a stride of 511 samples. The 18 axes and six vector magnitudes give 24 signals. We compute 15 time and frequency statistics per signal and three pairwise axis correlations for each of the six sensor triads, giving $24\times15+6\times3=378$ features. Appendix~\ref{app:data} gives the exact schedule and activity counts.
+\paragraph{Activity descriptions.}
+For each activity we use one unit vector per source. Perception Encoder (PE) text and real video each supply 1,024 coordinates \citep{bolya2025}. MPNet supplies 768 text coordinates \citep{reimers2019,mpnetcard}. We normalize each real clip vector, average within each activity and normalize the mean. The 177 real clips give eight to ten examples per activity. We keep the encoders fixed. All windows of an activity share its description, however many windows it has.
+\paragraph{Why dimensionality matters.}
+With only 18 distinct descriptions, centering leaves at most 17 independent directions. A training fold contains only 14 or 15 activities. On the sensor side, the covariance of the standardized features has numerical rank 372 at a relative tolerance of $10^{-12}$. The first 32 principal components capture 78.90\% of sensor variance and the first 128 capture 96.10\%. These summaries describe all windows. We fit new transformations inside each training split for prediction.
+
+\plotstudy{03_geometry}{The sensor covariance has nearly redundant directions. The middle panel shows how quickly sensor variance accumulates. The right panel shows the much shorter spectrum of the 18 descriptions.}{geometry}
+
+The number of windows also overstates the diversity of the sample. Only one person contributed the driving and television recordings. A participant split can therefore remove an activity entirely from training. We report the number of people behind each activity and distinguish averages over people from averages over activities.
+\clearpage
+\section{Method}
+\subsection{Why high training correlations can be misleading}
+Let $X\in\mathbb R^{n\times378}$ contain the sensor features and let $Z$ be the $n\times C$ indicator matrix for $C$ activities. If $V\in\mathbb R^{C\times q}$ stores one description per activity, then $Y=ZV$ repeats the description for each window. Write $H=I-\mathbf1\mathbf1^\top/n$ for centering.
+
+\textbf{Full-rank invariance.} If $V$ has full row rank, unrestricted, unregularized CCA gives the same canonical correlations for $(X,Y)$ and $(X,Z)$, even after permuting the rows of $V$.
+
+\textit{Proof.} Full row rank gives a right inverse $R$ with $VR=I_C$. Then $HY=(HZ)V$ and $HZ=(HY)R$. The two centered matrices span the same column space. Unregularized canonical correlations depend only on the angles between this space and the centered sensor space \citep{hardoon2004,hastie2009}. A permutation preserves full row rank. \hfill$\square$
+
+Consequently, a high unrestricted training correlation cannot distinguish meaningful descriptions from arbitrary codes. The result concerns the correlation spectrum. Prediction can still depend on the positions of candidate vectors. We test low-rank alignment and unseen prediction separately.
+
+\subsection{A regularized shared space}
+We standardize each sensor coordinate using the training mean and population standard deviation, replacing a zero deviation with one. Principal component analysis (PCA) retains $k$ sensor directions. For description PCA we weight each seen activity equally and keep $r$ directions. We then repeat the projected descriptions by window. The subsequent covariances therefore give greater weight to activities with more training windows.
+
+Let $S_{xx}, S_{xy}, S_{yy}$ denote sample covariance blocks of the centered projections, with divisor $n_{\rm train}-1$. We scale each penalty by the average variance in its view and take a singular value decomposition,
+\begin{align}
+\lambda_x&=\alpha_x\operatorname{tr}(S_{xx})/k,\qquad
+\lambda_y=\alpha_y\operatorname{tr}(S_{yy})/r,\\
+P_x&=(S_{xx}+\lambda_x I)^{-1/2},\qquad P_y=(S_{yy}+\lambda_y I)^{-1/2},\\
+P_xS_{xy}P_y&=U\operatorname{diag}(\rho)Q^\top,\qquad A=P_xU,\quad B=P_yQ.
+\end{align}
+The penalties limit amplification of directions with small variance. We use symmetric inverse square roots on numerical support. The singular values $\rho$ describe the regularized objective. They do not measure correlations on held-out data.
+
+For a new window $x$ and candidate descriptions $v_c$, tildes denote the corresponding training transformations. We predict
+\begin{equation}
+\widehat c=\underset{c\in\mathcal U}{\arg\max}\ 
+ \cos(WA^\top\widetilde x,WB^\top\widetilde v_c),\qquad
+ W\in\{I,\operatorname{diag}(\sqrt{\rho})\}.
+\end{equation}
+This rule assumes that an association learned for familiar activities extends to unseen movements. Weighting both projections by $\sqrt{\rho}$ emphasizes the directions with stronger fitted associations. The initial candidate set $\mathcal U$ contains only the unseen activities in the test fold.
+\clearpage
+\section{Experimental design and hypotheses}
+\paragraph{Splits and measures.}
+We use the published activity grouping \citep{tong2021,deelaka2023} and ten fixed random regroupings. Each partitions the 18 activities into five folds of sizes 4, 4, 4, 3 and 3. Each activity serves as an unseen target once per grouping. We reserve the published grouping for a separate sensitivity check. The original task can include the same people in training and testing. A second evaluation excludes each test person from both fitting and model selection.
+
+For test fold $f$ we average recall across its $m_f$ activities. If $n_c$ is the number of test windows of class $c$ and $t_c$ the number correctly classified, then
+\[
+a_f=\frac{1}{m_f}\sum_{c\in f}\frac{t_c}{n_c},\qquad
+A_{\rm fold}=\frac15\sum_f a_f,\qquad
+A_{\rm activity}=\frac1{18}\sum_f m_f a_f .
+\]
+Our original study averages folds equally. Uniform guessing gives $(3/4+2/3)/5=28.33\%$. The exploratory study averages activities equally, so that each movement contributes once regardless of fold size. Its chance level is $5/18=27.78\%$. We report each comparison under a single weighting rule.
+
+\paragraph{Model selection and baselines.}
+In each outer training set, we split the seen activities into three inner groups. We refit preprocessing and mapping on two groups and validate on the third, rotating the held-out group. Mean inner fold recall selects among 36 CCA settings, with ties resolved by grid order. The grid crosses $k\in\{32,128,\text{full}\}$, $r\in\{3,5,\text{full seen rank}\}$, paired $\alpha_x=\alpha_y\in\{0.01,1\}$ and two weighting rules.
+
+Minimal CCA retains full available rank, sets both multipliers to $10^{-10}$ and uses $W=I$. Multivariate ridge regression predicts the original description from standardized sensors with an intercept and selects its penalty from $\{0.001,0.1,10\}$. It compares predictions to full candidate vectors by cosine similarity. Supervised shrinkage linear discriminant analysis (LDA) provides a separate reference with labelled activities from the other people \citep{ledoit2004}.
+
+\paragraph{H1. Does alignment depend on correct pairing?}
+We expect the correct pairing to give larger $T=\sum_{j=1}^r\rho_j^2$ than random assignments. We fit unregularized CCA using all activities and full sensor features at description ranks 2, 3 and 5. We permute whole descriptions across activities 1,000 times, preserving the shared vector within each activity.
+
+\paragraph{H2. Does correct pairing improve unseen prediction?}
+We expect higher mean fold recall with correct assignments. Each shuffle uses the same permutation across sources and all 50 random folds. We repeat inner selection and fitting for every shuffle. For H1 and H2, the one-sided permutation probability is $(1+\#\{T_b\geq T_{\rm obs}\})/1001$, with mean recall replacing $T$ in H2. Exchangeability refers to activity assignments conditional on these recordings. A separate one-sided signed-rank test compares scores to uniform chance.
+
+\paragraph{H3. Does tuning improve on minimal CCA?}
+We expect a positive difference and use a two-sided paired Wilcoxon signed-rank test across the ten regroupings. We apply Holm correction \citep{holm1979} separately to the nine H1 tests and to each three-source family for H2 pairing, H2 chance and H3. Regroupings reuse activities and people. Their standard deviations and signed-rank results describe sensitivity to the split and cannot establish population-level precision.
+\clearpage
+\section{Results on unseen activities}
+\paragraph{Alignment depends on the source.}
+MPNet text showed stronger alignment than shuffled descriptions at all three ranks (Holm $p=0.008991$ each). PE text passed the 0.05 threshold at ranks two and three. Real video passed at none of the tested ranks. The unrestricted spectra matched those of class indicators within $2.44\times10^{-15}$. Restricting the rank made the pairing test informative (Appendix~\ref{app:tests}).
+
+\original{primary}{Original study. Mean fold recall (\%) and sample SD across ten random groupings. Shuffled CCA averages 1,000 retuned permutations. The final column tests correct pairing.}
+
+\plotstudy{05_h2_nulls}{Solid lines show the observed transfer scores. Histograms show the mean recall from each shuffled assignment. The dashed lines mark uniform guessing at 28.33\%.}{h2}
+
+\paragraph{Correct descriptions improve prediction.}
+All three sources beat every shuffled mean (Table~\ref{tab:primary}, Figure~\ref{fig:h2}). The corrected permutation probability was $\TransferP$ for each source. The separate comparison against chance gave adjusted $p=0.00293$ for each. Real video transferred despite its weak H1 evidence. H1 tests alignment at three fixed ranks on all activities, whereas H2 tests prediction after selecting a mapping on seen activities.
+
+\paragraph{Tuning remains uncertain.}
+MPNet gained \MPNetGain\ percentage points over minimal CCA. Its unadjusted $p=0.027344$ rose to $\MPNetHThreeP$ after correction. Neither PE comparison passed correction either. In the published grouping, minimal CCA with video reached 58.02\% against 45.37\% for tuned CCA, reversing the ordering in Table~\ref{tab:primary}. The choice of competing activities can change which method appears strongest.
+
+\paragraph{High averages conceal specific failures.}
+On the published folds, MPNet identified only 11 of 313 cycling windows. It labelled 123 as running and 179 as Nordic walking. It missed every standing and driving window. On held-out people, MPNet averaged 58.02\% across people and 58.40\% when pooling by activity. Supervised LDA reached \LDAMean\% across people with familiar labels available during training. It answers a different prediction question.
+\clearpage
+\section{Exploratory results}
+\paragraph{Replacing real video with rendered motion.}
+We used 176 HY-Motion clips and 418 HumanML3D clips selected by motion captions \citep{hyMotion,humanml}. We averaged unit PE frame vectors across 16 rendered frames per clip, normalized each clip and applied the same class averaging as for real video. We tuned each source separately on the same splits. The following comparisons use equal activity weights and add no confirmatory tests.
+
+\plotstudy{paired_recall}{Each pair compares the same candidate groups. The advantage varies from $-4.24$ to $+15.31$ percentage points across the ten groupings (sample SD 7.00).}{paired}
+
+Tuned CCA reached 59.71\% with skeletons and 52.16\% with real video, a difference of 7.55 points. The published grouping alone suggested a much larger 22.86-point gain. To control for the 594 versus 177 clips, we matched the number per activity without replacement. Five draws (seeds 18120--18124) averaged 59.16\%, ranging from 56.46\% to 63.15\%. The difference persisted at equal counts. Selection, rendering and motion content still vary together.
+
+\paragraph{Which activities benefit?}
+Skeletons helped 13 activities. Recall rose by 41.67 points for ascending stairs but fell by 27.06 for standing and 23.60 for sitting. Visible movement may convey stair climbing better than static posture. The comparison cannot separate this explanation from differences in the source clips.
+
+\paragraph{Changing only the cycling candidate.}
+In a separate skeleton test we replaced ten HY-Motion clips with ten Kimodo clips \citep{kimodo,harDraft}. No recorded cycling motion had passed the caption filter. The training fit and competing scores stayed fixed. Correct cycling predictions increased from 96 to 119 of 313. Running windows misclassified as cycling also rose from six to thirteen. Mean recall across that fold rose from 73.58\% to 74.85\%. Changing one candidate moved the decision boundary for its neighbours as well.
+
+\paragraph{Changing the CCA settings.}
+Relative to minimal CCA, keeping five description components changed recall by $+9.28$ points for PE text, $+2.58$ for MPNet and $-3.15$ for video. This source dependence helps explain why a uniform rank choice is risky. The fixed comparisons in Appendix~\ref{app:follow} cannot isolate the cause of the tuned model's advantage.
+\clearpage
+\section{What happens when familiar labels compete?}
+For each held-out person and published fold, we first predicted among the three or four unseen labels. We then offered all 18 labels to the same fitted model without calibration. Two of the 45 person--fold pairs had no unseen windows. The remaining 43 covered all 5,146 windows once as unseen examples. We pooled counts within each activity before averaging recalls.
+
+\plotstudy{held_out_people}{Tuned CCA on identical unseen windows from held-out people. The larger candidate set lowers recall for every source. Uniform chance also changes with the number of candidates.}{people}
+
+With skeletons, unseen recall fell from 66.19\% to 15.61\%. The classifier assigned a training label to 4,017 of 5,146 unseen windows (78.06\% by window count). Seen recall was 69.94\%, giving a harmonic mean of 25.52\%. With restricted choices, averaging only the 15 activities recorded by at least three people gave 64.10\% for skeletons and 59.75\% for MPNet. We retained the original candidates and fits for this sensitivity check.
+
+\section{Discussion and conclusion}
+Descriptions contain information that a linear model can use on unseen activities. The largest practical limitation is that the model often chooses a familiar label when one is available. Uniform chance falls from 27.78\% to 5.56\% with more candidates. These experiments cannot tell us how much of the loss comes from the number of choices and how much comes from the relative scores of familiar labels.
+
+The evidence comes from one dataset with uneven activity coverage. We used frozen vectors because the original PE video checkpoint revision was unavailable. The follow-up comparisons reuse the same recordings. A next test would select a penalty for familiar labels using only training participants and inner validation activities, then evaluate the fixed rule on a second dataset.
+
+\paragraph{Reproducibility.}
+Run \texttt{python reproduce.py -{}-pdf} in the code archive. Appendix~\ref{app:repro} maps each table and figure to its script. The archive includes fixed folds, prepared inputs and the evidence needed to rebuild the report. The README also gives the commands for refitting.
+
+\section*{Team Contributions}
+Yazan Alnakri and Osama Orabi contributed equally. Both developed the research question and evaluation plan, worked on the experiments and analysis, and prepared the report and presentation together.
+\clearpage
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\clearpage
+\appendix
+\input{appendix}
+\end{document}
